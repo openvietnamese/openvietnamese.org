@@ -688,7 +688,7 @@
         "<h3>Bài viết nên có · Cover these points</h3>" + t.list.map(function (x) { return '<label class="check"><input type="checkbox"> <span>' + esc(x) + "</span></label>"; }).join("") +
         (t.letter ? '<h3>Thư bạn nhận được · The letter you received</h3><div class="passage"><p>' + esc(t.letter) + '</p><button type="button" class="btn" data-say="' + esc(t.letter) + '">🔊 Nghe thư · Listen</button></div>' : "") +
         "<h3>Mẫu câu gợi ý · Sentence frames</h3><ul class=\"frames\">" + t.frames.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
-      $("write-model-box").innerHTML = '<strong>Bài mẫu · Model answer</strong>' + t.model.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + '<button type="button" class="btn" data-say="' + esc(t.model.join(" ")) + '">🔊 Nghe · Listen</button>';
+      $("write-model-box").innerHTML = '<strong>Bài mẫu · Model answer</strong>' + t.model.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + (SG.modelAudio ? '<button type="button" class="btn" data-say="' + esc(t.model.join(" ")) + '">🔊 Nghe · Listen</button>' : "");   // model answers are silent unless the page sets SG.modelAudio: true
       $("write-model-box").classList.remove("on"); $("write-model").textContent = "Xem bài mẫu · Show a model";
       try { area.value = localStorage.getItem(KEY + topic) || ""; } catch (e) { area.value = ""; }
       drawRubric(); update();

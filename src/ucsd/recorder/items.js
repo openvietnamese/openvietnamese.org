@@ -1335,42 +1335,6 @@ window.REC_ITEMS = [
   "page": "114-final-study-guide-essentials",
   "day": "LIHL 114",
   "title": "Ôn thi cuối kỳ — Bản cơ bản",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "114/audio/final-study-guide-essentials/xin-chao-minh-ten-la-an-nam-nay-minh-hai-muoi-tuoi-minh-la-sinh-vien-nam-thu-hai-fc0ca7",
-  "speaker": "",
-  "text": "Xin chào, mình tên là An. Năm nay mình hai mươi tuổi. Mình là sinh viên năm thứ hai ở UC San Diego, học ngành khoa học dữ liệu. Học kỳ này mình học bốn lớp: thống kê, lập trình, sinh học và tiếng Việt. Lớp thống kê khó nhất, nhưng lớp tiếng Việt vui nhất vì cô giáo rất hài hước và các bạn trong lớp rất thân thiện. Mình thường học ở thư viện để tập trung hơn. Cuối tuần, mình thực hành tiếng Việt với ông bà ngoại qua điện thoại. Lịch học học kỳ này bận hơn học kỳ trước, nhưng mình vẫn thấy khá thoải mái. Mình sẽ tốt nghiệp vào mùa xuân năm sau nữa. Sau khi tốt nghiệp, mình muốn làm kỹ sư dữ liệu ở một công ty công nghệ. Mình cũng muốn học tiếng Việt giỏi hơn để nói chuyện với họ hàng ở Việt Nam. Rất vui được làm quen với bạn!",
-  "say": "Xin chào, mình tên là An. Năm nay mình hai mươi tuổi. Mình là sinh viên năm thứ hai ở UC San Diego, học ngành khoa học dữ liệu. Học kỳ này mình học bốn lớp: thống kê, lập trình, sinh học và tiếng Việt. Lớp thống kê khó nhất, nhưng lớp tiếng Việt vui nhất vì cô giáo rất hài hước và các bạn trong lớp rất thân thiện. Mình thường học ở thư viện để tập trung hơn. Cuối tuần, mình thực hành tiếng Việt với ông bà ngoại qua điện thoại. Lịch học học kỳ này bận hơn học kỳ trước, nhưng mình vẫn thấy khá thoải mái. Mình sẽ tốt nghiệp vào mùa xuân năm sau nữa. Sau khi tốt nghiệp, mình muốn làm kỹ sư dữ liệu ở một công ty công nghệ. Mình cũng muốn học tiếng Việt giỏi hơn để nói chuyện với họ hàng ở Việt Nam. Rất vui được làm quen với bạn!",
-  "voices": []
- },
- {
-  "page": "114-final-study-guide-essentials",
-  "day": "LIHL 114",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "114/audio/final-study-guide-essentials/gia-dinh-toi-co-sau-nguoi-ong-ngoai-ba-me-chi-gai-em-trai-va-toi-ba-toi-nam-nay-7bae88",
-  "speaker": "",
-  "text": "Gia đình tôi có sáu người: ông ngoại, ba, mẹ, chị gái, em trai và tôi. Ba tôi năm nay năm mươi hai tuổi, ba là kỹ sư. Ba hơi nghiêm nhưng rất thương con. Mẹ tôi bốn mươi tám tuổi, làm thợ làm móng. Mẹ nấu cơm ngon nhất nhà, và sở thích của mẹ là trồng hoa. Chị gái tôi hai mươi lăm tuổi, đã kết hôn. Anh rể tôi là đầu bếp, nên mỗi lần về nhà, anh ấy nấu món mới cho cả nhà. Em trai tôi mười sáu tuổi, còn là học sinh. Em ấy cao hơn tôi và thích chơi bóng rổ. Ông ngoại thì thích đọc báo và kể chuyện. Kỷ niệm đáng nhớ nhất của tôi là chuyến cắm trại ở Big Bear năm ngoái. Cả nhà cùng nấu ăn, chơi trò chơi và ngắm sao. Ở nhà, ai cũng phải làm việc nhà: tôi rửa chén, em trai quét nhà. Tôi rất yêu gia đình tôi.",
-  "say": "Gia đình tôi có sáu người: ông ngoại, ba, mẹ, chị gái, em trai và tôi. Ba tôi năm nay năm mươi hai tuổi, ba là kỹ sư. Ba hơi nghiêm nhưng rất thương con. Mẹ tôi bốn mươi tám tuổi, làm thợ làm móng. Mẹ nấu cơm ngon nhất nhà, và sở thích của mẹ là trồng hoa. Chị gái tôi hai mươi lăm tuổi, đã kết hôn. Anh rể tôi là đầu bếp, nên mỗi lần về nhà, anh ấy nấu món mới cho cả nhà. Em trai tôi mười sáu tuổi, còn là học sinh. Em ấy cao hơn tôi và thích chơi bóng rổ. Ông ngoại thì thích đọc báo và kể chuyện. Kỷ niệm đáng nhớ nhất của tôi là chuyến cắm trại ở Big Bear năm ngoái. Cả nhà cùng nấu ăn, chơi trò chơi và ngắm sao. Ở nhà, ai cũng phải làm việc nhà: tôi rửa chén, em trai quét nhà. Tôi rất yêu gia đình tôi.",
-  "voices": []
- },
- {
-  "page": "114-final-study-guide-essentials",
-  "day": "LIHL 114",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "114/audio/final-study-guide-essentials/ngay-le-ma-gia-dinh-toi-thich-nhat-la-tet-nguyen-dan-tet-thuong-dien-ra-vao-cuoi-57933a",
-  "speaker": "",
-  "text": "Ngày lễ mà gia đình tôi thích nhất là Tết Nguyên Đán. Tết thường diễn ra vào cuối tháng Một hoặc tháng Hai dương lịch. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa bằng hoa mai, hoa đào. Mẹ tôi đi chợ mua sắm để chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, cả nhà sum họp, cùng ăn bánh chưng, thịt kho trứng và xem pháo hoa. Ba tôi thắp hương cúng ông bà. Sáng mùng một, chúng tôi mặc áo dài và chúc Tết ông bà nội. Ông bà cho chúng tôi lì xì để chúc may mắn. Ngày Tết, gia đình tôi kiêng quét nhà và kiêng nói điều không hay. Kỷ niệm đáng nhớ nhất là Tết năm ngoái, khi chị họ từ Việt Nam sang chơi. Chị dạy tôi gói bánh chưng. Bánh của tôi xấu nhất, nhưng cả nhà cười rất vui. Với tôi, Tết là ngày lễ ấm áp nhất trong năm.",
-  "say": "Ngày lễ mà gia đình tôi thích nhất là Tết Nguyên Đán. Tết thường diễn ra vào cuối tháng Một hoặc tháng Hai dương lịch. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa bằng hoa mai, hoa đào. Mẹ tôi đi chợ mua sắm để chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, cả nhà sum họp, cùng ăn bánh chưng, thịt kho trứng và xem pháo hoa. Ba tôi thắp hương cúng ông bà. Sáng mùng một, chúng tôi mặc áo dài và chúc Tết ông bà nội. Ông bà cho chúng tôi lì xì để chúc may mắn. Ngày Tết, gia đình tôi kiêng quét nhà và kiêng nói điều không hay. Kỷ niệm đáng nhớ nhất là Tết năm ngoái, khi chị họ từ Việt Nam sang chơi. Chị dạy tôi gói bánh chưng. Bánh của tôi xấu nhất, nhưng cả nhà cười rất vui. Với tôi, Tết là ngày lễ ấm áp nhất trong năm.",
-  "voices": []
- },
- {
-  "page": "114-final-study-guide-essentials",
-  "day": "LIHL 114",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản",
   "section": "Câu ví dụ · Example sentences (flashcards, mock exam)",
   "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
   "file": "114/audio/final-study-guide-essentials/gia-dinh-toi-co-nam-nguoi",
@@ -3458,36 +3422,6 @@ window.REC_ITEMS = [
   "page": "114-midterm-study-guide-exam-prep",
   "day": "LIHL 114",
   "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "114/audio/midterm-written-study-guide/gia-dinh-toi-co-nam-nguoi-ba-me-anh-trai-em-gai-va-toi-ba-toi-la-ky-su-me-toi-la-42a628",
-  "speaker": "",
-  "text": "Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi hai mươi tám tuổi. Anh ấy đã kết hôn và có một đứa con gái. Chị dâu tôi là giáo viên. Em gái tôi mười sáu tuổi, còn là học sinh. Cuối tuần, em ấy thường rửa chén còn tôi quét nhà. Ba mẹ tôi nấu cơm.",
-  "say": "Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi hai mươi tám tuổi. Anh ấy đã kết hôn và có một đứa con gái. Chị dâu tôi là giáo viên. Em gái tôi mười sáu tuổi, còn là học sinh. Cuối tuần, em ấy thường rửa chén còn tôi quét nhà. Ba mẹ tôi nấu cơm.",
-  "voices": [
-   "NF",
-   "NM"
-  ]
- },
- {
-  "page": "114-midterm-study-guide-exam-prep",
-  "day": "LIHL 114",
-  "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "114/audio/midterm-written-study-guide/xin-chao-toi-ten-la-linh-toi-hai-muoi-mot-tuoi-toi-la-sinh-vien-nam-thu-ba-va-ho-48034c",
-  "speaker": "",
-  "text": "Xin chào, tôi tên là Linh. Tôi hai mươi mốt tuổi. Tôi là sinh viên năm thứ ba và học ngành sinh học. Học kỳ này tôi học ba lớp: sinh học, hóa học và tiếng Việt. Lớp tiếng Việt rất đông và rất vui. Tôi sẽ tốt nghiệp vào mùa xuân năm sau. Sau khi tốt nghiệp, tôi muốn học cao học.",
-  "say": "Xin chào, tôi tên là Linh. Tôi hai mươi mốt tuổi. Tôi là sinh viên năm thứ ba và học ngành sinh học. Học kỳ này tôi học ba lớp: sinh học, hóa học và tiếng Việt. Lớp tiếng Việt rất đông và rất vui. Tôi sẽ tốt nghiệp vào mùa xuân năm sau. Sau khi tốt nghiệp, tôi muốn học cao học.",
-  "voices": [
-   "NF",
-   "NM"
-  ]
- },
- {
-  "page": "114-midterm-study-guide-exam-prep",
-  "day": "LIHL 114",
-  "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử",
   "section": "Câu ví dụ · Example sentences (flashcards, mock exam)",
   "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
   "file": "114/audio/midterm-written-study-guide/gia-dinh-toi-co-nam-nguoi",
@@ -5392,42 +5326,6 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Thư của Hà. Huế, ngày hai mươi tháng chín. Thân gửi Vy. Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt! Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này. Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé! Thân, Hà.",
   "say": "Thư của Hà. Huế, ngày hai mươi tháng chín. Thân gửi Vy. Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt! Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này. Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé! Thân, Hà.",
-  "voices": []
- },
- {
-  "page": "124-final-study-guide-essentials",
-  "day": "LIHL 124",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/final-study-guide-essentials/ky-niem-ngay-le-dang-nho-nhat-cua-minh-la-tet-nguyen-dan-nam-minh-muoi-lam-tuoi-5f13d5",
-  "speaker": "",
-  "text": "Kỷ niệm ngày lễ đáng nhớ nhất của mình là Tết Nguyên Đán năm mình mười lăm tuổi. Năm đó, cả gia đình mình về Đà Nẵng ăn Tết với ông bà ngoại. Đó là lần đầu tiên mình đón Tết ở Việt Nam. Trước chuyến đi, mình vừa háo hức vừa hơi lo vì tiếng Việt của mình chưa giỏi. Nhưng ông bà và các cô dì rất thân thiện và kiên nhẫn với mình. Ngày ba mươi Tết, cả nhà quây quần gói bánh tét. Bà ngoại kể cho mình nghe truyền thuyết về bánh chưng, bánh giầy. Đêm Giao thừa, cả nhà cùng cúng gia tiên rồi ra bờ sông xem pháo hoa. Sáng mùng một, mình mặc áo dài, chúc Tết ông bà và nhận lì xì. Sở dĩ mình nhớ Tết năm đó là vì lần đầu tiên mình hiểu ý nghĩa của hai chữ “sum họp”. Ở Mỹ, gia đình mình cũng ăn Tết, nhưng không đông vui như vậy. Sau chuyến đi, mình trở nên tự tin hơn khi nói tiếng Việt, và mình muốn học tiếng Việt nhiều hơn để nói chuyện với ông bà. Mình thấy rất biết ơn gia đình. Dù bây giờ sống xa, mình vẫn luôn trân trọng những ngày Tết ấy. Đã nhắc đến Tết, mình không thể không nghĩ đến nồi bánh tét của bà ngoại.",
-  "say": "Kỷ niệm ngày lễ đáng nhớ nhất của mình là Tết Nguyên Đán năm mình mười lăm tuổi. Năm đó, cả gia đình mình về Đà Nẵng ăn Tết với ông bà ngoại. Đó là lần đầu tiên mình đón Tết ở Việt Nam. Trước chuyến đi, mình vừa háo hức vừa hơi lo vì tiếng Việt của mình chưa giỏi. Nhưng ông bà và các cô dì rất thân thiện và kiên nhẫn với mình. Ngày ba mươi Tết, cả nhà quây quần gói bánh tét. Bà ngoại kể cho mình nghe truyền thuyết về bánh chưng, bánh giầy. Đêm Giao thừa, cả nhà cùng cúng gia tiên rồi ra bờ sông xem pháo hoa. Sáng mùng một, mình mặc áo dài, chúc Tết ông bà và nhận lì xì. Sở dĩ mình nhớ Tết năm đó là vì lần đầu tiên mình hiểu ý nghĩa của hai chữ “sum họp”. Ở Mỹ, gia đình mình cũng ăn Tết, nhưng không đông vui như vậy. Sau chuyến đi, mình trở nên tự tin hơn khi nói tiếng Việt, và mình muốn học tiếng Việt nhiều hơn để nói chuyện với ông bà. Mình thấy rất biết ơn gia đình. Dù bây giờ sống xa, mình vẫn luôn trân trọng những ngày Tết ấy. Đã nhắc đến Tết, mình không thể không nghĩ đến nồi bánh tét của bà ngoại.",
-  "voices": []
- },
- {
-  "page": "124-final-study-guide-essentials",
-  "day": "LIHL 124",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/final-study-guide-essentials/neu-duoc-moi-mot-nguoi-ban-den-don-tet-trung-thu-voi-gia-dinh-minh-se-moi-emily-f32b0b",
-  "speaker": "",
-  "text": "Nếu được mời một người bạn đến đón Tết Trung Thu với gia đình, mình sẽ mời Emily, bạn cùng phòng của mình ở ký túc xá. Emily vừa hoà đồng vừa ham học hỏi. Bạn ấy không những thích ẩm thực châu Á mà còn rất tò mò về văn hoá Việt Nam. Mình sẽ giới thiệu cho Emily những phong tục Trung Thu của gia đình mình. Trước tiên, mình sẽ kể về nguồn gốc của ngày lễ và truyền thuyết chú Cuội, chị Hằng. Sau đó, cả nhà sẽ cùng làm đèn lồng và đi rước đèn với các em nhỏ trong xóm. Buổi tối, mọi người quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Theo mình thì điều làm Emily thấy vui và thoải mái nhất là sự chu đáo của mẹ mình. Mẹ luôn nấu thêm món chay cho khách và hỏi thăm mọi người rất chân thành. Ba mình thì rất hài hước, ba sẽ kể chuyện cười cho cả nhà nghe. Trước khi Emily đến, mình sẽ dặn bạn ấy: “Nhớ chào ông bà trước nhé, và đừng ngại hỏi nếu bạn không hiểu điều gì.” Mình nghĩ rằng sau buổi tối đó, Emily sẽ hiểu vì sao Trung Thu là ngày lễ mình yêu thích nhất.",
-  "say": "Nếu được mời một người bạn đến đón Tết Trung Thu với gia đình, mình sẽ mời Emily, bạn cùng phòng của mình ở ký túc xá. Emily vừa hoà đồng vừa ham học hỏi. Bạn ấy không những thích ẩm thực châu Á mà còn rất tò mò về văn hoá Việt Nam. Mình sẽ giới thiệu cho Emily những phong tục Trung Thu của gia đình mình. Trước tiên, mình sẽ kể về nguồn gốc của ngày lễ và truyền thuyết chú Cuội, chị Hằng. Sau đó, cả nhà sẽ cùng làm đèn lồng và đi rước đèn với các em nhỏ trong xóm. Buổi tối, mọi người quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Theo mình thì điều làm Emily thấy vui và thoải mái nhất là sự chu đáo của mẹ mình. Mẹ luôn nấu thêm món chay cho khách và hỏi thăm mọi người rất chân thành. Ba mình thì rất hài hước, ba sẽ kể chuyện cười cho cả nhà nghe. Trước khi Emily đến, mình sẽ dặn bạn ấy: “Nhớ chào ông bà trước nhé, và đừng ngại hỏi nếu bạn không hiểu điều gì.” Mình nghĩ rằng sau buổi tối đó, Emily sẽ hiểu vì sao Trung Thu là ngày lễ mình yêu thích nhất.",
-  "voices": []
- },
- {
-  "page": "124-final-study-guide-essentials",
-  "day": "LIHL 124",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/final-study-guide-essentials/nhieu-nguoi-cho-rang-cac-ngay-le-lon-ngay-nay-dang-tro-nen-qua-ban-ron-va-ton-ke-745afb",
-  "speaker": "",
-  "text": "Nhiều người cho rằng các ngày lễ lớn ngày nay đang trở nên quá bận rộn và tốn kém. Theo mình thì ý kiến này đúng một phần. Thật vậy, trước mỗi dịp lễ như Tết Nguyên Đán hay Lễ Giáng sinh, nhiều gia đình phải đi mua sắm rất nhiều: quần áo mới, quà tặng, đồ trang trí và đồ ăn. Một số người còn tổ chức tiệc lớn để không thua kém hàng xóm. Họ vừa mệt vừa lo lắng về tiền bạc, nên không còn thời gian để nghỉ ngơi. Mạng xã hội cũng làm áp lực lớn hơn, vì ai cũng muốn đăng ảnh đẹp. Tuy nhiên, mình nghĩ rằng ngày lễ có ý nghĩa hay không là do chúng ta. Với mình, điều làm một ngày lễ trở nên ý nghĩa không phải là món quà đắt tiền mà là thời gian bên nhau. Năm ngoái, gia đình mình không đi đâu xa. Cả nhà chỉ quây quần nấu một bữa cơm đơn giản, cùng xem ảnh cũ và kể chuyện. Dù không tốn nhiều tiền, đó vẫn là ngày lễ vui nhất của mình. Vì vậy, nếu là mình thì mình sẽ giữ gìn những phong tục đơn giản và trân trọng những buổi họp mặt gia đình. Có lẽ chúng ta nên mua sắm ít hơn và trò chuyện nhiều hơn.",
-  "say": "Nhiều người cho rằng các ngày lễ lớn ngày nay đang trở nên quá bận rộn và tốn kém. Theo mình thì ý kiến này đúng một phần. Thật vậy, trước mỗi dịp lễ như Tết Nguyên Đán hay Lễ Giáng sinh, nhiều gia đình phải đi mua sắm rất nhiều: quần áo mới, quà tặng, đồ trang trí và đồ ăn. Một số người còn tổ chức tiệc lớn để không thua kém hàng xóm. Họ vừa mệt vừa lo lắng về tiền bạc, nên không còn thời gian để nghỉ ngơi. Mạng xã hội cũng làm áp lực lớn hơn, vì ai cũng muốn đăng ảnh đẹp. Tuy nhiên, mình nghĩ rằng ngày lễ có ý nghĩa hay không là do chúng ta. Với mình, điều làm một ngày lễ trở nên ý nghĩa không phải là món quà đắt tiền mà là thời gian bên nhau. Năm ngoái, gia đình mình không đi đâu xa. Cả nhà chỉ quây quần nấu một bữa cơm đơn giản, cùng xem ảnh cũ và kể chuyện. Dù không tốn nhiều tiền, đó vẫn là ngày lễ vui nhất của mình. Vì vậy, nếu là mình thì mình sẽ giữ gìn những phong tục đơn giản và trân trọng những buổi họp mặt gia đình. Có lẽ chúng ta nên mua sắm ít hơn và trò chuyện nhiều hơn.",
   "voices": []
  },
  {
@@ -7534,48 +7432,6 @@ window.REC_ITEMS = [
   "page": "124-midterm-study-guide-exam-prep",
   "day": "LIHL 124",
   "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/midterm-written-study-guide/nguoi-toi-nguong-mo-nhat-trong-gia-dinh-la-chi-gai-toi-ten-la-hanh-chi-hai-muoi-e2f83d",
-  "speaker": "",
-  "text": "Người tôi ngưỡng mộ nhất trong gia đình là chị gái tôi, tên là Hạnh. Chị hai mươi sáu tuổi và là kĩ sư ở một công ty lớn. Chị không những thông minh mà còn rất siêng năng. Chị vừa nghiêm túc vừa hài hước, nên ai cũng thích nói chuyện với chị. Chị cũng rất kiên nhẫn và chu đáo: khi tôi gặp khó khăn, chị luôn lắng nghe và giúp tôi. Sở thích của chị là đọc sách và nấu ăn. Cuối tuần, chị thường nấu những món ngon cho cả nhà. Tôi nhớ nhất mùa hè năm ngoái, chị dẫn tôi đi leo núi. Trên đường đi, chị nói: “Đừng bỏ cuộc nhé!” Nhờ chị, tôi đã lên được đến đỉnh núi. Sở dĩ tôi ngưỡng mộ chị là vì chị luôn sống có trách nhiệm và tử tế với mọi người.",
-  "say": "Người tôi ngưỡng mộ nhất trong gia đình là chị gái tôi, tên là Hạnh. Chị hai mươi sáu tuổi và là kĩ sư ở một công ty lớn. Chị không những thông minh mà còn rất siêng năng. Chị vừa nghiêm túc vừa hài hước, nên ai cũng thích nói chuyện với chị. Chị cũng rất kiên nhẫn và chu đáo: khi tôi gặp khó khăn, chị luôn lắng nghe và giúp tôi. Sở thích của chị là đọc sách và nấu ăn. Cuối tuần, chị thường nấu những món ngon cho cả nhà. Tôi nhớ nhất mùa hè năm ngoái, chị dẫn tôi đi leo núi. Trên đường đi, chị nói: “Đừng bỏ cuộc nhé!” Nhờ chị, tôi đã lên được đến đỉnh núi. Sở dĩ tôi ngưỡng mộ chị là vì chị luôn sống có trách nhiệm và tử tế với mọi người.",
-  "voices": [
-   "NF"
-  ]
- },
- {
-  "page": "124-midterm-study-guide-exam-prep",
-  "day": "LIHL 124",
-  "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/midterm-written-study-guide/mua-he-nam-ngoai-ca-gia-dinh-toi-di-du-lich-da-nang-trong-mot-tuan-chung-toi-co-cff4b9",
-  "speaker": "",
-  "text": "Mùa hè năm ngoái, cả gia đình tôi đi du lịch Đà Nẵng trong một tuần. Chúng tôi có tám người: ông bà, ba mẹ, hai cô, em trai và tôi. Chúng tôi ở một khách sạn gần biển; khách sạn vừa sạch vừa có đầy đủ tiện nghi. Mỗi ngày, chúng tôi đi bơi, ăn hải sản và thăm Hội An. Buổi tối, cả nhà ngồi nói chuyện rất vui. Tôi học được nhiều điều về gia đình mình. Ông nội tôi không những hài hước mà còn rất tò mò về công nghệ; ông hỏi tôi cách dùng mạng xã hội. Ba tôi thì nghiêm túc nhưng rất chân thành. Theo tôi thì chuyến đi này giúp mọi người hiểu nhau hơn. Tôi nghĩ rằng chúng tôi nên đi du lịch cùng nhau mỗi năm.",
-  "say": "Mùa hè năm ngoái, cả gia đình tôi đi du lịch Đà Nẵng trong một tuần. Chúng tôi có tám người: ông bà, ba mẹ, hai cô, em trai và tôi. Chúng tôi ở một khách sạn gần biển; khách sạn vừa sạch vừa có đầy đủ tiện nghi. Mỗi ngày, chúng tôi đi bơi, ăn hải sản và thăm Hội An. Buổi tối, cả nhà ngồi nói chuyện rất vui. Tôi học được nhiều điều về gia đình mình. Ông nội tôi không những hài hước mà còn rất tò mò về công nghệ; ông hỏi tôi cách dùng mạng xã hội. Ba tôi thì nghiêm túc nhưng rất chân thành. Theo tôi thì chuyến đi này giúp mọi người hiểu nhau hơn. Tôi nghĩ rằng chúng tôi nên đi du lịch cùng nhau mỗi năm.",
-  "voices": [
-   "NF"
-  ]
- },
- {
-  "page": "124-midterm-study-guide-exam-prep",
-  "day": "LIHL 124",
-  "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử (LIHL 124)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "124/audio/midterm-written-study-guide/chao-nam-cam-on-ban-da-viet-thu-cho-minh-minh-rat-vui-khi-nghe-tin-cua-ban-minh-f1436f",
-  "speaker": "",
-  "text": "Chào Nam, cảm ơn bạn đã viết thư cho mình. Mình rất vui khi nghe tin của bạn. Mình hiểu cảm giác nhớ nhà vì mình cũng từng như vậy. Hãy gọi điện cho gia đình thường xuyên nhé, và đừng quên nói chuyện với bạn cùng phòng. Về sở thích mới, nếu là mình thì mình sẽ học chơi ghi-ta hoặc đi bộ ở công viên để thư giãn. Có lẽ bạn nên thử tham gia một câu lạc bộ ở trường nữa. Gia đình mình vẫn khỏe. Ba mẹ mình dạo này khá bận, còn em gái mình sắp thi vào đại học. Kỳ nghỉ vừa rồi, cả nhà mình đi Đà Lạt để nghỉ ngơi; thời tiết vừa mát vừa dễ chịu. Còn bạn, học kỳ này bạn học môn nào khó nhất? Bạn nhớ giữ gìn sức khỏe nhé. Hẹn gặp lại bạn! Bạn của bạn, Lan.",
-  "say": "Chào Nam, cảm ơn bạn đã viết thư cho mình. Mình rất vui khi nghe tin của bạn. Mình hiểu cảm giác nhớ nhà vì mình cũng từng như vậy. Hãy gọi điện cho gia đình thường xuyên nhé, và đừng quên nói chuyện với bạn cùng phòng. Về sở thích mới, nếu là mình thì mình sẽ học chơi ghi-ta hoặc đi bộ ở công viên để thư giãn. Có lẽ bạn nên thử tham gia một câu lạc bộ ở trường nữa. Gia đình mình vẫn khỏe. Ba mẹ mình dạo này khá bận, còn em gái mình sắp thi vào đại học. Kỳ nghỉ vừa rồi, cả nhà mình đi Đà Lạt để nghỉ ngơi; thời tiết vừa mát vừa dễ chịu. Còn bạn, học kỳ này bạn học môn nào khó nhất? Bạn nhớ giữ gìn sức khỏe nhé. Hẹn gặp lại bạn! Bạn của bạn, Lan.",
-  "voices": [
-   "NF"
-  ]
- },
- {
-  "page": "124-midterm-study-guide-exam-prep",
-  "day": "LIHL 124",
-  "title": "Ôn thi giữa kỳ — Bản đầy đủ có thi thử (LIHL 124)",
   "section": "Viết · Letter to reply to",
   "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
   "file": "124/audio/midterm-written-study-guide/than-gui-ban-minh-viet-thu-nay-de-ke-cho-ban-nghe-ve-hoc-ky-moi-minh-dang-o-ky-t-d05ed3",
@@ -9006,42 +8862,6 @@ window.REC_ITEMS = [
   "page": "134-final-study-guide-essentials",
   "day": "LIHL 134",
   "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/ngay-nay-nhieu-nguoi-cho-rang-viec-tu-tay-goi-banh-chung-hay-giu-dung-cac-nghi-t-5b6af6",
-  "speaker": "",
-  "text": "Ngày nay, nhiều người cho rằng việc tự tay gói bánh chưng hay giữ đúng các nghi thức lì xì truyền thống không còn cần thiết, nhất là với người Việt ở nước ngoài, vì vừa tốn thời gian vừa dễ trở nên hình thức. Theo họ, thế hệ trẻ chỉ cần hiểu ý nghĩa tinh thần là đủ. Tôi không đồng ý với quan điểm này. Tôi tin rằng ý nghĩa chỉ thật sự sống khi được thực hành, dù là thực hành theo cách linh hoạt hơn. Thứ nhất, những phong tục như gói bánh chưng là cách học về cội nguồn sinh động nhất. Một bạn trẻ có thể đọc rằng bánh chưng hình vuông tượng trưng cho đất, nhưng chỉ khi tự tay rửa lá dong, xếp gạo nếp, buộc dây cùng bà, bạn ấy mới hiểu vì sao người xưa trân trọng hạt gạo đến thế. Ở gia đình tôi, buổi gói bánh mỗi năm là lúc ông bà kể chuyện quê hương, chuyện ngày xưa ăn Tết. Những câu chuyện ấy không có trong sách. Thứ hai, nghi thức tạo ra sự gắn kết giữa các thế hệ. Khi các cháu chúc Tết và nhận phong bao lì xì từ tay ông bà, đó là một khoảnh khắc đong đầy tình cảm. Nếu chỉ chuyển tiền qua điện thoại, món quà vẫn còn, nhưng lời chúc và ánh mắt trìu mến thì mất đi. Với cộng đồng người Việt hải ngoại, những nghi thức này còn giúp bảo tồn bản sắc giữa một xã hội rất khác. Tuy nhiên, có ý kiến cho rằng giữ nghi thức một cách cứng nhắc sẽ gây áp lực, nhất là khi Tết rơi vào ngày đi làm, đi học. Tôi đồng ý rằng không nên áp đặt hay cố chấp với từng chi tiết. Một gia đình có thể gói năm cái bánh thay vì hai mươi cái, hoặc cùng gói vào cuối tuần trước Tết. Lì xì cũng không cần nhiều tiền; điều quan trọng là lời chúc chân thành. Linh hoạt trong cách làm không có nghĩa là bỏ đi việc làm. Tóm lại, hiểu ý nghĩa tinh thần là cần thiết nhưng chưa đủ. Giá trị cốt lõi của Tết được truyền lại qua bàn tay, qua những buổi quây quần và những lời chúc. Vì vậy, tôi tin rằng thế hệ trẻ nên tiếp tục thực hành các phong tục ấy, theo một cách phù hợp với cuộc sống hiện đại.",
-  "say": "Ngày nay, nhiều người cho rằng việc tự tay gói bánh chưng hay giữ đúng các nghi thức lì xì truyền thống không còn cần thiết, nhất là với người Việt ở nước ngoài, vì vừa tốn thời gian vừa dễ trở nên hình thức. Theo họ, thế hệ trẻ chỉ cần hiểu ý nghĩa tinh thần là đủ. Tôi không đồng ý với quan điểm này. Tôi tin rằng ý nghĩa chỉ thật sự sống khi được thực hành, dù là thực hành theo cách linh hoạt hơn. Thứ nhất, những phong tục như gói bánh chưng là cách học về cội nguồn sinh động nhất. Một bạn trẻ có thể đọc rằng bánh chưng hình vuông tượng trưng cho đất, nhưng chỉ khi tự tay rửa lá dong, xếp gạo nếp, buộc dây cùng bà, bạn ấy mới hiểu vì sao người xưa trân trọng hạt gạo đến thế. Ở gia đình tôi, buổi gói bánh mỗi năm là lúc ông bà kể chuyện quê hương, chuyện ngày xưa ăn Tết. Những câu chuyện ấy không có trong sách. Thứ hai, nghi thức tạo ra sự gắn kết giữa các thế hệ. Khi các cháu chúc Tết và nhận phong bao lì xì từ tay ông bà, đó là một khoảnh khắc đong đầy tình cảm. Nếu chỉ chuyển tiền qua điện thoại, món quà vẫn còn, nhưng lời chúc và ánh mắt trìu mến thì mất đi. Với cộng đồng người Việt hải ngoại, những nghi thức này còn giúp bảo tồn bản sắc giữa một xã hội rất khác. Tuy nhiên, có ý kiến cho rằng giữ nghi thức một cách cứng nhắc sẽ gây áp lực, nhất là khi Tết rơi vào ngày đi làm, đi học. Tôi đồng ý rằng không nên áp đặt hay cố chấp với từng chi tiết. Một gia đình có thể gói năm cái bánh thay vì hai mươi cái, hoặc cùng gói vào cuối tuần trước Tết. Lì xì cũng không cần nhiều tiền; điều quan trọng là lời chúc chân thành. Linh hoạt trong cách làm không có nghĩa là bỏ đi việc làm. Tóm lại, hiểu ý nghĩa tinh thần là cần thiết nhưng chưa đủ. Giá trị cốt lõi của Tết được truyền lại qua bàn tay, qua những buổi quây quần và những lời chúc. Vì vậy, tôi tin rằng thế hệ trẻ nên tiếp tục thực hành các phong tục ấy, theo một cách phù hợp với cuộc sống hiện đại.",
-  "voices": []
- },
- {
-  "page": "134-final-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/trong-nhung-nam-gan-day-ngay-cang-nhieu-gia-dinh-chon-di-du-lich-vao-dip-tet-tha-6ab60e",
-  "speaker": "",
-  "text": "Trong những năm gần đây, ngày càng nhiều gia đình chọn đi du lịch vào dịp Tết thay vì ở nhà đi chúc Tết họ hàng. Có người lo rằng xu hướng này làm phai nhạt truyền thống. Theo tôi, đây là một xu hướng tích cực, nếu chúng ta biết giữ lại những giá trị cốt lõi của ngày Tết. Thứ nhất, du lịch giúp con người được nghỉ ngơi thật sự. Nhịp sống hiện đại rất hối hả; nhiều người cả năm chỉ có vài ngày nghỉ dài vào dịp Tết. Nếu những ngày ấy chỉ dành để dọn dẹp, nấu nướng và đi chúc Tết một vòng họ hàng, họ sẽ bắt đầu năm mới trong mệt mỏi. Anh họ tôi là bác sĩ; năm ngoái anh đưa vợ con đi Đà Lạt ba ngày. Anh nói đó là lần đầu tiên sau nhiều năm anh thật sự chơi với con. Thứ hai, một chuyến đi cũng có thể là một cách quây quần. Điều làm Tết thiêng liêng là sự sum họp, không phải địa điểm. Khi cả gia đình ba thế hệ cùng đi, cùng ăn, cùng trò chuyện, họ có khi còn có nhiều thời gian bên nhau hơn ở nhà, nơi mỗi người bận một việc. Nhiều gia đình còn chọn những nơi có không khí Tết như Hội An hay Huế để các con thấy những phong tục mà ở thành phố lớn đã ít còn. Tuy nhiên, có ý kiến cho rằng đi du lịch là “trốn” trách nhiệm với ông bà, họ hàng và làm tính cộng đồng yếu đi. Lo ngại này có cơ sở. Nếu ai cũng đi xa, những người bề trên sẽ cảm thấy cô đơn trong những ngày lẽ ra đông vui nhất. Vì vậy, theo tôi, các gia đình nên dung hòa: làm lễ cúng gia tiên đêm Giao thừa, chúc Tết ông bà sáng mùng một, rồi mới lên đường. Họ cũng có thể gọi video để chúc Tết những người họ hàng ở xa. Điều quan trọng là tôn trọng lựa chọn của nhau và không áp đặt một khuôn mẫu chung cho mọi gia đình. Tóm lại, đi du lịch dịp Tết không có nghĩa là quay lưng với truyền thống. Nếu vẫn giữ được lòng tri ân với tổ tiên và tình thân với gia đình, xu hướng này có thể làm cho ngày Tết trở nên nhẹ nhàng và ý nghĩa hơn.",
-  "say": "Trong những năm gần đây, ngày càng nhiều gia đình chọn đi du lịch vào dịp Tết thay vì ở nhà đi chúc Tết họ hàng. Có người lo rằng xu hướng này làm phai nhạt truyền thống. Theo tôi, đây là một xu hướng tích cực, nếu chúng ta biết giữ lại những giá trị cốt lõi của ngày Tết. Thứ nhất, du lịch giúp con người được nghỉ ngơi thật sự. Nhịp sống hiện đại rất hối hả; nhiều người cả năm chỉ có vài ngày nghỉ dài vào dịp Tết. Nếu những ngày ấy chỉ dành để dọn dẹp, nấu nướng và đi chúc Tết một vòng họ hàng, họ sẽ bắt đầu năm mới trong mệt mỏi. Anh họ tôi là bác sĩ; năm ngoái anh đưa vợ con đi Đà Lạt ba ngày. Anh nói đó là lần đầu tiên sau nhiều năm anh thật sự chơi với con. Thứ hai, một chuyến đi cũng có thể là một cách quây quần. Điều làm Tết thiêng liêng là sự sum họp, không phải địa điểm. Khi cả gia đình ba thế hệ cùng đi, cùng ăn, cùng trò chuyện, họ có khi còn có nhiều thời gian bên nhau hơn ở nhà, nơi mỗi người bận một việc. Nhiều gia đình còn chọn những nơi có không khí Tết như Hội An hay Huế để các con thấy những phong tục mà ở thành phố lớn đã ít còn. Tuy nhiên, có ý kiến cho rằng đi du lịch là “trốn” trách nhiệm với ông bà, họ hàng và làm tính cộng đồng yếu đi. Lo ngại này có cơ sở. Nếu ai cũng đi xa, những người bề trên sẽ cảm thấy cô đơn trong những ngày lẽ ra đông vui nhất. Vì vậy, theo tôi, các gia đình nên dung hòa: làm lễ cúng gia tiên đêm Giao thừa, chúc Tết ông bà sáng mùng một, rồi mới lên đường. Họ cũng có thể gọi video để chúc Tết những người họ hàng ở xa. Điều quan trọng là tôn trọng lựa chọn của nhau và không áp đặt một khuôn mẫu chung cho mọi gia đình. Tóm lại, đi du lịch dịp Tết không có nghĩa là quay lưng với truyền thống. Nếu vẫn giữ được lòng tri ân với tổ tiên và tình thân với gia đình, xu hướng này có thể làm cho ngày Tết trở nên nhẹ nhàng và ý nghĩa hơn.",
-  "voices": []
- },
- {
-  "page": "134-final-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/trong-boi-canh-toan-cau-hoa-nhieu-nguoi-lo-rang-gioi-tre-goc-viet-dang-bi-cuon-h-4af7f9",
-  "speaker": "",
-  "text": "Trong bối cảnh toàn cầu hóa, nhiều người lo rằng giới trẻ gốc Việt đang bị cuốn hút bởi Halloween, Valentine hay Lễ Tạ ơn và dần quên đi các ngày lễ truyền thống. Tôi hiểu nỗi lo ấy, nhưng tôi không hoàn toàn đồng ý. Theo tôi, yêu thích lễ hội phương Tây không tự động khiến người trẻ xa rời cội nguồn; điều quyết định là cách gia đình và cộng đồng giữ gìn ngày lễ của dân tộc. Thứ nhất, người trẻ gốc Việt lớn lên giữa hai nền văn hóa, nên việc tham gia các ngày lễ ở trường, ở nơi làm việc là điều tự nhiên. Hồi nhỏ, năm nào tôi cũng hóa trang đi xin kẹo vào đêm Halloween, nhưng tôi vẫn háo hức chờ Tết Trung Thu để rước đèn với các em. Hai điều đó không loại trừ nhau. Thậm chí, Lễ Tạ ơn còn có tinh thần rất gần với người Việt: cả nhà quây quần và tri ân những gì mình đang có. Thứ hai, nếu ngày lễ truyền thống chỉ còn là hình thức, người trẻ mới thật sự xa rời. Một đứa trẻ chỉ được bảo “phải” chúc Tết ông bà mà không hiểu vì sao sẽ thấy Tết khô khan hơn Halloween với trang phục và kẹo. Ngược lại, khi được nghe truyền thuyết, được gói bánh, được hiểu ý nghĩa của lễ cúng gia tiên, các em sẽ thấy Tết có một chiều sâu mà không lễ hội nào thay thế được. Tuy nhiên, cũng phải thừa nhận rằng ở Mỹ, Tết chỉ là ngày nghỉ nếu rơi vào cuối tuần, còn Lễ Tạ ơn hay Giáng sinh thì cả xã hội cùng nghỉ và cùng ăn mừng. Đây là một bất lợi có thật. Vì vậy, cộng đồng người Việt cần chủ động hơn: tổ chức hội chợ Tết, đêm Trung Thu cho thiếu nhi, lớp tiếng Việt cuối tuần. Những hội Tết của người Việt ở California luôn náo nhiệt với múa lân và áo dài, thu hút cả những người không phải gốc Việt. Tóm lại, nỗi lo về việc người trẻ xa rời ngày lễ truyền thống là có cơ sở, nhưng nguyên nhân không nằm ở các ngày lễ phương Tây. Nếu chúng ta làm cho Tết và Trung Thu trở nên gần gũi, có ý nghĩa và vui vẻ, thế hệ trẻ sẽ tự nguyện bảo tồn bản sắc của mình, đồng thời vẫn cởi mở với thế giới.",
-  "say": "Trong bối cảnh toàn cầu hóa, nhiều người lo rằng giới trẻ gốc Việt đang bị cuốn hút bởi Halloween, Valentine hay Lễ Tạ ơn và dần quên đi các ngày lễ truyền thống. Tôi hiểu nỗi lo ấy, nhưng tôi không hoàn toàn đồng ý. Theo tôi, yêu thích lễ hội phương Tây không tự động khiến người trẻ xa rời cội nguồn; điều quyết định là cách gia đình và cộng đồng giữ gìn ngày lễ của dân tộc. Thứ nhất, người trẻ gốc Việt lớn lên giữa hai nền văn hóa, nên việc tham gia các ngày lễ ở trường, ở nơi làm việc là điều tự nhiên. Hồi nhỏ, năm nào tôi cũng hóa trang đi xin kẹo vào đêm Halloween, nhưng tôi vẫn háo hức chờ Tết Trung Thu để rước đèn với các em. Hai điều đó không loại trừ nhau. Thậm chí, Lễ Tạ ơn còn có tinh thần rất gần với người Việt: cả nhà quây quần và tri ân những gì mình đang có. Thứ hai, nếu ngày lễ truyền thống chỉ còn là hình thức, người trẻ mới thật sự xa rời. Một đứa trẻ chỉ được bảo “phải” chúc Tết ông bà mà không hiểu vì sao sẽ thấy Tết khô khan hơn Halloween với trang phục và kẹo. Ngược lại, khi được nghe truyền thuyết, được gói bánh, được hiểu ý nghĩa của lễ cúng gia tiên, các em sẽ thấy Tết có một chiều sâu mà không lễ hội nào thay thế được. Tuy nhiên, cũng phải thừa nhận rằng ở Mỹ, Tết chỉ là ngày nghỉ nếu rơi vào cuối tuần, còn Lễ Tạ ơn hay Giáng sinh thì cả xã hội cùng nghỉ và cùng ăn mừng. Đây là một bất lợi có thật. Vì vậy, cộng đồng người Việt cần chủ động hơn: tổ chức hội chợ Tết, đêm Trung Thu cho thiếu nhi, lớp tiếng Việt cuối tuần. Những hội Tết của người Việt ở California luôn náo nhiệt với múa lân và áo dài, thu hút cả những người không phải gốc Việt. Tóm lại, nỗi lo về việc người trẻ xa rời ngày lễ truyền thống là có cơ sở, nhưng nguyên nhân không nằm ở các ngày lễ phương Tây. Nếu chúng ta làm cho Tết và Trung Thu trở nên gần gũi, có ý nghĩa và vui vẻ, thế hệ trẻ sẽ tự nguyện bảo tồn bản sắc của mình, đồng thời vẫn cởi mở với thế giới.",
-  "voices": []
- },
- {
-  "page": "134-final-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi cuối kỳ — Bản cơ bản (LIHL 134)",
   "section": "Câu ví dụ · Example sentences (flashcards, mock exam)",
   "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
   "file": "134/audio/midterm-study-guide-essentials/chi-ay-luon-noi-chuyen-thang-than-nhung-khong-lam-ai-mat-long",
@@ -10395,42 +10215,6 @@ window.REC_ITEMS = [
   "voices": [
    "NF"
   ]
- },
- {
-  "page": "134-midterm-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi giữa kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/trong-thoi-dai-mang-xa-hoi-tinh-yeu-den-nhanh-nhung-cung-de-ra-di-theo-toi-mot-m-8b5c1e",
-  "speaker": "",
-  "text": "Trong thời đại mạng xã hội, tình yêu đến nhanh nhưng cũng dễ ra đi. Theo tôi, một mối quan hệ chỉ bền vững khi hai người hiểu chính mình, tôn trọng nhau và biết cách giải quyết bất đồng. Nét tính cách nổi bật nhất của tôi là thẳng thắn. Khi không vui, tôi thường nói ra ngay thay vì im lặng. Điều này giúp hai người không giữ những kỳ vọng ngầm mà đối phương không biết. Tuy nhiên, tôi cũng học được rằng thẳng thắn không có nghĩa là nói mà không suy nghĩ. Những chuyện tế nhị như tiền bạc hay gia đình cần được nói một cách hòa nhã và đúng lúc. Theo tôi, tiêu chuẩn quan trọng nhất để duy trì một mối quan hệ lành mạnh là sự bình đẳng. Hai người cần cùng ra quyết định, cùng chia sẻ việc nhà và thoả thuận rõ ràng về tài chính. Khi một người luôn phải nhường nhịn, mối quan hệ sẽ trở nên gò bó và dễ rạn nứt. Ranh giới cá nhân mà tôi mong đối phương tôn trọng nhất là không gian riêng. Tôi cần thời gian cho bạn bè, cho sở thích và cho chính mình. Tôi không muốn người yêu kiểm tra điện thoại hay áp đặt việc tôi nên gặp ai. Ngược lại, tôi cũng tôn trọng ranh giới của người ấy. Có người cho rằng yêu nhau thì phải chia sẻ mọi thứ. Dù vậy, tôi tin rằng chính sự tôn trọng ranh giới mới giữ được hoà khí lâu dài. Tóm lại, tình yêu bền vững không cần hoàn hảo; nó cần hai con người thẳng thắn, bình đẳng và biết lắng nghe nhau.",
-  "say": "Trong thời đại mạng xã hội, tình yêu đến nhanh nhưng cũng dễ ra đi. Theo tôi, một mối quan hệ chỉ bền vững khi hai người hiểu chính mình, tôn trọng nhau và biết cách giải quyết bất đồng. Nét tính cách nổi bật nhất của tôi là thẳng thắn. Khi không vui, tôi thường nói ra ngay thay vì im lặng. Điều này giúp hai người không giữ những kỳ vọng ngầm mà đối phương không biết. Tuy nhiên, tôi cũng học được rằng thẳng thắn không có nghĩa là nói mà không suy nghĩ. Những chuyện tế nhị như tiền bạc hay gia đình cần được nói một cách hòa nhã và đúng lúc. Theo tôi, tiêu chuẩn quan trọng nhất để duy trì một mối quan hệ lành mạnh là sự bình đẳng. Hai người cần cùng ra quyết định, cùng chia sẻ việc nhà và thoả thuận rõ ràng về tài chính. Khi một người luôn phải nhường nhịn, mối quan hệ sẽ trở nên gò bó và dễ rạn nứt. Ranh giới cá nhân mà tôi mong đối phương tôn trọng nhất là không gian riêng. Tôi cần thời gian cho bạn bè, cho sở thích và cho chính mình. Tôi không muốn người yêu kiểm tra điện thoại hay áp đặt việc tôi nên gặp ai. Ngược lại, tôi cũng tôn trọng ranh giới của người ấy. Có người cho rằng yêu nhau thì phải chia sẻ mọi thứ. Dù vậy, tôi tin rằng chính sự tôn trọng ranh giới mới giữ được hoà khí lâu dài. Tóm lại, tình yêu bền vững không cần hoàn hảo; nó cần hai con người thẳng thắn, bình đẳng và biết lắng nghe nhau.",
-  "voices": []
- },
- {
-  "page": "134-midterm-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi giữa kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/co-y-kien-cho-rang-bua-com-gia-dinh-hang-ngay-la-mot-ap-luc-khong-can-thiet-doi-394481",
-  "speaker": "",
-  "text": "Có ý kiến cho rằng bữa cơm gia đình hằng ngày là một áp lực không cần thiết đối với người trẻ bận rộn. Tôi không đồng ý với nhận định này. Theo tôi, bữa cơm gia đình vẫn là nền tảng gắn kết các thế hệ, miễn là chúng ta biết tổ chức nó một cách linh hoạt. Thứ nhất, bữa cơm là lúc cả nhà quây quần, chia sẻ chuyện trong ngày. Ông bà kể chuyện ngày xưa, cha mẹ hỏi han con cái, còn con cái có cơ hội nói ra nguyện vọng của mình. Ví dụ, trong gia đình tôi, nhiều bất đồng giữa tôi và bố mẹ đã được giải quyết nhẹ nhàng bên mâm cơm. Thứ hai, bữa cơm gia đình giữ gìn nề nếp gia phong. Trẻ em học cách mời ông bà, ăn nói ý tứ và chừng mực. Đây là những bài học mà trường học khó dạy được. Tuy nhiên, tôi hiểu vì sao nhiều người trẻ thấy áp lực. Họ làm việc cật lực, giờ giấc bấp bênh, và đôi khi cha mẹ quá khắt khe, bắt con phải về đúng giờ mỗi tối. Vì vậy, giải pháp không phải là bỏ bữa cơm gia đình, mà là làm cho nó linh hoạt hơn: cả nhà có thể thoả thuận ăn chung ba hoặc bốn tối mỗi tuần, hoặc một bữa sáng cuối tuần. Tóm lại, bữa cơm gia đình chỉ trở thành áp lực khi nó bị áp đặt. Khi được tổ chức với sự thông cảm và tôn trọng thời gian của mỗi người, nó vẫn là nơi giữ hoà khí và tình thân trong gia đình hiện đại.",
-  "say": "Có ý kiến cho rằng bữa cơm gia đình hằng ngày là một áp lực không cần thiết đối với người trẻ bận rộn. Tôi không đồng ý với nhận định này. Theo tôi, bữa cơm gia đình vẫn là nền tảng gắn kết các thế hệ, miễn là chúng ta biết tổ chức nó một cách linh hoạt. Thứ nhất, bữa cơm là lúc cả nhà quây quần, chia sẻ chuyện trong ngày. Ông bà kể chuyện ngày xưa, cha mẹ hỏi han con cái, còn con cái có cơ hội nói ra nguyện vọng của mình. Ví dụ, trong gia đình tôi, nhiều bất đồng giữa tôi và bố mẹ đã được giải quyết nhẹ nhàng bên mâm cơm. Thứ hai, bữa cơm gia đình giữ gìn nề nếp gia phong. Trẻ em học cách mời ông bà, ăn nói ý tứ và chừng mực. Đây là những bài học mà trường học khó dạy được. Tuy nhiên, tôi hiểu vì sao nhiều người trẻ thấy áp lực. Họ làm việc cật lực, giờ giấc bấp bênh, và đôi khi cha mẹ quá khắt khe, bắt con phải về đúng giờ mỗi tối. Vì vậy, giải pháp không phải là bỏ bữa cơm gia đình, mà là làm cho nó linh hoạt hơn: cả nhà có thể thoả thuận ăn chung ba hoặc bốn tối mỗi tuần, hoặc một bữa sáng cuối tuần. Tóm lại, bữa cơm gia đình chỉ trở thành áp lực khi nó bị áp đặt. Khi được tổ chức với sự thông cảm và tôn trọng thời gian của mỗi người, nó vẫn là nơi giữ hoà khí và tình thân trong gia đình hiện đại.",
-  "voices": []
- },
- {
-  "page": "134-midterm-study-guide-essentials",
-  "day": "LIHL 134",
-  "title": "Ôn thi giữa kỳ — Bản cơ bản (LIHL 134)",
-  "section": "Viết · Model writing",
-  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
-  "file": "134/audio/midterm-study-guide-essentials/ngay-nay-nhieu-ban-tre-muon-mot-hon-le-toi-gian-trong-khi-cha-me-lai-mong-mot-da-3e93e2",
-  "speaker": "",
-  "text": "Ngày nay, nhiều bạn trẻ muốn một hôn lễ tối giản, trong khi cha mẹ lại mong một đám cưới truyền thống với đầy đủ nghi thức. Theo tôi, hai mong muốn này có thể dung hòa nếu cả hai thế hệ cùng lắng nghe nhau. Trong tương lai, tôi mong có một đám cưới ấm cúng, mộc mạc, chỉ mời người thân và bạn bè thân thiết. Tôi không thích một đám cưới phô trương với hàng trăm khách mà mình không quen. Số tiền tiết kiệm được, vợ chồng tôi có thể dùng để mua nhà hoặc đi du lịch. Tuy vậy, có một nghi thức truyền thống mà tôi chắc chắn muốn giữ lại: lễ gia tiên. Đây là phần thiêng liêng nhất của đám cưới, khi cô dâu chú rể thắp hương báo cáo với tổ tiên và bày tỏ lòng biết ơn với ông bà, cha mẹ. Tôi cũng thích mâm trầu cau trong lễ ăn hỏi vì nó là biểu tượng đẹp của tình nghĩa vợ chồng. Để dung hòa kỳ vọng của cha mẹ với mong muốn riêng của cô dâu chú rể, theo tôi, hai bên cần thoả thuận từ sớm. Con cái nên nói rõ nguyện vọng của mình một cách hòa nhã, còn cha mẹ nên thông cảm và không áp đặt. Ví dụ, gia đình có thể giữ các nghi lễ chính như chạm ngõ, ăn hỏi, lễ gia tiên và rước dâu, nhưng tổ chức tiệc cưới nhỏ và đơn giản. Tóm lại, một đám cưới đẹp không phải là đám cưới cầu kỳ nhất, mà là đám cưới giữ được hoà khí giữa hai gia đình và ý nghĩa thiêng liêng của truyền thống.",
-  "say": "Ngày nay, nhiều bạn trẻ muốn một hôn lễ tối giản, trong khi cha mẹ lại mong một đám cưới truyền thống với đầy đủ nghi thức. Theo tôi, hai mong muốn này có thể dung hòa nếu cả hai thế hệ cùng lắng nghe nhau. Trong tương lai, tôi mong có một đám cưới ấm cúng, mộc mạc, chỉ mời người thân và bạn bè thân thiết. Tôi không thích một đám cưới phô trương với hàng trăm khách mà mình không quen. Số tiền tiết kiệm được, vợ chồng tôi có thể dùng để mua nhà hoặc đi du lịch. Tuy vậy, có một nghi thức truyền thống mà tôi chắc chắn muốn giữ lại: lễ gia tiên. Đây là phần thiêng liêng nhất của đám cưới, khi cô dâu chú rể thắp hương báo cáo với tổ tiên và bày tỏ lòng biết ơn với ông bà, cha mẹ. Tôi cũng thích mâm trầu cau trong lễ ăn hỏi vì nó là biểu tượng đẹp của tình nghĩa vợ chồng. Để dung hòa kỳ vọng của cha mẹ với mong muốn riêng của cô dâu chú rể, theo tôi, hai bên cần thoả thuận từ sớm. Con cái nên nói rõ nguyện vọng của mình một cách hòa nhã, còn cha mẹ nên thông cảm và không áp đặt. Ví dụ, gia đình có thể giữ các nghi lễ chính như chạm ngõ, ăn hỏi, lễ gia tiên và rước dâu, nhưng tổ chức tiệc cưới nhỏ và đơn giản. Tóm lại, một đám cưới đẹp không phải là đám cưới cầu kỳ nhất, mà là đám cưới giữ được hoà khí giữa hai gia đình và ý nghĩa thiêng liêng của truyền thống.",
-  "voices": []
  },
  {
   "page": "134-midterm-study-guide-essentials",
