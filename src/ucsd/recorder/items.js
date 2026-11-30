@@ -11,7 +11,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "gia đình",
   "say": "gia đình",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -23,7 +25,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "ông bà nội",
   "say": "ông bà nội",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -35,7 +39,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "ông bà ngoại",
   "say": "ông bà ngoại",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -47,7 +53,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cô, dì",
   "say": "cô, dì",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -59,7 +67,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chú, bác, cậu",
   "say": "chú, bác, cậu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -71,7 +81,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "anh chị em họ",
   "say": "anh chị em họ",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -83,7 +95,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cháu trai",
   "say": "cháu trai",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -95,7 +109,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cháu gái",
   "say": "cháu gái",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -107,7 +123,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chị dâu",
   "say": "chị dâu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -119,7 +137,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "anh rể",
   "say": "anh rể",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -131,7 +151,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "độc thân",
   "say": "độc thân",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -143,7 +165,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kết hôn",
   "say": "kết hôn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -155,7 +179,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "ly hôn",
   "say": "ly hôn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -167,7 +193,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giáo viên",
   "say": "giáo viên",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -179,7 +207,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sinh viên",
   "say": "sinh viên",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -191,7 +221,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kỹ sư",
   "say": "kỹ sư",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -203,7 +235,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "bác sĩ",
   "say": "bác sĩ",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -215,7 +249,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "y tá",
   "say": "y tá",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -227,7 +263,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "đầu bếp",
   "say": "đầu bếp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -239,7 +277,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "luật sư",
   "say": "luật sư",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -251,7 +291,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thợ làm móng",
   "say": "thợ làm móng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -263,7 +305,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "việc nhà",
   "say": "việc nhà",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -275,7 +319,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nấu cơm",
   "say": "nấu cơm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -287,7 +333,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "rửa chén",
   "say": "rửa chén",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -299,7 +347,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "quét nhà",
   "say": "quét nhà",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -311,7 +361,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giặt quần áo, giặt đồ",
   "say": "giặt quần áo, giặt đồ",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -323,7 +375,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "dọn phòng",
   "say": "dọn phòng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -335,7 +389,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kinh doanh",
   "say": "kinh doanh",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -347,7 +403,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "khoa học máy tính",
   "say": "khoa học máy tính",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -359,7 +417,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sinh học",
   "say": "sinh học",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -371,7 +431,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thiết kế",
   "say": "thiết kế",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -383,7 +445,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giáo dục",
   "say": "giáo dục",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -395,7 +459,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "khoa học dữ liệu",
   "say": "khoa học dữ liệu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -407,7 +473,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "quan hệ quốc tế",
   "say": "quan hệ quốc tế",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -419,7 +487,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "lịch học",
   "say": "lịch học",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -431,7 +501,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "học kỳ",
   "say": "học kỳ",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -443,7 +515,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thư viện",
   "say": "thư viện",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -455,7 +529,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thực hành",
   "say": "thực hành",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -467,7 +543,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thoải mái",
   "say": "thoải mái",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -479,7 +557,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tốt nghiệp",
   "say": "tốt nghiệp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -491,7 +571,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "lễ tết",
   "say": "lễ tết",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -503,7 +585,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Nguyên Đán",
   "say": "Tết Nguyên Đán",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -515,7 +599,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trung thu",
   "say": "Trung thu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -527,7 +613,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Giao thừa",
   "say": "Giao thừa",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -539,7 +627,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "âm lịch",
   "say": "âm lịch",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -551,7 +641,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tháng Chạp",
   "say": "tháng Chạp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -563,7 +655,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Táo quân",
   "say": "Táo quân",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -575,7 +669,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cá chép",
   "say": "cá chép",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -587,7 +683,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "gia tiên",
   "say": "gia tiên",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -599,7 +697,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "vàng mã",
   "say": "vàng mã",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -611,7 +711,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cúng",
   "say": "cúng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -623,7 +725,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tiễn",
   "say": "tiễn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -635,7 +739,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kiêng",
   "say": "kiêng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -647,7 +753,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "rước đèn lồng",
   "say": "rước đèn lồng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -659,7 +767,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chuẩn bị",
   "say": "chuẩn bị",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -671,7 +781,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "mua sắm",
   "say": "mua sắm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -683,7 +795,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "trang hoàng",
   "say": "trang hoàng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -695,7 +809,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sum họp",
   "say": "sum họp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -707,7 +823,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "diễn ra",
   "say": "diễn ra",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -719,7 +837,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "may mắn",
   "say": "may mắn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -731,7 +851,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh làm nghề gì?",
   "say": "Anh làm nghề gì?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -743,7 +865,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi là một giáo viên.",
   "say": "Tôi là một giáo viên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -755,7 +879,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh đã có gia đình chưa?",
   "say": "Anh đã có gia đình chưa?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -767,7 +893,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Rồi. Tôi đã có gia đình rồi.",
   "say": "Rồi. Tôi đã có gia đình rồi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -779,7 +907,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chưa. Tôi chưa có gia đình.",
   "say": "Chưa. Tôi chưa có gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -791,7 +921,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Học sinh không được sử dụng điện thoại trong giờ học.",
   "say": "Học sinh không được sử dụng điện thoại trong giờ học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -803,7 +935,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba mẹ bắt tôi dọn phòng mỗi tuần.",
   "say": "Ba mẹ bắt tôi dọn phòng mỗi tuần.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -815,7 +949,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hôm nay là Chủ nhật, em không cần phải đi học.",
   "say": "Hôm nay là Chủ nhật, em không cần phải đi học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -827,7 +963,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bạn học ngành gì?",
   "say": "Bạn học ngành gì?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -839,7 +977,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình học ngành sinh học.",
   "say": "Mình học ngành sinh học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -851,7 +991,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chuyên ngành của mình là kinh doanh quốc tế.",
   "say": "Chuyên ngành của mình là kinh doanh quốc tế.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -863,7 +1005,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Học kỳ này bạn học mấy lớp?",
   "say": "Học kỳ này bạn học mấy lớp?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -875,7 +1019,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Học kỳ này mình học ba lớp.",
   "say": "Học kỳ này mình học ba lớp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -887,7 +1033,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bạn là sinh viên năm thứ mấy?",
   "say": "Bạn là sinh viên năm thứ mấy?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -899,7 +1047,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình là sinh viên năm thứ ba.",
   "say": "Mình là sinh viên năm thứ ba.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -911,7 +1061,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Phở bò ngon hơn phở gà.",
   "say": "Phở bò ngon hơn phở gà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -923,7 +1075,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nam chạy nhanh hơn Linh.",
   "say": "Nam chạy nhanh hơn Linh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -935,7 +1089,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bánh mì Việt ngon nhất trên thế giới.",
   "say": "Bánh mì Việt ngon nhất trên thế giới.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -947,7 +1103,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy là người học chăm nhất lớp.",
   "say": "Cô ấy là người học chăm nhất lớp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -959,7 +1117,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Người Việt mua cá chép để tiễn ông Táo về trời.",
   "say": "Người Việt mua cá chép để tiễn ông Táo về trời.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -971,7 +1131,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mọi người làm lễ Giao thừa để chào tạm biệt năm cũ và đón năm mới.",
   "say": "Mọi người làm lễ Giao thừa để chào tạm biệt năm cũ và đón năm mới.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -983,7 +1145,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi là giáo viên tiếng Việt ở một trường đại học.",
   "say": "Tôi là giáo viên tiếng Việt ở một trường đại học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -995,7 +1159,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tiệm ăn này khá đông khách vào cuối tuần.",
   "say": "Tiệm ăn này khá đông khách vào cuối tuần.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1007,7 +1173,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Vào cuối tuần, tiệm ăn này khá đông khách.",
   "say": "Vào cuối tuần, tiệm ăn này khá đông khách.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1019,7 +1187,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trong giờ học, học sinh không được sử dụng điện thoại.",
   "say": "Trong giờ học, học sinh không được sử dụng điện thoại.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1031,7 +1201,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chuyên ngành của mình tại trường đại học là Kinh doanh quốc tế.",
   "say": "Chuyên ngành của mình tại trường đại học là Kinh doanh quốc tế.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1043,7 +1215,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Học kỳ này bạn học tất cả mấy lớp?",
   "say": "Học kỳ này bạn học tất cả mấy lớp?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1055,7 +1229,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình là sinh viên năm thứ hai ngành Ngôn ngữ học.",
   "say": "Mình là sinh viên năm thứ hai ngành Ngôn ngữ học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1067,7 +1243,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đối với tôi, phở bò ngon hơn phở gà rất nhiều.",
   "say": "Đối với tôi, phở bò ngon hơn phở gà rất nhiều.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1079,7 +1257,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Phở bò ngon hơn phở gà rất nhiều đối với tôi.",
   "say": "Phở bò ngon hơn phở gà rất nhiều đối với tôi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1091,7 +1271,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Người Việt mua cá chép vào ngày 23 tháng Chạp để tiễn ông Táo về trời.",
   "say": "Người Việt mua cá chép vào ngày 23 tháng Chạp để tiễn ông Táo về trời.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1103,7 +1285,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Vào ngày 23 tháng Chạp, người Việt mua cá chép để tiễn ông Táo về trời.",
   "say": "Vào ngày 23 tháng Chạp, người Việt mua cá chép để tiễn ông Táo về trời.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1115,7 +1299,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Người Việt mua cá chép để tiễn ông Táo về trời vào ngày 23 tháng Chạp.",
   "say": "Người Việt mua cá chép để tiễn ông Táo về trời vào ngày 23 tháng Chạp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1127,7 +1313,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Trung Thu. Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày mười lăm tháng tám âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng. Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em.",
   "say": "Tết Trung Thu. Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày mười lăm tháng tám âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng. Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1139,7 +1327,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết của gia đình Linh. Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên. Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui.",
   "say": "Tết của gia đình Linh. Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên. Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1187,7 +1377,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Gia đình tôi có năm người.",
   "say": "Gia đình tôi có năm người.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1199,7 +1391,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cuối tuần tôi thăm ông bà nội.",
   "say": "Cuối tuần tôi thăm ông bà nội.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1211,7 +1405,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ông bà ngoại tôi sống ở Hà Nội.",
   "say": "Ông bà ngoại tôi sống ở Hà Nội.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1223,7 +1419,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Dì tôi là y tá.",
   "say": "Dì tôi là y tá.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1235,7 +1433,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chú tôi là bác sĩ.",
   "say": "Chú tôi là bác sĩ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1247,7 +1447,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh chị em họ của tôi sống ở California.",
   "say": "Anh chị em họ của tôi sống ở California.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1259,7 +1461,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cháu trai tôi hai tuổi.",
   "say": "Cháu trai tôi hai tuổi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1271,7 +1475,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cháu gái tôi thích vẽ.",
   "say": "Cháu gái tôi thích vẽ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1283,7 +1489,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị dâu tôi là giáo viên.",
   "say": "Chị dâu tôi là giáo viên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1295,7 +1503,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh rể tôi làm đầu bếp.",
   "say": "Anh rể tôi làm đầu bếp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1307,7 +1517,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy vẫn còn độc thân.",
   "say": "Anh ấy vẫn còn độc thân.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1319,7 +1531,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị tôi đã kết hôn.",
   "say": "Chị tôi đã kết hôn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1331,7 +1545,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy đã ly hôn hai năm rồi.",
   "say": "Cô ấy đã ly hôn hai năm rồi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1343,7 +1559,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ tôi là giáo viên.",
   "say": "Mẹ tôi là giáo viên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1355,7 +1573,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi là sinh viên năm thứ ba.",
   "say": "Tôi là sinh viên năm thứ ba.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1367,7 +1587,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba tôi là kỹ sư.",
   "say": "Ba tôi là kỹ sư.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1379,7 +1601,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị ấy là bác sĩ.",
   "say": "Chị ấy là bác sĩ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1391,7 +1615,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Dì tôi làm y tá ở bệnh viện.",
   "say": "Dì tôi làm y tá ở bệnh viện.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1403,7 +1629,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh rể tôi là đầu bếp.",
   "say": "Anh rể tôi là đầu bếp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1415,7 +1643,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy làm luật sư.",
   "say": "Anh ấy làm luật sư.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1427,7 +1657,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy là thợ làm móng.",
   "say": "Cô ấy là thợ làm móng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1439,7 +1671,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cuối tuần cả nhà làm việc nhà.",
   "say": "Cuối tuần cả nhà làm việc nhà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1451,7 +1685,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ tôi nấu cơm mỗi tối.",
   "say": "Mẹ tôi nấu cơm mỗi tối.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1463,7 +1699,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi rửa chén sau bữa tối.",
   "say": "Tôi rửa chén sau bữa tối.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1475,7 +1713,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Em trai tôi quét nhà.",
   "say": "Em trai tôi quét nhà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1487,7 +1727,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi giặt quần áo vào Chủ nhật.",
   "say": "Tôi giặt quần áo vào Chủ nhật.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1499,7 +1741,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi dọn phòng mỗi tuần.",
   "say": "Tôi dọn phòng mỗi tuần.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1511,7 +1755,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Em trai tôi muốn học kinh doanh.",
   "say": "Em trai tôi muốn học kinh doanh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1523,7 +1769,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy học khoa học máy tính.",
   "say": "Anh ấy học khoa học máy tính.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1535,7 +1783,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị ấy học ngành thiết kế.",
   "say": "Chị ấy học ngành thiết kế.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1547,7 +1797,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ tôi học giáo dục.",
   "say": "Mẹ tôi học giáo dục.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1559,7 +1811,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy học khoa học dữ liệu.",
   "say": "Anh ấy học khoa học dữ liệu.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1571,7 +1825,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chuyên ngành của mình là quan hệ quốc tế.",
   "say": "Chuyên ngành của mình là quan hệ quốc tế.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1583,7 +1839,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lịch học của mình rất bận.",
   "say": "Lịch học của mình rất bận.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1595,7 +1853,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình học ở thư viện.",
   "say": "Mình học ở thư viện.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1607,7 +1867,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình thực hành tiếng Việt mỗi ngày.",
   "say": "Mình thực hành tiếng Việt mỗi ngày.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1619,7 +1881,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cuối tuần mình thấy thoải mái.",
   "say": "Cuối tuần mình thấy thoải mái.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1631,7 +1895,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình sẽ tốt nghiệp vào mùa xuân.",
   "say": "Mình sẽ tốt nghiệp vào mùa xuân.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1643,7 +1909,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Gia đình tôi luôn sum họp vào các dịp lễ tết.",
   "say": "Gia đình tôi luôn sum họp vào các dịp lễ tết.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1655,7 +1923,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Nguyên Đán là ngày lễ lớn nhất của người Việt.",
   "say": "Tết Nguyên Đán là ngày lễ lớn nhất của người Việt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1667,7 +1937,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trẻ em rất thích Tết Trung thu.",
   "say": "Trẻ em rất thích Tết Trung thu.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1679,7 +1951,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đêm Giao thừa, cả nhà thức đến mười hai giờ.",
   "say": "Đêm Giao thừa, cả nhà thức đến mười hai giờ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1691,7 +1965,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Trung thu là ngày mười lăm tháng Tám âm lịch.",
   "say": "Tết Trung thu là ngày mười lăm tháng Tám âm lịch.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1703,7 +1979,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tháng Chạp là tháng cuối cùng của năm âm lịch.",
   "say": "Tháng Chạp là tháng cuối cùng của năm âm lịch.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1715,7 +1993,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ngày hai mươi ba tháng Chạp, Táo quân về trời.",
   "say": "Ngày hai mươi ba tháng Chạp, Táo quân về trời.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1727,7 +2007,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Người Việt thả cá chép để tiễn ông Táo.",
   "say": "Người Việt thả cá chép để tiễn ông Táo.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1739,7 +2021,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ngày Tết, mọi người thắp hương cho gia tiên.",
   "say": "Ngày Tết, mọi người thắp hương cho gia tiên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1751,7 +2035,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bà tôi mua vàng mã để cúng.",
   "say": "Bà tôi mua vàng mã để cúng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1763,7 +2049,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ tôi cúng gia tiên vào đêm Giao thừa.",
   "say": "Mẹ tôi cúng gia tiên vào đêm Giao thừa.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1775,7 +2063,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng tôi ra sân bay tiễn chị tôi.",
   "say": "Chúng tôi ra sân bay tiễn chị tôi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1787,7 +2077,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ngày Tết, nhiều người kiêng quét nhà.",
   "say": "Ngày Tết, nhiều người kiêng quét nhà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1799,7 +2091,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tối nay các em nhỏ đi rước đèn lồng.",
   "say": "Tối nay các em nhỏ đi rước đèn lồng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1811,7 +2105,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cả nhà cùng chuẩn bị đón Tết.",
   "say": "Cả nhà cùng chuẩn bị đón Tết.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1823,7 +2119,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trước Tết, mọi người đi chợ mua sắm.",
   "say": "Trước Tết, mọi người đi chợ mua sắm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1835,7 +2133,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng tôi trang hoàng nhà cửa bằng hoa đào.",
   "say": "Chúng tôi trang hoàng nhà cửa bằng hoa đào.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1847,7 +2147,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết là dịp gia đình sum họp.",
   "say": "Tết là dịp gia đình sum họp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1859,7 +2161,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ hội diễn ra vào cuối tuần này.",
   "say": "Lễ hội diễn ra vào cuối tuần này.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-final-study-guide-essentials",
@@ -1871,7 +2175,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúc bạn năm mới nhiều may mắn!",
   "say": "Chúc bạn năm mới nhiều may mắn!",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "114-midterm-study-guide-exam-prep",
@@ -3884,7 +4190,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thân thiện",
   "say": "thân thiện",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3896,7 +4204,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "hoà đồng",
   "say": "hoà đồng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3908,7 +4218,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "dễ tính",
   "say": "dễ tính",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3920,7 +4232,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tốt bụng",
   "say": "tốt bụng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3932,7 +4246,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chu đáo",
   "say": "chu đáo",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3944,7 +4260,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chân thành",
   "say": "chân thành",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3956,7 +4274,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kiên nhẫn",
   "say": "kiên nhẫn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3968,7 +4288,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thiếu kiên nhẫn",
   "say": "thiếu kiên nhẫn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3980,7 +4302,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "siêng năng",
   "say": "siêng năng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -3992,7 +4316,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "năng động",
   "say": "năng động",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4004,7 +4330,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nóng tính",
   "say": "nóng tính",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4016,7 +4344,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "khó tính",
   "say": "khó tính",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4028,7 +4358,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "lạnh lùng",
   "say": "lạnh lùng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4040,7 +4372,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nhạt nhẽo",
   "say": "nhạt nhẽo",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4052,7 +4386,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nghiêm túc",
   "say": "nghiêm túc",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4064,7 +4400,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nghiêm khắc",
   "say": "nghiêm khắc",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4076,7 +4414,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "hài hước",
   "say": "hài hước",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4088,7 +4428,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tò mò",
   "say": "tò mò",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4100,7 +4442,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "ham học hỏi",
   "say": "ham học hỏi",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4112,7 +4456,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "hẹp hòi",
   "say": "hẹp hòi",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4124,7 +4470,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "trách nhiệm",
   "say": "trách nhiệm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4136,7 +4484,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sở thích",
   "say": "sở thích",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4148,7 +4498,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "quốc tịch",
   "say": "quốc tịch",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4160,7 +4512,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cơ hội",
   "say": "cơ hội",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4172,7 +4526,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "trải nghiệm",
   "say": "trải nghiệm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4184,7 +4540,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kiến thức",
   "say": "kiến thức",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4196,7 +4554,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giao tiếp",
   "say": "giao tiếp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4208,7 +4568,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nghiên cứu",
   "say": "nghiên cứu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4220,7 +4582,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cải thiện",
   "say": "cải thiện",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4232,7 +4596,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giáo viên",
   "say": "giáo viên",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4244,7 +4610,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kĩ sư",
   "say": "kĩ sư",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4256,7 +4624,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tình hình",
   "say": "tình hình",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4268,7 +4638,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "thuê nhà",
   "say": "thuê nhà",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4280,7 +4652,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "ký túc xá",
   "say": "ký túc xá",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4292,7 +4666,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tiện nghi",
   "say": "tiện nghi",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4304,7 +4680,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "mạng xã hội",
   "say": "mạng xã hội",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4316,7 +4694,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "đối xử",
   "say": "đối xử",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4328,7 +4708,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "kiểm soát",
   "say": "kiểm soát",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4340,7 +4722,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "duyệt",
   "say": "duyệt",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4352,7 +4736,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tịch thu",
   "say": "tịch thu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4364,7 +4750,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tự do",
   "say": "tự do",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4376,7 +4764,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "quy tắc",
   "say": "quy tắc",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4388,7 +4778,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "khách quan",
   "say": "khách quan",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4400,7 +4792,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "bạo lực",
   "say": "bạo lực",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4412,7 +4806,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tổ chức",
   "say": "tổ chức",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4424,7 +4820,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Nguyên Đán",
   "say": "Tết Nguyên Đán",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4436,7 +4834,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Trung Thu",
   "say": "Tết Trung Thu",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4448,7 +4848,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ Giáng sinh",
   "say": "Lễ Giáng sinh",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4460,7 +4862,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sinh nhật",
   "say": "sinh nhật",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4472,7 +4876,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "lễ kỷ niệm",
   "say": "lễ kỷ niệm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4484,7 +4890,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "buổi họp mặt",
   "say": "buổi họp mặt",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4496,7 +4904,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "diễn ra",
   "say": "diễn ra",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4508,7 +4918,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "háo hức",
   "say": "háo hức",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4520,7 +4932,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "phong tục",
   "say": "phong tục",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4532,7 +4946,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nguồn gốc",
   "say": "nguồn gốc",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4544,7 +4960,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "truyền thuyết",
   "say": "truyền thuyết",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4556,7 +4974,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "giữ gìn",
   "say": "giữ gìn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4568,7 +4988,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "trân trọng",
   "say": "trân trọng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4580,7 +5002,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sum họp",
   "say": "sum họp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4592,7 +5016,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "quây quần",
   "say": "quây quần",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4604,7 +5030,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi học tiếng Việt để nghiên cứu và sống ở Việt Nam trong tương lai.",
   "say": "Tôi học tiếng Việt để nghiên cứu và sống ở Việt Nam trong tương lai.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4616,7 +5044,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sở dĩ tôi học tiếng Việt là vì tôi muốn nghiên cứu và sống ở Việt Nam trong tương lai.",
   "say": "Sở dĩ tôi học tiếng Việt là vì tôi muốn nghiên cứu và sống ở Việt Nam trong tương lai.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4628,7 +5058,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sở dĩ mình yêu thích Tết Nguyên Đán là vì đây là dịp gia đình sum họp.",
   "say": "Sở dĩ mình yêu thích Tết Nguyên Đán là vì đây là dịp gia đình sum họp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4640,7 +5072,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy vừa hài hước vừa chu đáo.",
   "say": "Cô ấy vừa hài hước vừa chu đáo.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4652,7 +5086,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Giảng viên mới của lớp mình vừa năng động vừa thân thiện.",
   "say": "Giảng viên mới của lớp mình vừa năng động vừa thân thiện.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4664,7 +5100,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình thấy rất vui khi cả nhà quây quần bên nhau.",
   "say": "Mình thấy rất vui khi cả nhà quây quần bên nhau.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4676,7 +5114,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Theo mình thì bạn nên kiên nhẫn hơn khi giao tiếp.",
   "say": "Theo mình thì bạn nên kiên nhẫn hơn khi giao tiếp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4688,7 +5128,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nếu là mình thì mình sẽ về nhà ăn Tết với gia đình.",
   "say": "Nếu là mình thì mình sẽ về nhà ăn Tết với gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4700,7 +5142,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hãy giữ liên lạc với mình nhé!",
   "say": "Hãy giữ liên lạc với mình nhé!",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4712,7 +5156,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hãy học chăm chỉ để thành công nhé!",
   "say": "Hãy học chăm chỉ để thành công nhé!",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4724,7 +5170,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đừng đi ra ngoài sau mười giờ tối, không an toàn đâu.",
   "say": "Đừng đi ra ngoài sau mười giờ tối, không an toàn đâu.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4736,7 +5184,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đừng quên tắt điện khi ra khỏi phòng.",
   "say": "Đừng quên tắt điện khi ra khỏi phòng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4748,7 +5198,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba mẹ nhớ giữ gìn sức khỏe nhé.",
   "say": "Ba mẹ nhớ giữ gìn sức khỏe nhé.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4760,7 +5212,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhớ gọi điện về cho mẹ khi con tới nơi nhé.",
   "say": "Nhớ gọi điện về cho mẹ khi con tới nơi nhé.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4772,7 +5226,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy không chỉ hòa đồng mà còn rất chu đáo với bạn bè.",
   "say": "Cô ấy không chỉ hòa đồng mà còn rất chu đáo với bạn bè.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4784,7 +5240,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết không những là dịp sum họp mà còn là dịp để nhớ về tổ tiên.",
   "say": "Tết không những là dịp sum họp mà còn là dịp để nhớ về tổ tiên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4796,7 +5254,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lâu lắm rồi chúng ta không gặp nhau. Hôm nay gặp anh ở đây, không thể không uống rượu.",
   "say": "Lâu lắm rồi chúng ta không gặp nhau. Hôm nay gặp anh ở đây, không thể không uống rượu.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4808,7 +5268,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy nhắn tin nhiều lần quá, tôi không thể không trả lời.",
   "say": "Cô ấy nhắn tin nhiều lần quá, tôi không thể không trả lời.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4820,7 +5282,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đã nhắc đến Tết, không thể không nghĩ đến những phong bao lì xì đỏ.",
   "say": "Đã nhắc đến Tết, không thể không nghĩ đến những phong bao lì xì đỏ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4832,7 +5296,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy muốn trở thành ca sĩ.",
   "say": "Cô ấy muốn trở thành ca sĩ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4844,7 +5310,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Việt Nam đã trở thành một điểm đến du lịch nổi tiếng.",
   "say": "Việt Nam đã trở thành một điểm đến du lịch nổi tiếng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4856,7 +5324,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy trở nên tự tin hơn sau khi tốt nghiệp.",
   "say": "Cô ấy trở nên tự tin hơn sau khi tốt nghiệp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4868,7 +5338,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhạc trẻ Việt Nam trở nên phổ biến hơn với khán giả quốc tế.",
   "say": "Nhạc trẻ Việt Nam trở nên phổ biến hơn với khán giả quốc tế.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4880,7 +5352,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Dù sống ở bất kỳ đâu, người Việt vẫn luôn giữ gìn giá trị của ngày Tết.",
   "say": "Dù sống ở bất kỳ đâu, người Việt vẫn luôn giữ gìn giá trị của ngày Tết.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4892,7 +5366,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Dù lịch học ở đại học rất bận, mình vẫn gọi điện về cho gia đình mỗi tuần.",
   "say": "Dù lịch học ở đại học rất bận, mình vẫn gọi điện về cho gia đình mỗi tuần.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4964,7 +5440,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hàng xóm của tôi rất thân thiện.",
   "say": "Hàng xóm của tôi rất thân thiện.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4976,7 +5454,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bạn cùng phòng của tôi rất hoà đồng.",
   "say": "Bạn cùng phòng của tôi rất hoà đồng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -4988,7 +5468,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba mẹ tôi khá dễ tính.",
   "say": "Ba mẹ tôi khá dễ tính.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5000,7 +5482,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy rất tốt bụng.",
   "say": "Cô ấy rất tốt bụng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5012,7 +5496,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ rất chu đáo với cả nhà.",
   "say": "Mẹ rất chu đáo với cả nhà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5024,7 +5510,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cảm ơn bạn đã chân thành giúp mình.",
   "say": "Cảm ơn bạn đã chân thành giúp mình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5036,7 +5524,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô giáo rất kiên nhẫn với học sinh.",
   "say": "Cô giáo rất kiên nhẫn với học sinh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5048,7 +5538,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy hơi thiếu kiên nhẫn.",
   "say": "Anh ấy hơi thiếu kiên nhẫn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5060,7 +5552,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bạn ấy rất siêng năng, ngày nào cũng học bài.",
   "say": "Bạn ấy rất siêng năng, ngày nào cũng học bài.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5072,7 +5566,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bà tôi rất năng động.",
   "say": "Bà tôi rất năng động.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5084,7 +5580,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba tôi hơi nóng tính.",
   "say": "Ba tôi hơi nóng tính.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5096,7 +5594,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bà ngoại tôi khá khó tính.",
   "say": "Bà ngoại tôi khá khó tính.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5108,7 +5608,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy trông lạnh lùng nhưng rất tốt bụng.",
   "say": "Anh ấy trông lạnh lùng nhưng rất tốt bụng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5120,7 +5622,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bộ phim này nhạt nhẽo quá.",
   "say": "Bộ phim này nhạt nhẽo quá.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5132,7 +5636,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy nghiêm túc trong công việc.",
   "say": "Anh ấy nghiêm túc trong công việc.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5144,7 +5650,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô giáo tôi rất nghiêm khắc.",
   "say": "Cô giáo tôi rất nghiêm khắc.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5156,7 +5664,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Thầy giáo của tôi rất hài hước.",
   "say": "Thầy giáo của tôi rất hài hước.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5168,7 +5678,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Em bé rất tò mò về mọi thứ.",
   "say": "Em bé rất tò mò về mọi thứ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5180,7 +5692,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Em tôi rất ham học hỏi.",
   "say": "Em tôi rất ham học hỏi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5192,7 +5706,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đừng hẹp hòi, hãy lắng nghe ý kiến của người khác.",
   "say": "Đừng hẹp hòi, hãy lắng nghe ý kiến của người khác.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5204,7 +5720,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị tôi là người có trách nhiệm.",
   "say": "Chị tôi là người có trách nhiệm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5216,7 +5734,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sở thích của tôi là đọc sách.",
   "say": "Sở thích của tôi là đọc sách.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5228,7 +5748,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Quốc tịch của bạn là gì?",
   "say": "Quốc tịch của bạn là gì?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5240,7 +5762,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đây là cơ hội tốt để luyện nói.",
   "say": "Đây là cơ hội tốt để luyện nói.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5252,7 +5776,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chuyến đi là một trải nghiệm đẹp.",
   "say": "Chuyến đi là một trải nghiệm đẹp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5264,7 +5790,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đọc sách giúp tôi có thêm kiến thức.",
   "say": "Đọc sách giúp tôi có thêm kiến thức.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5276,7 +5804,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi học tiếng Việt để giao tiếp với gia đình.",
   "say": "Tôi học tiếng Việt để giao tiếp với gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5288,7 +5818,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị ấy nghiên cứu về văn hoá Việt Nam.",
   "say": "Chị ấy nghiên cứu về văn hoá Việt Nam.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5300,7 +5832,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi muốn cải thiện tiếng Việt của mình.",
   "say": "Tôi muốn cải thiện tiếng Việt của mình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5312,7 +5846,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy là giáo viên tiếng Anh.",
   "say": "Cô ấy là giáo viên tiếng Anh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5324,7 +5860,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh tôi là kĩ sư phần mềm.",
   "say": "Anh tôi là kĩ sư phần mềm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5336,7 +5874,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tình hình học tập của mình khá tốt.",
   "say": "Tình hình học tập của mình khá tốt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5348,7 +5888,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình định thuê nhà gần trường.",
   "say": "Mình định thuê nhà gần trường.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5360,7 +5902,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mình ở ký túc xá của trường.",
   "say": "Mình ở ký túc xá của trường.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5372,7 +5916,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Phòng này có đầy đủ tiện nghi.",
   "say": "Phòng này có đầy đủ tiện nghi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5384,7 +5930,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sinh viên dùng mạng xã hội mỗi ngày.",
   "say": "Sinh viên dùng mạng xã hội mỗi ngày.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5396,7 +5944,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hãy đối xử tốt với mọi người.",
   "say": "Hãy đối xử tốt với mọi người.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5408,7 +5958,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đừng kiểm soát con quá chặt.",
   "say": "Đừng kiểm soát con quá chặt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5420,7 +5972,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhà trường duyệt kế hoạch của chúng tôi.",
   "say": "Nhà trường duyệt kế hoạch của chúng tôi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5432,7 +5986,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Thầy giáo tịch thu điện thoại của em ấy.",
   "say": "Thầy giáo tịch thu điện thoại của em ấy.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5444,7 +6000,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sinh viên có nhiều tự do hơn ở đại học.",
   "say": "Sinh viên có nhiều tự do hơn ở đại học.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5456,7 +6014,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ký túc xá có nhiều quy tắc.",
   "say": "Ký túc xá có nhiều quy tắc.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5468,7 +6028,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hãy nhìn sự việc một cách khách quan.",
   "say": "Hãy nhìn sự việc một cách khách quan.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5480,7 +6042,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng ta nói không với bạo lực.",
   "say": "Chúng ta nói không với bạo lực.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5492,7 +6056,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lớp mình tổ chức tiệc cuối năm.",
   "say": "Lớp mình tổ chức tiệc cuối năm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5504,7 +6070,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Nguyên Đán là dịp quan trọng nhất trong năm của người Việt.",
   "say": "Tết Nguyên Đán là dịp quan trọng nhất trong năm của người Việt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5516,7 +6084,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết Trung Thu là ngày hội của trẻ em.",
   "say": "Tết Trung Thu là ngày hội của trẻ em.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5528,7 +6098,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Gia đình tôi trang trí cây thông vào Lễ Giáng sinh.",
   "say": "Gia đình tôi trang trí cây thông vào Lễ Giáng sinh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5540,7 +6112,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hôm nay là sinh nhật hai mươi tuổi của mình.",
   "say": "Hôm nay là sinh nhật hai mươi tuổi của mình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5552,7 +6126,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ba mẹ tôi tổ chức lễ kỷ niệm ba mươi năm ngày cưới.",
   "say": "Ba mẹ tôi tổ chức lễ kỷ niệm ba mươi năm ngày cưới.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5564,7 +6140,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cuối tuần này có buổi họp mặt gia đình ở nhà bác tôi.",
   "say": "Cuối tuần này có buổi họp mặt gia đình ở nhà bác tôi.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5576,7 +6154,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ hội diễn ra trong ba ngày.",
   "say": "Lễ hội diễn ra trong ba ngày.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5588,7 +6168,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trẻ em háo hức chờ đêm rước đèn.",
   "say": "Trẻ em háo hức chờ đêm rước đèn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5600,7 +6182,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lì xì là một phong tục đẹp ngày Tết.",
   "say": "Lì xì là một phong tục đẹp ngày Tết.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5612,7 +6196,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bạn có biết nguồn gốc của Tết Trung Thu không?",
   "say": "Bạn có biết nguồn gốc của Tết Trung Thu không?",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5624,7 +6210,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bà kể cho tôi nghe truyền thuyết về chú Cuội.",
   "say": "Bà kể cho tôi nghe truyền thuyết về chú Cuội.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5636,7 +6224,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng ta cần giữ gìn tiếng Việt.",
   "say": "Chúng ta cần giữ gìn tiếng Việt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5648,7 +6238,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tôi trân trọng thời gian bên gia đình.",
   "say": "Tôi trân trọng thời gian bên gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5660,7 +6252,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ngày Tết, con cháu về sum họp với ông bà.",
   "say": "Ngày Tết, con cháu về sum họp với ông bà.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "124-final-study-guide-essentials",
@@ -5672,7 +6266,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cả nhà quây quần bên mâm cơm tối.",
   "say": "Cả nhà quây quần bên mâm cơm tối.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "vietnamese-names-vocabulary",
@@ -7744,7 +8340,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cố chấp",
   "say": "cố chấp",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -7896,7 +8494,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "chuẩn mực",
   "say": "chuẩn mực",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -7950,7 +8550,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "người bề trên",
   "say": "người bề trên",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8004,7 +8606,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nghịch lý",
   "say": "nghịch lý",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8016,7 +8620,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cốt lõi",
   "say": "cốt lõi",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8028,7 +8634,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "hình thức",
   "say": "hình thức",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8180,7 +8788,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "đong đầy",
   "say": "đong đầy",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8192,7 +8802,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "bản sắc",
   "say": "bản sắc",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8204,7 +8816,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "cội nguồn",
   "say": "cội nguồn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8216,7 +8830,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "bảo tồn",
   "say": "bảo tồn",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8242,7 +8858,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tín ngưỡng",
   "say": "tín ngưỡng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8282,7 +8900,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tượng trưng",
   "say": "tượng trưng",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8294,7 +8914,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tôn vinh",
   "say": "tôn vinh",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8306,7 +8928,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tri ân",
   "say": "tri ân",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8318,7 +8942,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "tưởng niệm",
   "say": "tưởng niệm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8330,7 +8956,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "nghi thức",
   "say": "nghi thức",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8342,7 +8970,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "trang nghiêm",
   "say": "trang nghiêm",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8354,7 +8984,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "náo nhiệt",
   "say": "náo nhiệt",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8366,7 +8998,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "sinh sôi nảy nở",
   "say": "sinh sôi nảy nở",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8414,7 +9048,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chị ấy luôn nói chuyện thẳng thắn nhưng không làm ai mất lòng.",
   "say": "Chị ấy luôn nói chuyện thẳng thắn nhưng không làm ai mất lòng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8426,7 +9062,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh ấy rất tinh tế, luôn nhận ra khi bạn gái buồn.",
   "say": "Anh ấy rất tinh tế, luôn nhận ra khi bạn gái buồn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8438,7 +9076,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chuyện tiền bạc là vấn đề tế nhị giữa hai vợ chồng.",
   "say": "Chuyện tiền bạc là vấn đề tế nhị giữa hai vợ chồng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8450,7 +9090,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Khi đến nhà người yêu lần đầu, bạn nên ăn nói ý tứ.",
   "say": "Khi đến nhà người yêu lần đầu, bạn nên ăn nói ý tứ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8462,7 +9104,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mẹ tôi chuẩn bị mọi thứ rất chu đáo cho bữa cơm gia đình.",
   "say": "Mẹ tôi chuẩn bị mọi thứ rất chu đáo cho bữa cơm gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8474,7 +9118,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô giáo luôn nói chuyện hòa nhã với học sinh.",
   "say": "Cô giáo luôn nói chuyện hòa nhã với học sinh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8486,7 +9132,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bố mẹ thông cảm với khó khăn của con.",
   "say": "Bố mẹ thông cảm với khó khăn của con.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8498,7 +9146,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bố tôi khá khắt khe trong chuyện giờ giấc.",
   "say": "Bố tôi khá khắt khe trong chuyện giờ giấc.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8510,7 +9160,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trong lúc khó khăn, anh ấy rất quyết đoán và nhanh chóng đưa ra lựa chọn.",
   "say": "Trong lúc khó khăn, anh ấy rất quyết đoán và nhanh chóng đưa ra lựa chọn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8522,7 +9174,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Sau khi tốt nghiệp, tôi muốn sống độc lập và tự lo tài chính.",
   "say": "Sau khi tốt nghiệp, tôi muốn sống độc lập và tự lo tài chính.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8534,7 +9188,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lịch làm việc linh hoạt giúp anh ấy có thời gian cho gia đình.",
   "say": "Lịch làm việc linh hoạt giúp anh ấy có thời gian cho gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8546,7 +9202,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Khi cãi nhau, hãy bình tĩnh và giải quyết vấn đề bằng lý trí.",
   "say": "Khi cãi nhau, hãy bình tĩnh và giải quyết vấn đề bằng lý trí.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8558,7 +9216,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ông tôi hơi cố chấp, ít khi chịu thay đổi ý kiến.",
   "say": "Ông tôi hơi cố chấp, ít khi chịu thay đổi ý kiến.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8570,7 +9230,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng ta nên giải quyết mâu thuẫn một cách văn minh.",
   "say": "Chúng ta nên giải quyết mâu thuẫn một cách văn minh.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8582,7 +9244,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cha mẹ không nên áp đặt suy nghĩ của mình lên con cái.",
   "say": "Cha mẹ không nên áp đặt suy nghĩ của mình lên con cái.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8594,7 +9258,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Vợ chồng cần tôn trọng ranh giới và không gian riêng của nhau.",
   "say": "Vợ chồng cần tôn trọng ranh giới và không gian riêng của nhau.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8606,7 +9272,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhiều gia đình có kỳ vọng ngầm rằng con cái sẽ sống gần cha mẹ.",
   "say": "Nhiều gia đình có kỳ vọng ngầm rằng con cái sẽ sống gần cha mẹ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8618,7 +9286,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bất đồng giữa hai thế hệ là chuyện bình thường.",
   "say": "Bất đồng giữa hai thế hệ là chuyện bình thường.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8630,7 +9300,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hai người có nhiều quan điểm tương đồng về hôn nhân.",
   "say": "Hai người có nhiều quan điểm tương đồng về hôn nhân.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8642,7 +9314,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trong gia đình hiện đại, vợ và chồng bình đẳng khi ra quyết định.",
   "say": "Trong gia đình hiện đại, vợ và chồng bình đẳng khi ra quyết định.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8654,7 +9328,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ông bà luôn nhắc con cháu giữ gìn nề nếp gia phong.",
   "say": "Ông bà luôn nhắc con cháu giữ gìn nề nếp gia phong.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8666,7 +9342,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô ấy xuất thân từ một gia đình gia giáo.",
   "say": "Cô ấy xuất thân từ một gia đình gia giáo.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8678,7 +9356,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ông bà tôi sống rất quy củ: ăn cơm đúng giờ, đi ngủ đúng giờ.",
   "say": "Ông bà tôi sống rất quy củ: ăn cơm đúng giờ, đi ngủ đúng giờ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8690,7 +9370,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mỗi thế hệ có chuẩn mực riêng về cách cư xử.",
   "say": "Mỗi thế hệ có chuẩn mực riêng về cách cư xử.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8702,7 +9384,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Anh chị em trong nhà luôn đùm bọc nhau.",
   "say": "Anh chị em trong nhà luôn đùm bọc nhau.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8714,7 +9398,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhường nhịn nhau giúp giữ hoà khí trong gia đình.",
   "say": "Nhường nhịn nhau giúp giữ hoà khí trong gia đình.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8726,7 +9412,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Tết đến, cả nhà quây quần bên mâm cơm.",
   "say": "Tết đến, cả nhà quây quần bên mâm cơm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8738,7 +9426,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Khi nói chuyện với người bề trên, chúng ta cần lễ phép.",
   "say": "Khi nói chuyện với người bề trên, chúng ta cần lễ phép.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8750,7 +9440,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bố mẹ nên lắng nghe nguyện vọng của con.",
   "say": "Bố mẹ nên lắng nghe nguyện vọng của con.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8762,7 +9454,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mỗi thế hệ có quan điểm khác nhau về tình yêu.",
   "say": "Mỗi thế hệ có quan điểm khác nhau về tình yêu.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8774,7 +9468,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chúng ta nên nhìn vấn đề một cách đa chiều.",
   "say": "Chúng ta nên nhìn vấn đề một cách đa chiều.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8786,7 +9482,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Một nghịch lý của mạng xã hội là càng kết nối, con người càng cô đơn.",
   "say": "Một nghịch lý của mạng xã hội là càng kết nối, con người càng cô đơn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8798,7 +9496,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Giá trị cốt lõi của ngày Tết là sự sum họp.",
   "say": "Giá trị cốt lõi của ngày Tết là sự sum họp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8810,7 +9510,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ cưới không nên chỉ chú trọng hình thức.",
   "say": "Lễ cưới không nên chỉ chú trọng hình thức.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8822,7 +9524,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Họ không muốn một đám cưới phô trương và tốn kém.",
   "say": "Họ không muốn một đám cưới phô trương và tốn kém.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8834,7 +9538,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bà ngoại chuẩn bị mâm cỗ cưới rất cầu kỳ.",
   "say": "Bà ngoại chuẩn bị mâm cỗ cưới rất cầu kỳ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8846,7 +9552,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đám cưới ở quê thường mộc mạc nhưng ấm áp.",
   "say": "Đám cưới ở quê thường mộc mạc nhưng ấm áp.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8858,7 +9566,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ chạm ngõ là lần đầu hai gia đình chính thức gặp nhau.",
   "say": "Lễ chạm ngõ là lần đầu hai gia đình chính thức gặp nhau.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8870,7 +9580,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trong lễ ăn hỏi, nhà trai mang tráp đến nhà gái.",
   "say": "Trong lễ ăn hỏi, nhà trai mang tráp đến nhà gái.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8882,7 +9594,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Hôn lễ diễn ra ấm cúng với sự có mặt của hai họ.",
   "say": "Hôn lễ diễn ra ấm cúng với sự có mặt của hai họ.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8894,7 +9608,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đoàn rước dâu đến nhà gái lúc tám giờ sáng.",
   "say": "Đoàn rước dâu đến nhà gái lúc tám giờ sáng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8906,7 +9622,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Cô dâu chú rể thắp hương trong lễ gia tiên để báo cáo với tổ tiên.",
   "say": "Cô dâu chú rể thắp hương trong lễ gia tiên để báo cáo với tổ tiên.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8918,7 +9636,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Vài ngày sau đám cưới, cô dâu chú rể về nhà gái làm lễ lại mặt.",
   "say": "Vài ngày sau đám cưới, cô dâu chú rể về nhà gái làm lễ lại mặt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8930,7 +9650,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trầu cau là lễ vật không thể thiếu trong đám cưới truyền thống.",
   "say": "Trầu cau là lễ vật không thể thiếu trong đám cưới truyền thống.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8942,7 +9664,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bữa cơm tất niên đong đầy yêu thương.",
   "say": "Bữa cơm tất niên đong đầy yêu thương.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8954,7 +9678,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Áo dài là một phần của bản sắc văn hóa Việt Nam.",
   "say": "Áo dài là một phần của bản sắc văn hóa Việt Nam.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8966,7 +9692,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Người Việt dù ở đâu cũng luôn nhớ về cội nguồn.",
   "say": "Người Việt dù ở đâu cũng luôn nhớ về cội nguồn.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8978,7 +9706,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Nhiều cộng đồng người Việt ở nước ngoài cố gắng bảo tồn tiếng Việt.",
   "say": "Nhiều cộng đồng người Việt ở nước ngoài cố gắng bảo tồn tiếng Việt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -8990,7 +9720,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Đám cưới ở Việt Nam thể hiện rõ tính cộng đồng.",
   "say": "Đám cưới ở Việt Nam thể hiện rõ tính cộng đồng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9002,7 +9734,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Thờ cúng tổ tiên là một tín ngưỡng lâu đời của người Việt.",
   "say": "Thờ cúng tổ tiên là một tín ngưỡng lâu đời của người Việt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9014,7 +9748,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Lễ gia tiên là phần thiêng liêng nhất của đám cưới.",
   "say": "Lễ gia tiên là phần thiêng liêng nhất của đám cưới.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9026,7 +9762,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Trầu cau là biểu tượng của tình nghĩa vợ chồng.",
   "say": "Trầu cau là biểu tượng của tình nghĩa vợ chồng.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9038,7 +9776,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Bánh chưng hình vuông tượng trưng cho đất.",
   "say": "Bánh chưng hình vuông tượng trưng cho đất.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9050,7 +9790,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Ngày Nhà giáo Việt Nam là dịp tôn vinh các thầy cô giáo.",
   "say": "Ngày Nhà giáo Việt Nam là dịp tôn vinh các thầy cô giáo.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9062,7 +9804,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Học sinh tặng hoa để tri ân thầy cô.",
   "say": "Học sinh tặng hoa để tri ân thầy cô.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9074,7 +9818,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mỗi năm, gia đình tôi làm giỗ để tưởng niệm ông nội.",
   "say": "Mỗi năm, gia đình tôi làm giỗ để tưởng niệm ông nội.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9086,7 +9832,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Thắp hương trên bàn thờ là nghi thức quen thuộc ngày Tết.",
   "say": "Thắp hương trên bàn thờ là nghi thức quen thuộc ngày Tết.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9098,7 +9846,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Buổi lễ tưởng niệm diễn ra rất trang nghiêm.",
   "say": "Buổi lễ tưởng niệm diễn ra rất trang nghiêm.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9110,7 +9860,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Chợ hoa ngày Tết lúc nào cũng náo nhiệt.",
   "say": "Chợ hoa ngày Tết lúc nào cũng náo nhiệt.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "134-final-study-guide-essentials",
@@ -9122,7 +9874,9 @@ window.REC_ITEMS = [
   "speaker": "",
   "text": "Mùa xuân là mùa cây cối sinh sôi nảy nở.",
   "say": "Mùa xuân là mùa cây cối sinh sôi nảy nở.",
-  "voices": []
+  "voices": [
+   "NF"
+  ]
  },
  {
   "page": "family-customs-vocabulary",

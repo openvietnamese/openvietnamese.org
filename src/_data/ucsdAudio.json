@@ -1,4 +1,465 @@
 {
+ "/ucsd/114/final-study-guide-essentials.html": {
+  "gia đình": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/gia-dinh-NF.mp3"
+  },
+  "ông bà nội": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ong-ba-noi-NF.mp3"
+  },
+  "ông bà ngoại": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ong-ba-ngoai-NF.mp3"
+  },
+  "cô dì": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/co-di-NF.mp3"
+  },
+  "chú bác cậu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chu-bac-cau-NF.mp3"
+  },
+  "anh chị em họ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-chi-em-ho-NF.mp3"
+  },
+  "cháu trai": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chau-trai-NF.mp3"
+  },
+  "cháu gái": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chau-gai-NF.mp3"
+  },
+  "chị dâu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chi-dau-NF.mp3"
+  },
+  "anh rể": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-re-NF.mp3"
+  },
+  "độc thân": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/doc-than-NF.mp3"
+  },
+  "kết hôn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ket-hon-NF.mp3"
+  },
+  "ly hôn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ly-hon-NF.mp3"
+  },
+  "giáo viên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/giao-vien-NF.mp3"
+  },
+  "sinh viên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/sinh-vien-NF.mp3"
+  },
+  "kỹ sư": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ky-su-NF.mp3"
+  },
+  "bác sĩ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/bac-si-NF.mp3"
+  },
+  "y tá": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/y-ta-NF.mp3"
+  },
+  "đầu bếp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/dau-bep-NF.mp3"
+  },
+  "luật sư": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/luat-su-NF.mp3"
+  },
+  "thợ làm móng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tho-lam-mong-NF.mp3"
+  },
+  "việc nhà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/viec-nha-NF.mp3"
+  },
+  "nấu cơm": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nau-com-NF.mp3"
+  },
+  "rửa chén": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/rua-chen-NF.mp3"
+  },
+  "quét nhà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/quet-nha-NF.mp3"
+  },
+  "giặt quần áo giặt đồ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/giat-quan-ao-giat-do-NF.mp3"
+  },
+  "dọn phòng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/don-phong-NF.mp3"
+  },
+  "kinh doanh": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/kinh-doanh-NF.mp3"
+  },
+  "khoa học máy tính": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/khoa-hoc-may-tinh-NF.mp3"
+  },
+  "sinh học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/sinh-hoc-NF.mp3"
+  },
+  "thiết kế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thiet-ke-NF.mp3"
+  },
+  "giáo dục": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/giao-duc-NF.mp3"
+  },
+  "khoa học dữ liệu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/khoa-hoc-du-lieu-NF.mp3"
+  },
+  "quan hệ quốc tế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/quan-he-quoc-te-NF.mp3"
+  },
+  "lịch học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/lich-hoc-NF.mp3"
+  },
+  "học kỳ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hoc-ky-NF.mp3"
+  },
+  "thư viện": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thu-vien-NF.mp3"
+  },
+  "thực hành": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thuc-hanh-NF.mp3"
+  },
+  "thoải mái": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thoai-mai-NF.mp3"
+  },
+  "tốt nghiệp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tot-nghiep-NF.mp3"
+  },
+  "lễ tết": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/le-tet-NF.mp3"
+  },
+  "tết nguyên đán": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-nguyen-dan-NF.mp3"
+  },
+  "trung thu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/trung-thu-NF.mp3"
+  },
+  "giao thừa": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/giao-thua-NF.mp3"
+  },
+  "âm lịch": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/am-lich-NF.mp3"
+  },
+  "tháng chạp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thang-chap-NF.mp3"
+  },
+  "táo quân": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tao-quan-NF.mp3"
+  },
+  "cá chép": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ca-chep-NF.mp3"
+  },
+  "gia tiên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/gia-tien-NF.mp3"
+  },
+  "vàng mã": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/vang-ma-NF.mp3"
+  },
+  "cúng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/cung-NF.mp3"
+  },
+  "tiễn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tien-NF.mp3"
+  },
+  "kiêng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/kieng-NF.mp3"
+  },
+  "rước đèn lồng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ruoc-den-long-NF.mp3"
+  },
+  "chuẩn bị": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chuan-bi-NF.mp3"
+  },
+  "mua sắm": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/mua-sam-NF.mp3"
+  },
+  "trang hoàng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/trang-hoang-NF.mp3"
+  },
+  "sum họp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/sum-hop-NF.mp3"
+  },
+  "diễn ra": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/dien-ra-NF.mp3"
+  },
+  "may mắn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/may-man-NF.mp3"
+  },
+  "anh làm nghề gì": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-lam-nghe-gi-NF.mp3"
+  },
+  "tôi là một giáo viên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-la-mot-giao-vien-NF.mp3"
+  },
+  "anh đã có gia đình chưa": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-da-co-gia-dinh-chua-NF.mp3"
+  },
+  "rồi tôi đã có gia đình rồi": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/roi-toi-da-co-gia-dinh-roi-NF.mp3"
+  },
+  "chưa tôi chưa có gia đình": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chua-toi-chua-co-gia-dinh-NF.mp3"
+  },
+  "học sinh không được sử dụng điện thoại trong giờ học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hoc-sinh-khong-duoc-su-dung-dien-thoai-trong-gio-hoc-NF.mp3"
+  },
+  "ba mẹ bắt tôi dọn phòng mỗi tuần": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ba-me-bat-toi-don-phong-moi-tuan-NF.mp3"
+  },
+  "hôm nay là chủ nhật em không cần phải đi học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hom-nay-la-chu-nhat-em-khong-can-phai-di-hoc-NF.mp3"
+  },
+  "bạn học ngành gì": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ban-hoc-nganh-gi-NF.mp3"
+  },
+  "mình học ngành sinh học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-hoc-nganh-sinh-hoc-NF.mp3"
+  },
+  "chuyên ngành của mình là kinh doanh quốc tế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chuyen-nganh-cua-minh-la-kinh-doanh-quoc-te-NF.mp3"
+  },
+  "học kỳ này bạn học mấy lớp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hoc-ky-nay-ban-hoc-may-lop-NF.mp3"
+  },
+  "học kỳ này mình học ba lớp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hoc-ky-nay-minh-hoc-ba-lop-NF.mp3"
+  },
+  "bạn là sinh viên năm thứ mấy": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ban-la-sinh-vien-nam-thu-may-NF.mp3"
+  },
+  "mình là sinh viên năm thứ ba": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-la-sinh-vien-nam-thu-ba-NF.mp3"
+  },
+  "phở bò ngon hơn phở gà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/pho-bo-ngon-hon-pho-ga-NF.mp3"
+  },
+  "nam chạy nhanh hơn linh": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nam-chay-nhanh-hon-linh-NF.mp3"
+  },
+  "bánh mì việt ngon nhất trên thế giới": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/banh-mi-viet-ngon-nhat-tren-the-gioi-NF.mp3"
+  },
+  "cô ấy là người học chăm nhất lớp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/co-ay-la-nguoi-hoc-cham-nhat-lop-NF.mp3"
+  },
+  "người việt mua cá chép để tiễn ông táo về trời": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nguoi-viet-mua-ca-chep-de-tien-ong-tao-ve-troi-NF.mp3"
+  },
+  "mọi người làm lễ giao thừa để chào tạm biệt năm cũ và đón năm mới": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/moi-nguoi-lam-le-giao-thua-de-chao-tam-biet-nam-cu-va-don-nam-moi-NF.mp3"
+  },
+  "tôi là giáo viên tiếng việt ở một trường đại học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-la-giao-vien-tieng-viet-o-mot-truong-dai-hoc-NF.mp3"
+  },
+  "tiệm ăn này khá đông khách vào cuối tuần": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tiem-an-nay-kha-dong-khach-vao-cuoi-tuan-NF.mp3"
+  },
+  "vào cuối tuần tiệm ăn này khá đông khách": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/vao-cuoi-tuan-tiem-an-nay-kha-dong-khach-NF.mp3"
+  },
+  "trong giờ học học sinh không được sử dụng điện thoại": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/trong-gio-hoc-hoc-sinh-khong-duoc-su-dung-dien-thoai-NF.mp3"
+  },
+  "chuyên ngành của mình tại trường đại học là kinh doanh quốc tế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chuyen-nganh-cua-minh-tai-truong-dai-hoc-la-kinh-doanh-quoc-te-NF.mp3"
+  },
+  "học kỳ này bạn học tất cả mấy lớp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/hoc-ky-nay-ban-hoc-tat-ca-may-lop-NF.mp3"
+  },
+  "mình là sinh viên năm thứ hai ngành ngôn ngữ học": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-la-sinh-vien-nam-thu-hai-nganh-ngon-ngu-hoc-NF.mp3"
+  },
+  "đối với tôi phở bò ngon hơn phở gà rất nhiều": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/doi-voi-toi-pho-bo-ngon-hon-pho-ga-rat-nhieu-NF.mp3"
+  },
+  "phở bò ngon hơn phở gà rất nhiều đối với tôi": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/pho-bo-ngon-hon-pho-ga-rat-nhieu-doi-voi-toi-NF.mp3"
+  },
+  "người việt mua cá chép vào ngày 23 tháng chạp để tiễn ông táo về trời": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nguoi-viet-mua-ca-chep-vao-ngay-23-thang-chap-de-tien-ong-tao-ve-troi-NF.mp3"
+  },
+  "vào ngày 23 tháng chạp người việt mua cá chép để tiễn ông táo về trời": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/vao-ngay-23-thang-chap-nguoi-viet-mua-ca-chep-de-tien-ong-tao-ve-troi-NF.mp3"
+  },
+  "người việt mua cá chép để tiễn ông táo về trời vào ngày 23 tháng chạp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nguoi-viet-mua-ca-chep-de-tien-ong-tao-ve-troi-vao-ngay-23-thang-chap-NF.mp3"
+  },
+  "tết trung thu tết trung thu là một trong những ngày lễ quan trọng của người việt tết trung thu là ngày mười lăm tháng tám âm lịch khi mặt trăng tròn và sáng nhất trong năm đây là thời điểm mà mọi người sum họp bên gia đình cùng nhau tận hưởng không khí ấm áp và vui tươi trong ngày này trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng biểu diễn múa lân và vừa được thưởng thức những món bánh ngọt như bánh dẻo bánh nướng còn người lớn thì ngồi chuyện trò uống nước chè ăn bánh trung thu và ngắm trăng tết trung thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-trung-thu-tet-trung-thu-la-mot-trong-nhung-ngay-le-quan-trong-cua-nguoi-viet-1673d4-NF.mp3"
+  },
+  "tết của gia đình linh tôi tên là linh sinh viên năm thứ nhất ngành sinh học gia đình tôi có năm người ba mẹ anh trai em gái và tôi ba tôi là kỹ sư mẹ tôi là y tá anh trai tôi đã kết hôn chị dâu tôi là giáo viên tôi thích tết nguyên đán nhất trong năm trước tết một tuần cả nhà cùng dọn phòng quét nhà và trang hoàng nhà cửa để đón năm mới mẹ tôi đi chợ mua sắm còn ba tôi chuẩn bị mâm cúng gia tiên đêm giao thừa ông bà nội và các cô chú đến nhà tôi sum họp ngày mùng một chúng tôi kiêng quét nhà vì sợ mất may mắn năm nay em gái tôi nhận được nhiều lì xì hơn tôi nhưng tôi vẫn rất vui": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-cua-gia-dinh-linh-toi-ten-la-linh-sinh-vien-nam-thu-nhat-nganh-sinh-hoc-gia-c35cd2-NF.mp3"
+  },
+  "gia đình tôi có năm người": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/gia-dinh-toi-co-nam-nguoi-NF.mp3"
+  },
+  "cuối tuần tôi thăm ông bà nội": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/cuoi-tuan-toi-tham-ong-ba-noi-NF.mp3"
+  },
+  "ông bà ngoại tôi sống ở hà nội": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ong-ba-ngoai-toi-song-o-ha-noi-NF.mp3"
+  },
+  "dì tôi là y tá": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/di-toi-la-y-ta-NF.mp3"
+  },
+  "chú tôi là bác sĩ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chu-toi-la-bac-si-NF.mp3"
+  },
+  "anh chị em họ của tôi sống ở california": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-chi-em-ho-cua-toi-song-o-california-NF.mp3"
+  },
+  "cháu trai tôi hai tuổi": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chau-trai-toi-hai-tuoi-NF.mp3"
+  },
+  "cháu gái tôi thích vẽ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chau-gai-toi-thich-ve-NF.mp3"
+  },
+  "chị dâu tôi là giáo viên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chi-dau-toi-la-giao-vien-NF.mp3"
+  },
+  "anh rể tôi làm đầu bếp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-re-toi-lam-dau-bep-NF.mp3"
+  },
+  "anh ấy vẫn còn độc thân": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-ay-van-con-doc-than-NF.mp3"
+  },
+  "chị tôi đã kết hôn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chi-toi-da-ket-hon-NF.mp3"
+  },
+  "cô ấy đã ly hôn hai năm rồi": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/co-ay-da-ly-hon-hai-nam-roi-NF.mp3"
+  },
+  "mẹ tôi là giáo viên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/me-toi-la-giao-vien-NF.mp3"
+  },
+  "tôi là sinh viên năm thứ ba": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-la-sinh-vien-nam-thu-ba-NF.mp3"
+  },
+  "ba tôi là kỹ sư": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ba-toi-la-ky-su-NF.mp3"
+  },
+  "chị ấy là bác sĩ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chi-ay-la-bac-si-NF.mp3"
+  },
+  "dì tôi làm y tá ở bệnh viện": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/di-toi-lam-y-ta-o-benh-vien-NF.mp3"
+  },
+  "anh rể tôi là đầu bếp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-re-toi-la-dau-bep-NF.mp3"
+  },
+  "anh ấy làm luật sư": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-ay-lam-luat-su-NF.mp3"
+  },
+  "cô ấy là thợ làm móng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/co-ay-la-tho-lam-mong-NF.mp3"
+  },
+  "cuối tuần cả nhà làm việc nhà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/cuoi-tuan-ca-nha-lam-viec-nha-NF.mp3"
+  },
+  "mẹ tôi nấu cơm mỗi tối": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/me-toi-nau-com-moi-toi-NF.mp3"
+  },
+  "tôi rửa chén sau bữa tối": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-rua-chen-sau-bua-toi-NF.mp3"
+  },
+  "em trai tôi quét nhà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/em-trai-toi-quet-nha-NF.mp3"
+  },
+  "tôi giặt quần áo vào chủ nhật": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-giat-quan-ao-vao-chu-nhat-NF.mp3"
+  },
+  "tôi dọn phòng mỗi tuần": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-don-phong-moi-tuan-NF.mp3"
+  },
+  "em trai tôi muốn học kinh doanh": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/em-trai-toi-muon-hoc-kinh-doanh-NF.mp3"
+  },
+  "anh ấy học khoa học máy tính": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-ay-hoc-khoa-hoc-may-tinh-NF.mp3"
+  },
+  "chị ấy học ngành thiết kế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chi-ay-hoc-nganh-thiet-ke-NF.mp3"
+  },
+  "mẹ tôi học giáo dục": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/me-toi-hoc-giao-duc-NF.mp3"
+  },
+  "anh ấy học khoa học dữ liệu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/anh-ay-hoc-khoa-hoc-du-lieu-NF.mp3"
+  },
+  "chuyên ngành của mình là quan hệ quốc tế": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chuyen-nganh-cua-minh-la-quan-he-quoc-te-NF.mp3"
+  },
+  "lịch học của mình rất bận": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/lich-hoc-cua-minh-rat-ban-NF.mp3"
+  },
+  "mình học ở thư viện": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-hoc-o-thu-vien-NF.mp3"
+  },
+  "mình thực hành tiếng việt mỗi ngày": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-thuc-hanh-tieng-viet-moi-ngay-NF.mp3"
+  },
+  "cuối tuần mình thấy thoải mái": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/cuoi-tuan-minh-thay-thoai-mai-NF.mp3"
+  },
+  "mình sẽ tốt nghiệp vào mùa xuân": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/minh-se-tot-nghiep-vao-mua-xuan-NF.mp3"
+  },
+  "gia đình tôi luôn sum họp vào các dịp lễ tết": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/gia-dinh-toi-luon-sum-hop-vao-cac-dip-le-tet-NF.mp3"
+  },
+  "tết nguyên đán là ngày lễ lớn nhất của người việt": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-nguyen-dan-la-ngay-le-lon-nhat-cua-nguoi-viet-NF.mp3"
+  },
+  "trẻ em rất thích tết trung thu": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tre-em-rat-thich-tet-trung-thu-NF.mp3"
+  },
+  "đêm giao thừa cả nhà thức đến mười hai giờ": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/dem-giao-thua-ca-nha-thuc-den-muoi-hai-gio-NF.mp3"
+  },
+  "tết trung thu là ngày mười lăm tháng tám âm lịch": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-trung-thu-la-ngay-muoi-lam-thang-tam-am-lich-NF.mp3"
+  },
+  "tháng chạp là tháng cuối cùng của năm âm lịch": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/thang-chap-la-thang-cuoi-cung-cua-nam-am-lich-NF.mp3"
+  },
+  "ngày hai mươi ba tháng chạp táo quân về trời": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ngay-hai-muoi-ba-thang-chap-tao-quan-ve-troi-NF.mp3"
+  },
+  "người việt thả cá chép để tiễn ông táo": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/nguoi-viet-tha-ca-chep-de-tien-ong-tao-NF.mp3"
+  },
+  "ngày tết mọi người thắp hương cho gia tiên": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ngay-tet-moi-nguoi-thap-huong-cho-gia-tien-NF.mp3"
+  },
+  "bà tôi mua vàng mã để cúng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ba-toi-mua-vang-ma-de-cung-NF.mp3"
+  },
+  "mẹ tôi cúng gia tiên vào đêm giao thừa": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/me-toi-cung-gia-tien-vao-dem-giao-thua-NF.mp3"
+  },
+  "chúng tôi ra sân bay tiễn chị tôi": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chung-toi-ra-san-bay-tien-chi-toi-NF.mp3"
+  },
+  "ngày tết nhiều người kiêng quét nhà": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ngay-tet-nhieu-nguoi-kieng-quet-nha-NF.mp3"
+  },
+  "tối nay các em nhỏ đi rước đèn lồng": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/toi-nay-cac-em-nho-di-ruoc-den-long-NF.mp3"
+  },
+  "cả nhà cùng chuẩn bị đón tết": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/ca-nha-cung-chuan-bi-don-tet-NF.mp3"
+  },
+  "trước tết mọi người đi chợ mua sắm": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/truoc-tet-moi-nguoi-di-cho-mua-sam-NF.mp3"
+  },
+  "chúng tôi trang hoàng nhà cửa bằng hoa đào": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chung-toi-trang-hoang-nha-cua-bang-hoa-dao-NF.mp3"
+  },
+  "tết là dịp gia đình sum họp": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/tet-la-dip-gia-dinh-sum-hop-NF.mp3"
+  },
+  "lễ hội diễn ra vào cuối tuần này": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/le-hoi-dien-ra-vao-cuoi-tuan-nay-NF.mp3"
+  },
+  "chúc bạn năm mới nhiều may mắn": {
+   "NF": "/ucsd/114/audio/final-study-guide-essentials/chuc-ban-nam-moi-nhieu-may-man-NF.mp3"
+  }
+ },
  "/ucsd/114/midterm-study-guide-exam-prep.html": {
   "gia đình": {
    "NF": "/ucsd/114/audio/midterm-written-study-guide/gia-dinh-NF.mp3",
@@ -699,6 +1160,443 @@
    "NM": "/ucsd/114/audio/midterm-written-study-guide/xin-chao-toi-ten-la-linh-toi-hai-muoi-mot-tuoi-toi-la-sinh-vien-nam-thu-ba-va-ho-48034c-NM.mp3"
   }
  },
+ "/ucsd/124/final-study-guide-essentials.html": {
+  "thân thiện": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/than-thien-NF.mp3"
+  },
+  "hoà đồng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hoa-dong-NF.mp3"
+  },
+  "dễ tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/de-tinh-NF.mp3"
+  },
+  "tốt bụng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tot-bung-NF.mp3"
+  },
+  "chu đáo": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chu-dao-NF.mp3"
+  },
+  "chân thành": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chan-thanh-NF.mp3"
+  },
+  "kiên nhẫn": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/kien-nhan-NF.mp3"
+  },
+  "thiếu kiên nhẫn": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/thieu-kien-nhan-NF.mp3"
+  },
+  "siêng năng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/sieng-nang-NF.mp3"
+  },
+  "năng động": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nang-dong-NF.mp3"
+  },
+  "nóng tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nong-tinh-NF.mp3"
+  },
+  "khó tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/kho-tinh-NF.mp3"
+  },
+  "lạnh lùng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/lanh-lung-NF.mp3"
+  },
+  "nhạt nhẽo": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nhat-nheo-NF.mp3"
+  },
+  "nghiêm túc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nghiem-tuc-NF.mp3"
+  },
+  "nghiêm khắc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nghiem-khac-NF.mp3"
+  },
+  "hài hước": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hai-huoc-NF.mp3"
+  },
+  "tò mò": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/to-mo-NF.mp3"
+  },
+  "ham học hỏi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ham-hoc-hoi-NF.mp3"
+  },
+  "hẹp hòi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hep-hoi-NF.mp3"
+  },
+  "trách nhiệm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/trach-nhiem-NF.mp3"
+  },
+  "sở thích": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/so-thich-NF.mp3"
+  },
+  "quốc tịch": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/quoc-tich-NF.mp3"
+  },
+  "cơ hội": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-hoi-NF.mp3"
+  },
+  "trải nghiệm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/trai-nghiem-NF.mp3"
+  },
+  "kiến thức": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/kien-thuc-NF.mp3"
+  },
+  "giao tiếp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/giao-tiep-NF.mp3"
+  },
+  "nghiên cứu": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nghien-cuu-NF.mp3"
+  },
+  "cải thiện": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/cai-thien-NF.mp3"
+  },
+  "giáo viên": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/giao-vien-NF.mp3"
+  },
+  "kĩ sư": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ki-su-NF.mp3"
+  },
+  "tình hình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tinh-hinh-NF.mp3"
+  },
+  "thuê nhà": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/thue-nha-NF.mp3"
+  },
+  "ký túc xá": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ky-tuc-xa-NF.mp3"
+  },
+  "tiện nghi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tien-nghi-NF.mp3"
+  },
+  "mạng xã hội": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/mang-xa-hoi-NF.mp3"
+  },
+  "đối xử": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/doi-xu-NF.mp3"
+  },
+  "kiểm soát": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/kiem-soat-NF.mp3"
+  },
+  "duyệt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/duyet-NF.mp3"
+  },
+  "tịch thu": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tich-thu-NF.mp3"
+  },
+  "tự do": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tu-do-NF.mp3"
+  },
+  "quy tắc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/quy-tac-NF.mp3"
+  },
+  "khách quan": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/khach-quan-NF.mp3"
+  },
+  "bạo lực": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/bao-luc-NF.mp3"
+  },
+  "tổ chức": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/to-chuc-NF.mp3"
+  },
+  "tết nguyên đán": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tet-nguyen-dan-NF.mp3"
+  },
+  "tết trung thu": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tet-trung-thu-NF.mp3"
+  },
+  "lễ giáng sinh": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/le-giang-sinh-NF.mp3"
+  },
+  "sinh nhật": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/sinh-nhat-NF.mp3"
+  },
+  "lễ kỷ niệm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/le-ky-niem-NF.mp3"
+  },
+  "buổi họp mặt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/buoi-hop-mat-NF.mp3"
+  },
+  "diễn ra": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/dien-ra-NF.mp3"
+  },
+  "háo hức": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hao-huc-NF.mp3"
+  },
+  "phong tục": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/phong-tuc-NF.mp3"
+  },
+  "nguồn gốc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nguon-goc-NF.mp3"
+  },
+  "truyền thuyết": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/truyen-thuyet-NF.mp3"
+  },
+  "giữ gìn": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/giu-gin-NF.mp3"
+  },
+  "trân trọng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tran-trong-NF.mp3"
+  },
+  "sum họp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/sum-hop-NF.mp3"
+  },
+  "quây quần": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/quay-quan-NF.mp3"
+  },
+  "tôi học tiếng việt để nghiên cứu và sống ở việt nam trong tương lai": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/toi-hoc-tieng-viet-de-nghien-cuu-va-song-o-viet-nam-trong-tuong-lai-NF.mp3"
+  },
+  "sở dĩ tôi học tiếng việt là vì tôi muốn nghiên cứu và sống ở việt nam trong tương lai": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/so-di-toi-hoc-tieng-viet-la-vi-toi-muon-nghien-cuu-va-song-o-viet-nam-trong-tuon-4d461c-NF.mp3"
+  },
+  "sở dĩ mình yêu thích tết nguyên đán là vì đây là dịp gia đình sum họp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/so-di-minh-yeu-thich-tet-nguyen-dan-la-vi-day-la-dip-gia-dinh-sum-hop-NF.mp3"
+  },
+  "cô ấy vừa hài hước vừa chu đáo": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-vua-hai-huoc-vua-chu-dao-NF.mp3"
+  },
+  "giảng viên mới của lớp mình vừa năng động vừa thân thiện": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/giang-vien-moi-cua-lop-minh-vua-nang-dong-vua-than-thien-NF.mp3"
+  },
+  "mình thấy rất vui khi cả nhà quây quần bên nhau": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/minh-thay-rat-vui-khi-ca-nha-quay-quan-ben-nhau-NF.mp3"
+  },
+  "theo mình thì bạn nên kiên nhẫn hơn khi giao tiếp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/theo-minh-thi-ban-nen-kien-nhan-hon-khi-giao-tiep-NF.mp3"
+  },
+  "nếu là mình thì mình sẽ về nhà ăn tết với gia đình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/neu-la-minh-thi-minh-se-ve-nha-an-tet-voi-gia-dinh-NF.mp3"
+  },
+  "hãy giữ liên lạc với mình nhé": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hay-giu-lien-lac-voi-minh-nhe-NF.mp3"
+  },
+  "hãy học chăm chỉ để thành công nhé": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hay-hoc-cham-chi-de-thanh-cong-nhe-NF.mp3"
+  },
+  "đừng đi ra ngoài sau mười giờ tối không an toàn đâu": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/dung-di-ra-ngoai-sau-muoi-gio-toi-khong-an-toan-dau-NF.mp3"
+  },
+  "đừng quên tắt điện khi ra khỏi phòng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/dung-quen-tat-dien-khi-ra-khoi-phong-NF.mp3"
+  },
+  "ba mẹ nhớ giữ gìn sức khỏe nhé": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-me-nho-giu-gin-suc-khoe-nhe-NF.mp3"
+  },
+  "nhớ gọi điện về cho mẹ khi con tới nơi nhé": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nho-goi-dien-ve-cho-me-khi-con-toi-noi-nhe-NF.mp3"
+  },
+  "cô ấy không chỉ hòa đồng mà còn rất chu đáo với bạn bè": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-khong-chi-hoa-dong-ma-con-rat-chu-dao-voi-ban-be-NF.mp3"
+  },
+  "tết không những là dịp sum họp mà còn là dịp để nhớ về tổ tiên": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tet-khong-nhung-la-dip-sum-hop-ma-con-la-dip-de-nho-ve-to-tien-NF.mp3"
+  },
+  "lâu lắm rồi chúng ta không gặp nhau hôm nay gặp anh ở đây không thể không uống rượu": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/lau-lam-roi-chung-ta-khong-gap-nhau-hom-nay-gap-anh-o-day-khong-the-khong-uong-r-658bf2-NF.mp3"
+  },
+  "cô ấy nhắn tin nhiều lần quá tôi không thể không trả lời": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-nhan-tin-nhieu-lan-qua-toi-khong-the-khong-tra-loi-NF.mp3"
+  },
+  "đã nhắc đến tết không thể không nghĩ đến những phong bao lì xì đỏ": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/da-nhac-den-tet-khong-the-khong-nghi-den-nhung-phong-bao-li-xi-do-NF.mp3"
+  },
+  "cô ấy muốn trở thành ca sĩ": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-muon-tro-thanh-ca-si-NF.mp3"
+  },
+  "việt nam đã trở thành một điểm đến du lịch nổi tiếng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/viet-nam-da-tro-thanh-mot-diem-den-du-lich-noi-tieng-NF.mp3"
+  },
+  "cô ấy trở nên tự tin hơn sau khi tốt nghiệp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-tro-nen-tu-tin-hon-sau-khi-tot-nghiep-NF.mp3"
+  },
+  "nhạc trẻ việt nam trở nên phổ biến hơn với khán giả quốc tế": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nhac-tre-viet-nam-tro-nen-pho-bien-hon-voi-khan-gia-quoc-te-NF.mp3"
+  },
+  "dù sống ở bất kỳ đâu người việt vẫn luôn giữ gìn giá trị của ngày tết": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/du-song-o-bat-ky-dau-nguoi-viet-van-luon-giu-gin-gia-tri-cua-ngay-tet-NF.mp3"
+  },
+  "dù lịch học ở đại học rất bận mình vẫn gọi điện về cho gia đình mỗi tuần": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/du-lich-hoc-o-dai-hoc-rat-ban-minh-van-goi-dien-ve-cho-gia-dinh-moi-tuan-NF.mp3"
+  },
+  "hàng xóm của tôi rất thân thiện": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hang-xom-cua-toi-rat-than-thien-NF.mp3"
+  },
+  "bạn cùng phòng của tôi rất hoà đồng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ban-cung-phong-cua-toi-rat-hoa-dong-NF.mp3"
+  },
+  "ba mẹ tôi khá dễ tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-me-toi-kha-de-tinh-NF.mp3"
+  },
+  "cô ấy rất tốt bụng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-rat-tot-bung-NF.mp3"
+  },
+  "mẹ rất chu đáo với cả nhà": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/me-rat-chu-dao-voi-ca-nha-NF.mp3"
+  },
+  "cảm ơn bạn đã chân thành giúp mình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/cam-on-ban-da-chan-thanh-giup-minh-NF.mp3"
+  },
+  "cô giáo rất kiên nhẫn với học sinh": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-giao-rat-kien-nhan-voi-hoc-sinh-NF.mp3"
+  },
+  "anh ấy hơi thiếu kiên nhẫn": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/anh-ay-hoi-thieu-kien-nhan-NF.mp3"
+  },
+  "bạn ấy rất siêng năng ngày nào cũng học bài": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ban-ay-rat-sieng-nang-ngay-nao-cung-hoc-bai-NF.mp3"
+  },
+  "bà tôi rất năng động": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-toi-rat-nang-dong-NF.mp3"
+  },
+  "ba tôi hơi nóng tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-toi-hoi-nong-tinh-NF.mp3"
+  },
+  "bà ngoại tôi khá khó tính": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-ngoai-toi-kha-kho-tinh-NF.mp3"
+  },
+  "anh ấy trông lạnh lùng nhưng rất tốt bụng": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/anh-ay-trong-lanh-lung-nhung-rat-tot-bung-NF.mp3"
+  },
+  "bộ phim này nhạt nhẽo quá": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/bo-phim-nay-nhat-nheo-qua-NF.mp3"
+  },
+  "anh ấy nghiêm túc trong công việc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/anh-ay-nghiem-tuc-trong-cong-viec-NF.mp3"
+  },
+  "cô giáo tôi rất nghiêm khắc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-giao-toi-rat-nghiem-khac-NF.mp3"
+  },
+  "thầy giáo của tôi rất hài hước": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/thay-giao-cua-toi-rat-hai-huoc-NF.mp3"
+  },
+  "em bé rất tò mò về mọi thứ": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/em-be-rat-to-mo-ve-moi-thu-NF.mp3"
+  },
+  "em tôi rất ham học hỏi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/em-toi-rat-ham-hoc-hoi-NF.mp3"
+  },
+  "đừng hẹp hòi hãy lắng nghe ý kiến của người khác": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/dung-hep-hoi-hay-lang-nghe-y-kien-cua-nguoi-khac-NF.mp3"
+  },
+  "chị tôi là người có trách nhiệm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chi-toi-la-nguoi-co-trach-nhiem-NF.mp3"
+  },
+  "sở thích của tôi là đọc sách": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/so-thich-cua-toi-la-doc-sach-NF.mp3"
+  },
+  "quốc tịch của bạn là gì": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/quoc-tich-cua-ban-la-gi-NF.mp3"
+  },
+  "đây là cơ hội tốt để luyện nói": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/day-la-co-hoi-tot-de-luyen-noi-NF.mp3"
+  },
+  "chuyến đi là một trải nghiệm đẹp": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chuyen-di-la-mot-trai-nghiem-dep-NF.mp3"
+  },
+  "đọc sách giúp tôi có thêm kiến thức": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/doc-sach-giup-toi-co-them-kien-thuc-NF.mp3"
+  },
+  "tôi học tiếng việt để giao tiếp với gia đình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/toi-hoc-tieng-viet-de-giao-tiep-voi-gia-dinh-NF.mp3"
+  },
+  "chị ấy nghiên cứu về văn hoá việt nam": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chi-ay-nghien-cuu-ve-van-hoa-viet-nam-NF.mp3"
+  },
+  "tôi muốn cải thiện tiếng việt của mình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/toi-muon-cai-thien-tieng-viet-cua-minh-NF.mp3"
+  },
+  "cô ấy là giáo viên tiếng anh": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/co-ay-la-giao-vien-tieng-anh-NF.mp3"
+  },
+  "anh tôi là kĩ sư phần mềm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/anh-toi-la-ki-su-phan-mem-NF.mp3"
+  },
+  "tình hình học tập của mình khá tốt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tinh-hinh-hoc-tap-cua-minh-kha-tot-NF.mp3"
+  },
+  "mình định thuê nhà gần trường": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/minh-dinh-thue-nha-gan-truong-NF.mp3"
+  },
+  "mình ở ký túc xá của trường": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/minh-o-ky-tuc-xa-cua-truong-NF.mp3"
+  },
+  "phòng này có đầy đủ tiện nghi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/phong-nay-co-day-du-tien-nghi-NF.mp3"
+  },
+  "sinh viên dùng mạng xã hội mỗi ngày": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/sinh-vien-dung-mang-xa-hoi-moi-ngay-NF.mp3"
+  },
+  "hãy đối xử tốt với mọi người": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hay-doi-xu-tot-voi-moi-nguoi-NF.mp3"
+  },
+  "đừng kiểm soát con quá chặt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/dung-kiem-soat-con-qua-chat-NF.mp3"
+  },
+  "nhà trường duyệt kế hoạch của chúng tôi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/nha-truong-duyet-ke-hoach-cua-chung-toi-NF.mp3"
+  },
+  "thầy giáo tịch thu điện thoại của em ấy": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/thay-giao-tich-thu-dien-thoai-cua-em-ay-NF.mp3"
+  },
+  "sinh viên có nhiều tự do hơn ở đại học": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/sinh-vien-co-nhieu-tu-do-hon-o-dai-hoc-NF.mp3"
+  },
+  "ký túc xá có nhiều quy tắc": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ky-tuc-xa-co-nhieu-quy-tac-NF.mp3"
+  },
+  "hãy nhìn sự việc một cách khách quan": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hay-nhin-su-viec-mot-cach-khach-quan-NF.mp3"
+  },
+  "chúng ta nói không với bạo lực": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chung-ta-noi-khong-voi-bao-luc-NF.mp3"
+  },
+  "lớp mình tổ chức tiệc cuối năm": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/lop-minh-to-chuc-tiec-cuoi-nam-NF.mp3"
+  },
+  "tết nguyên đán là dịp quan trọng nhất trong năm của người việt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tet-nguyen-dan-la-dip-quan-trong-nhat-trong-nam-cua-nguoi-viet-NF.mp3"
+  },
+  "tết trung thu là ngày hội của trẻ em": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tet-trung-thu-la-ngay-hoi-cua-tre-em-NF.mp3"
+  },
+  "gia đình tôi trang trí cây thông vào lễ giáng sinh": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/gia-dinh-toi-trang-tri-cay-thong-vao-le-giang-sinh-NF.mp3"
+  },
+  "hôm nay là sinh nhật hai mươi tuổi của mình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/hom-nay-la-sinh-nhat-hai-muoi-tuoi-cua-minh-NF.mp3"
+  },
+  "ba mẹ tôi tổ chức lễ kỷ niệm ba mươi năm ngày cưới": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-me-toi-to-chuc-le-ky-niem-ba-muoi-nam-ngay-cuoi-NF.mp3"
+  },
+  "cuối tuần này có buổi họp mặt gia đình ở nhà bác tôi": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/cuoi-tuan-nay-co-buoi-hop-mat-gia-dinh-o-nha-bac-toi-NF.mp3"
+  },
+  "lễ hội diễn ra trong ba ngày": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/le-hoi-dien-ra-trong-ba-ngay-NF.mp3"
+  },
+  "trẻ em háo hức chờ đêm rước đèn": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/tre-em-hao-huc-cho-dem-ruoc-den-NF.mp3"
+  },
+  "lì xì là một phong tục đẹp ngày tết": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/li-xi-la-mot-phong-tuc-dep-ngay-tet-NF.mp3"
+  },
+  "bạn có biết nguồn gốc của tết trung thu không": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ban-co-biet-nguon-goc-cua-tet-trung-thu-khong-NF.mp3"
+  },
+  "bà kể cho tôi nghe truyền thuyết về chú cuội": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ba-ke-cho-toi-nghe-truyen-thuyet-ve-chu-cuoi-NF.mp3"
+  },
+  "chúng ta cần giữ gìn tiếng việt": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/chung-ta-can-giu-gin-tieng-viet-NF.mp3"
+  },
+  "tôi trân trọng thời gian bên gia đình": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/toi-tran-trong-thoi-gian-ben-gia-dinh-NF.mp3"
+  },
+  "ngày tết con cháu về sum họp với ông bà": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ngay-tet-con-chau-ve-sum-hop-voi-ong-ba-NF.mp3"
+  },
+  "cả nhà quây quần bên mâm cơm tối": {
+   "NF": "/ucsd/124/audio/final-study-guide-essentials/ca-nha-quay-quan-ben-mam-com-toi-NF.mp3"
+  }
+ },
  "/ucsd/124/vietnamese-names-vocabulary.html": {
   "cội nguồn": {
    "NM": "/ucsd/124/audio/vietnamese-names-vocabulary/coi-nguon-NM.mp3"
@@ -1258,6 +2156,9 @@
   "lý trí": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ly-tri-NF.mp3"
   },
+  "cố chấp": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-chap-NF.mp3"
+  },
   "văn minh": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/van-minh-NF.mp3"
   },
@@ -1288,6 +2189,9 @@
   "quy củ": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/quy-cu-NF.mp3"
   },
+  "chuẩn mực": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chuan-muc-NF.mp3"
+  },
   "đùm bọc": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dum-boc-NF.mp3"
   },
@@ -1297,6 +2201,9 @@
   "quây quần": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/quay-quan-NF.mp3"
   },
+  "người bề trên": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nguoi-be-tren-NF.mp3"
+  },
   "nguyện vọng": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nguyen-vong-NF.mp3"
   },
@@ -1305,6 +2212,15 @@
   },
   "đa chiều": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/da-chieu-NF.mp3"
+  },
+  "nghịch lý": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nghich-ly-NF.mp3"
+  },
+  "cốt lõi": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/cot-loi-NF.mp3"
+  },
+  "hình thức": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hinh-thuc-NF.mp3"
   },
   "phô trương": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/pho-truong-NF.mp3"
@@ -1336,14 +2252,233 @@
   "trầu cau": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trau-cau-NF.mp3"
   },
+  "đong đầy": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dong-day-NF.mp3"
+  },
+  "bản sắc": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ban-sac-NF.mp3"
+  },
+  "cội nguồn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/coi-nguon-NF.mp3"
+  },
+  "bảo tồn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bao-ton-NF.mp3"
+  },
   "tính cộng đồng": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tinh-cong-dong-NF.mp3"
+  },
+  "tín ngưỡng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tin-nguong-NF.mp3"
   },
   "thiêng liêng": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/thieng-lieng-NF.mp3"
   },
   "biểu tượng": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bieu-tuong-NF.mp3"
+  },
+  "tượng trưng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tuong-trung-NF.mp3"
+  },
+  "tôn vinh": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ton-vinh-NF.mp3"
+  },
+  "tri ân": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tri-an-NF.mp3"
+  },
+  "tưởng niệm": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tuong-niem-NF.mp3"
+  },
+  "nghi thức": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nghi-thuc-NF.mp3"
+  },
+  "trang nghiêm": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trang-nghiem-NF.mp3"
+  },
+  "náo nhiệt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nao-nhiet-NF.mp3"
+  },
+  "sinh sôi nảy nở": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/sinh-soi-nay-no-NF.mp3"
+  },
+  "chị ấy luôn nói chuyện thẳng thắn nhưng không làm ai mất lòng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chi-ay-luon-noi-chuyen-thang-than-nhung-khong-lam-ai-mat-long-NF.mp3"
+  },
+  "anh ấy rất tinh tế luôn nhận ra khi bạn gái buồn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/anh-ay-rat-tinh-te-luon-nhan-ra-khi-ban-gai-buon-NF.mp3"
+  },
+  "chuyện tiền bạc là vấn đề tế nhị giữa hai vợ chồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chuyen-tien-bac-la-van-de-te-nhi-giua-hai-vo-chong-NF.mp3"
+  },
+  "khi đến nhà người yêu lần đầu bạn nên ăn nói ý tứ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/khi-den-nha-nguoi-yeu-lan-dau-ban-nen-an-noi-y-tu-NF.mp3"
+  },
+  "mẹ tôi chuẩn bị mọi thứ rất chu đáo cho bữa cơm gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/me-toi-chuan-bi-moi-thu-rat-chu-dao-cho-bua-com-gia-dinh-NF.mp3"
+  },
+  "cô giáo luôn nói chuyện hòa nhã với học sinh": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-giao-luon-noi-chuyen-hoa-nha-voi-hoc-sinh-NF.mp3"
+  },
+  "bố mẹ thông cảm với khó khăn của con": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-me-thong-cam-voi-kho-khan-cua-con-NF.mp3"
+  },
+  "bố tôi khá khắt khe trong chuyện giờ giấc": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-toi-kha-khat-khe-trong-chuyen-gio-giac-NF.mp3"
+  },
+  "trong lúc khó khăn anh ấy rất quyết đoán và nhanh chóng đưa ra lựa chọn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-luc-kho-khan-anh-ay-rat-quyet-doan-va-nhanh-chong-dua-ra-lua-chon-NF.mp3"
+  },
+  "sau khi tốt nghiệp tôi muốn sống độc lập và tự lo tài chính": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/sau-khi-tot-nghiep-toi-muon-song-doc-lap-va-tu-lo-tai-chinh-NF.mp3"
+  },
+  "lịch làm việc linh hoạt giúp anh ấy có thời gian cho gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/lich-lam-viec-linh-hoat-giup-anh-ay-co-thoi-gian-cho-gia-dinh-NF.mp3"
+  },
+  "khi cãi nhau hãy bình tĩnh và giải quyết vấn đề bằng lý trí": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/khi-cai-nhau-hay-binh-tinh-va-giai-quyet-van-de-bang-ly-tri-NF.mp3"
+  },
+  "ông tôi hơi cố chấp ít khi chịu thay đổi ý kiến": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ong-toi-hoi-co-chap-it-khi-chiu-thay-doi-y-kien-NF.mp3"
+  },
+  "chúng ta nên giải quyết mâu thuẫn một cách văn minh": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chung-ta-nen-giai-quyet-mau-thuan-mot-cach-van-minh-NF.mp3"
+  },
+  "cha mẹ không nên áp đặt suy nghĩ của mình lên con cái": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/cha-me-khong-nen-ap-dat-suy-nghi-cua-minh-len-con-cai-NF.mp3"
+  },
+  "vợ chồng cần tôn trọng ranh giới và không gian riêng của nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/vo-chong-can-ton-trong-ranh-gioi-va-khong-gian-rieng-cua-nhau-NF.mp3"
+  },
+  "nhiều gia đình có kỳ vọng ngầm rằng con cái sẽ sống gần cha mẹ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nhieu-gia-dinh-co-ky-vong-ngam-rang-con-cai-se-song-gan-cha-me-NF.mp3"
+  },
+  "bất đồng giữa hai thế hệ là chuyện bình thường": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bat-dong-giua-hai-the-he-la-chuyen-binh-thuong-NF.mp3"
+  },
+  "hai người có nhiều quan điểm tương đồng về hôn nhân": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hai-nguoi-co-nhieu-quan-diem-tuong-dong-ve-hon-nhan-NF.mp3"
+  },
+  "trong gia đình hiện đại vợ và chồng bình đẳng khi ra quyết định": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-gia-dinh-hien-dai-vo-va-chong-binh-dang-khi-ra-quyet-dinh-NF.mp3"
+  },
+  "ông bà luôn nhắc con cháu giữ gìn nề nếp gia phong": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ong-ba-luon-nhac-con-chau-giu-gin-ne-nep-gia-phong-NF.mp3"
+  },
+  "cô ấy xuất thân từ một gia đình gia giáo": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-ay-xuat-than-tu-mot-gia-dinh-gia-giao-NF.mp3"
+  },
+  "ông bà tôi sống rất quy củ ăn cơm đúng giờ đi ngủ đúng giờ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ong-ba-toi-song-rat-quy-cu-an-com-dung-gio-di-ngu-dung-gio-NF.mp3"
+  },
+  "mỗi thế hệ có chuẩn mực riêng về cách cư xử": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/moi-the-he-co-chuan-muc-rieng-ve-cach-cu-xu-NF.mp3"
+  },
+  "anh chị em trong nhà luôn đùm bọc nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/anh-chi-em-trong-nha-luon-dum-boc-nhau-NF.mp3"
+  },
+  "nhường nhịn nhau giúp giữ hoà khí trong gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nhuong-nhin-nhau-giup-giu-hoa-khi-trong-gia-dinh-NF.mp3"
+  },
+  "tết đến cả nhà quây quần bên mâm cơm": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tet-den-ca-nha-quay-quan-ben-mam-com-NF.mp3"
+  },
+  "khi nói chuyện với người bề trên chúng ta cần lễ phép": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/khi-noi-chuyen-voi-nguoi-be-tren-chung-ta-can-le-phep-NF.mp3"
+  },
+  "bố mẹ nên lắng nghe nguyện vọng của con": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-me-nen-lang-nghe-nguyen-vong-cua-con-NF.mp3"
+  },
+  "mỗi thế hệ có quan điểm khác nhau về tình yêu": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/moi-the-he-co-quan-diem-khac-nhau-ve-tinh-yeu-NF.mp3"
+  },
+  "chúng ta nên nhìn vấn đề một cách đa chiều": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chung-ta-nen-nhin-van-de-mot-cach-da-chieu-NF.mp3"
+  },
+  "một nghịch lý của mạng xã hội là càng kết nối con người càng cô đơn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/mot-nghich-ly-cua-mang-xa-hoi-la-cang-ket-noi-con-nguoi-cang-co-don-NF.mp3"
+  },
+  "giá trị cốt lõi của ngày tết là sự sum họp": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/gia-tri-cot-loi-cua-ngay-tet-la-su-sum-hop-NF.mp3"
+  },
+  "lễ cưới không nên chỉ chú trọng hình thức": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/le-cuoi-khong-nen-chi-chu-trong-hinh-thuc-NF.mp3"
+  },
+  "họ không muốn một đám cưới phô trương và tốn kém": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ho-khong-muon-mot-dam-cuoi-pho-truong-va-ton-kem-NF.mp3"
+  },
+  "bà ngoại chuẩn bị mâm cỗ cưới rất cầu kỳ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ba-ngoai-chuan-bi-mam-co-cuoi-rat-cau-ky-NF.mp3"
+  },
+  "đám cưới ở quê thường mộc mạc nhưng ấm áp": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dam-cuoi-o-que-thuong-moc-mac-nhung-am-ap-NF.mp3"
+  },
+  "lễ chạm ngõ là lần đầu hai gia đình chính thức gặp nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/le-cham-ngo-la-lan-dau-hai-gia-dinh-chinh-thuc-gap-nhau-NF.mp3"
+  },
+  "trong lễ ăn hỏi nhà trai mang tráp đến nhà gái": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-le-an-hoi-nha-trai-mang-trap-den-nha-gai-NF.mp3"
+  },
+  "hôn lễ diễn ra ấm cúng với sự có mặt của hai họ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hon-le-dien-ra-am-cung-voi-su-co-mat-cua-hai-ho-NF.mp3"
+  },
+  "đoàn rước dâu đến nhà gái lúc tám giờ sáng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/doan-ruoc-dau-den-nha-gai-luc-tam-gio-sang-NF.mp3"
+  },
+  "cô dâu chú rể thắp hương trong lễ gia tiên để báo cáo với tổ tiên": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-dau-chu-re-thap-huong-trong-le-gia-tien-de-bao-cao-voi-to-tien-NF.mp3"
+  },
+  "vài ngày sau đám cưới cô dâu chú rể về nhà gái làm lễ lại mặt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/vai-ngay-sau-dam-cuoi-co-dau-chu-re-ve-nha-gai-lam-le-lai-mat-NF.mp3"
+  },
+  "trầu cau là lễ vật không thể thiếu trong đám cưới truyền thống": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trau-cau-la-le-vat-khong-the-thieu-trong-dam-cuoi-truyen-thong-NF.mp3"
+  },
+  "bữa cơm tất niên đong đầy yêu thương": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bua-com-tat-nien-dong-day-yeu-thuong-NF.mp3"
+  },
+  "áo dài là một phần của bản sắc văn hóa việt nam": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ao-dai-la-mot-phan-cua-ban-sac-van-hoa-viet-nam-NF.mp3"
+  },
+  "người việt dù ở đâu cũng luôn nhớ về cội nguồn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nguoi-viet-du-o-dau-cung-luon-nho-ve-coi-nguon-NF.mp3"
+  },
+  "nhiều cộng đồng người việt ở nước ngoài cố gắng bảo tồn tiếng việt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nhieu-cong-dong-nguoi-viet-o-nuoc-ngoai-co-gang-bao-ton-tieng-viet-NF.mp3"
+  },
+  "đám cưới ở việt nam thể hiện rõ tính cộng đồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dam-cuoi-o-viet-nam-the-hien-ro-tinh-cong-dong-NF.mp3"
+  },
+  "thờ cúng tổ tiên là một tín ngưỡng lâu đời của người việt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tho-cung-to-tien-la-mot-tin-nguong-lau-doi-cua-nguoi-viet-NF.mp3"
+  },
+  "lễ gia tiên là phần thiêng liêng nhất của đám cưới": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/le-gia-tien-la-phan-thieng-lieng-nhat-cua-dam-cuoi-NF.mp3"
+  },
+  "trầu cau là biểu tượng của tình nghĩa vợ chồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trau-cau-la-bieu-tuong-cua-tinh-nghia-vo-chong-NF.mp3"
+  },
+  "bánh chưng hình vuông tượng trưng cho đất": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/banh-chung-hinh-vuong-tuong-trung-cho-dat-NF.mp3"
+  },
+  "ngày nhà giáo việt nam là dịp tôn vinh các thầy cô giáo": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ngay-nha-giao-viet-nam-la-dip-ton-vinh-cac-thay-co-giao-NF.mp3"
+  },
+  "học sinh tặng hoa để tri ân thầy cô": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hoc-sinh-tang-hoa-de-tri-an-thay-co-NF.mp3"
+  },
+  "mỗi năm gia đình tôi làm giỗ để tưởng niệm ông nội": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/moi-nam-gia-dinh-toi-lam-gio-de-tuong-niem-ong-noi-NF.mp3"
+  },
+  "thắp hương trên bàn thờ là nghi thức quen thuộc ngày tết": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/thap-huong-tren-ban-tho-la-nghi-thuc-quen-thuoc-ngay-tet-NF.mp3"
+  },
+  "buổi lễ tưởng niệm diễn ra rất trang nghiêm": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/buoi-le-tuong-niem-dien-ra-rat-trang-nghiem-NF.mp3"
+  },
+  "chợ hoa ngày tết lúc nào cũng náo nhiệt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/cho-hoa-ngay-tet-luc-nao-cung-nao-nhiet-NF.mp3"
+  },
+  "mùa xuân là mùa cây cối sinh sôi nảy nở": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/mua-xuan-la-mua-cay-coi-sinh-soi-nay-no-NF.mp3"
   }
  },
  "/ucsd/134/family-customs-vocabulary.html": {
@@ -1582,6 +2717,129 @@
   },
   "cầu kỳ": {
    "NF": "/ucsd/134/audio/midterm-study-guide-essentials/cau-ky-NF.mp3"
+  },
+  "trong lúc khó khăn anh ấy rất quyết đoán và nhanh chóng đưa ra lựa chọn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-luc-kho-khan-anh-ay-rat-quyet-doan-va-nhanh-chong-dua-ra-lua-chon-NF.mp3"
+  },
+  "chị ấy luôn nói chuyện thẳng thắn nhưng không làm ai mất lòng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chi-ay-luon-noi-chuyen-thang-than-nhung-khong-lam-ai-mat-long-NF.mp3"
+  },
+  "sau khi tốt nghiệp tôi muốn sống độc lập và tự lo tài chính": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/sau-khi-tot-nghiep-toi-muon-song-doc-lap-va-tu-lo-tai-chinh-NF.mp3"
+  },
+  "mẹ tôi chuẩn bị mọi thứ rất chu đáo cho bữa cơm gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/me-toi-chuan-bi-moi-thu-rat-chu-dao-cho-bua-com-gia-dinh-NF.mp3"
+  },
+  "khi cãi nhau hãy bình tĩnh và giải quyết vấn đề bằng lý trí": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/khi-cai-nhau-hay-binh-tinh-va-giai-quyet-van-de-bang-ly-tri-NF.mp3"
+  },
+  "lịch làm việc linh hoạt giúp anh ấy có thời gian cho gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/lich-lam-viec-linh-hoat-giup-anh-ay-co-thoi-gian-cho-gia-dinh-NF.mp3"
+  },
+  "cô giáo luôn nói chuyện hòa nhã với học sinh": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-giao-luon-noi-chuyen-hoa-nha-voi-hoc-sinh-NF.mp3"
+  },
+  "anh ấy rất tinh tế luôn nhận ra khi bạn gái buồn": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/anh-ay-rat-tinh-te-luon-nhan-ra-khi-ban-gai-buon-NF.mp3"
+  },
+  "ông bà tôi sống rất quy củ ăn cơm đúng giờ đi ngủ đúng giờ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ong-ba-toi-song-rat-quy-cu-an-com-dung-gio-di-ngu-dung-gio-NF.mp3"
+  },
+  "cô ấy xuất thân từ một gia đình gia giáo": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-ay-xuat-than-tu-mot-gia-dinh-gia-giao-NF.mp3"
+  },
+  "bố tôi khá khắt khe trong chuyện giờ giấc": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-toi-kha-khat-khe-trong-chuyen-gio-giac-NF.mp3"
+  },
+  "đám cưới ở quê thường mộc mạc nhưng ấm áp": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dam-cuoi-o-que-thuong-moc-mac-nhung-am-ap-NF.mp3"
+  },
+  "khi đến nhà người yêu lần đầu bạn nên ăn nói ý tứ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/khi-den-nha-nguoi-yeu-lan-dau-ban-nen-an-noi-y-tu-NF.mp3"
+  },
+  "chuyện tiền bạc là vấn đề tế nhị giữa hai vợ chồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chuyen-tien-bac-la-van-de-te-nhi-giua-hai-vo-chong-NF.mp3"
+  },
+  "vợ chồng cần tôn trọng ranh giới và không gian riêng của nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/vo-chong-can-ton-trong-ranh-gioi-va-khong-gian-rieng-cua-nhau-NF.mp3"
+  },
+  "nhiều gia đình có kỳ vọng ngầm rằng con cái sẽ sống gần cha mẹ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nhieu-gia-dinh-co-ky-vong-ngam-rang-con-cai-se-song-gan-cha-me-NF.mp3"
+  },
+  "ông bà luôn nhắc con cháu giữ gìn nề nếp gia phong": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ong-ba-luon-nhac-con-chau-giu-gin-ne-nep-gia-phong-NF.mp3"
+  },
+  "bất đồng giữa hai thế hệ là chuyện bình thường": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bat-dong-giua-hai-the-he-la-chuyen-binh-thuong-NF.mp3"
+  },
+  "hai người có nhiều quan điểm tương đồng về hôn nhân": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hai-nguoi-co-nhieu-quan-diem-tuong-dong-ve-hon-nhan-NF.mp3"
+  },
+  "tết đến cả nhà quây quần bên mâm cơm": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/tet-den-ca-nha-quay-quan-ben-mam-com-NF.mp3"
+  },
+  "anh chị em trong nhà luôn đùm bọc nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/anh-chi-em-trong-nha-luon-dum-boc-nhau-NF.mp3"
+  },
+  "trong gia đình hiện đại vợ và chồng bình đẳng khi ra quyết định": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-gia-dinh-hien-dai-vo-va-chong-binh-dang-khi-ra-quyet-dinh-NF.mp3"
+  },
+  "đám cưới ở việt nam thể hiện rõ tính cộng đồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/dam-cuoi-o-viet-nam-the-hien-ro-tinh-cong-dong-NF.mp3"
+  },
+  "cha mẹ không nên áp đặt suy nghĩ của mình lên con cái": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/cha-me-khong-nen-ap-dat-suy-nghi-cua-minh-len-con-cai-NF.mp3"
+  },
+  "bố mẹ nên lắng nghe nguyện vọng của con": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-me-nen-lang-nghe-nguyen-vong-cua-con-NF.mp3"
+  },
+  "bố mẹ thông cảm với khó khăn của con": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/bo-me-thong-cam-voi-kho-khan-cua-con-NF.mp3"
+  },
+  "nhường nhịn nhau giúp giữ hoà khí trong gia đình": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/nhuong-nhin-nhau-giup-giu-hoa-khi-trong-gia-dinh-NF.mp3"
+  },
+  "mỗi thế hệ có quan điểm khác nhau về tình yêu": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/moi-the-he-co-quan-diem-khac-nhau-ve-tinh-yeu-NF.mp3"
+  },
+  "chúng ta nên nhìn vấn đề một cách đa chiều": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chung-ta-nen-nhin-van-de-mot-cach-da-chieu-NF.mp3"
+  },
+  "chúng ta nên giải quyết mâu thuẫn một cách văn minh": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/chung-ta-nen-giai-quyet-mau-thuan-mot-cach-van-minh-NF.mp3"
+  },
+  "hôn lễ diễn ra ấm cúng với sự có mặt của hai họ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/hon-le-dien-ra-am-cung-voi-su-co-mat-cua-hai-ho-NF.mp3"
+  },
+  "lễ chạm ngõ là lần đầu hai gia đình chính thức gặp nhau": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/le-cham-ngo-la-lan-dau-hai-gia-dinh-chinh-thuc-gap-nhau-NF.mp3"
+  },
+  "trong lễ ăn hỏi nhà trai mang tráp đến nhà gái": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trong-le-an-hoi-nha-trai-mang-trap-den-nha-gai-NF.mp3"
+  },
+  "đoàn rước dâu đến nhà gái lúc tám giờ sáng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/doan-ruoc-dau-den-nha-gai-luc-tam-gio-sang-NF.mp3"
+  },
+  "cô dâu chú rể thắp hương trong lễ gia tiên để báo cáo với tổ tiên": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/co-dau-chu-re-thap-huong-trong-le-gia-tien-de-bao-cao-voi-to-tien-NF.mp3"
+  },
+  "vài ngày sau đám cưới cô dâu chú rể về nhà gái làm lễ lại mặt": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/vai-ngay-sau-dam-cuoi-co-dau-chu-re-ve-nha-gai-lam-le-lai-mat-NF.mp3"
+  },
+  "trầu cau là lễ vật không thể thiếu trong đám cưới truyền thống": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trau-cau-la-le-vat-khong-the-thieu-trong-dam-cuoi-truyen-thong-NF.mp3"
+  },
+  "trầu cau là biểu tượng của tình nghĩa vợ chồng": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/trau-cau-la-bieu-tuong-cua-tinh-nghia-vo-chong-NF.mp3"
+  },
+  "lễ gia tiên là phần thiêng liêng nhất của đám cưới": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/le-gia-tien-la-phan-thieng-lieng-nhat-cua-dam-cuoi-NF.mp3"
+  },
+  "họ không muốn một đám cưới phô trương và tốn kém": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ho-khong-muon-mot-dam-cuoi-pho-truong-va-ton-kem-NF.mp3"
+  },
+  "bà ngoại chuẩn bị mâm cỗ cưới rất cầu kỳ": {
+   "NF": "/ucsd/134/audio/midterm-study-guide-essentials/ba-ngoai-chuan-bi-mam-co-cuoi-rat-cau-ky-NF.mp3"
   }
  },
  "/ucsd/134/holidays-festivals-vocabulary.html": {
