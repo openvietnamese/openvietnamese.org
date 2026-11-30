@@ -7,6 +7,7 @@
   /* ───────── content: everything page-specific comes from window.SG (see the page) ───────── */
   var SG = window.SG, CATS = SG.cats, PRACTICE = SG.practice, ARRANGE = SG.arrange, TOPICS = SG.topics, READS = SG.reads, EX = SG.ex || {};
   var W = SG.words.map(function (r) { return { cat: r[0], vi: r[1], en: r[2], ex: (EX[r[1]] || [])[0], exEn: (EX[r[1]] || [])[1], say: r[3] || r[1] }; });
+  var QUIET = SG.quiet || [];   // sections with no audio: "reading" (no listen button), "arrange" (answers not spoken); one word-order item: "quiet": true
   var READ_TEXT = {}; READS.forEach(function (r) { READ_TEXT[r.id] = r.say; });
 
   var $ = function (id) { return document.getElementById(id); };
@@ -247,7 +248,7 @@
           if (!solved[n]) { solved[n] = 1; okCount++; head(); }
         } else { slot.classList.remove("ok"); slot.classList.add("no"); fb.textContent = "❌ Chưa đúng. Thử lại. · Not yet, try again."; fb.className = "fb no"; }
       };
-      el.querySelector(".shw").onclick = function () { fb.textContent = "Đáp án · Answer: " + it.a; fb.className = "fb"; say(it.a); };
+      el.querySelector(".shw").onclick = function () { fb.textContent = "Đáp án · Answer: " + it.a; fb.className = "fb"; if (!it.quiet && QUIET.indexOf("arrange") < 0) say(it.a); };
       box.appendChild(el);
     });
     head();
@@ -263,7 +264,7 @@
         (r.instr ? '<p class="ls-instr">' + esc(r.instr) + "</p>" : "") +
         '<div class="passage" data-gl="' + r.id + '"><h3>' + esc(r.title) + "</h3>" + paras +
         '<p class="gloss">Chạm hoặc rê chuột vào từ gạch chân để xem nghĩa. · Tap or hover an underlined word for its meaning.</p>' +
-        '<button type="button" class="btn" data-say="' + esc(r.say).replace(/"/g, "&quot;") + '">🔊 ' + esc(r.listen) + '</button></div><div id="' + r.id + '-box"></div></div>';
+        (QUIET.indexOf("reading") < 0 ? '<button type="button" class="btn" data-say="' + esc(r.say).replace(/"/g, "&quot;") + '">🔊 ' + esc(r.listen) + '</button>' : "") + '</div><div id="' + r.id + '-box"></div></div>';
       sec.appendChild(card);
       mcBlock($(r.id + "-box"), r.q, $(r.id + "-score"), { id: r.id });
     });
