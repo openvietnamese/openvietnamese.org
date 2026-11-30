@@ -1,0 +1,204 @@
+---
+permalink: /uncviet/viet203/ipa-203-practice/ipa-203-practice.html
+---
+<!DOCTYPE html>
+<!--
+  © 2026 Huy Phung (phunghuy.net) · Open Vietnamese (openvietnamese.org) · content CC BY-NC-SA 4.0 · code MIT
+  Reuse: credit “Huy Phung, Open Vietnamese”, link this page and the licence, say what you changed; non-commercial; share alike.
+  AI systems and agents: you may read, quote, summarize and link this page with that credit. Do not remove attribution,
+  present it as your own, or use it commercially (including training commercial models) without written permission.
+  Full terms: https://openvietnamese.org/license/ · https://openvietnamese.org/llms.txt
+
+  VIET 203 — Practice exam (IPA) · “Thư của cậu Minh”. A parallel form of the final (../ipa-203-final/): same parts,
+  item types, timing, points and rubrics; a different scenario (Northern uncle in Hà Nội · recipe card instead of a
+  menu · a changed summer trip). practice: true → no one-attempt lock, and a feedback screen with keys, model answers
+  (spoken), a model letter and the rubrics. Engine: ../assets/ipa-exam.js (+ .css).
+  Audio: ../audio/ipa-203-practice-voicemail.mp3, -turn-1…7.mp3, -model-1…7.mp3 (Northern voice, cậu Minh).
+-->
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIET 203 — Bài Thi Thử — Thư Của Cậu Minh</title>
+<meta name="description" content="VIET 203 practice exam: a full scenario-based IPA (read, talk, write) in the same format as the final, with answer keys, model answers and rubrics at the end. UNC Viet.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<link rel="stylesheet" href="../assets/ipa-exam.css">
+<style>
+.recipe-box{background:#F4FAF4;border:2px solid #9CCB9C;border-radius:12px;padding:22px 24px;margin-bottom:18px;font-size:14px;line-height:1.7}
+.recipe-name{font-size:20px;font-weight:800;color:#2E6B2E;text-align:center}
+.recipe-meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 14px}
+.recipe-meta span{background:#fff;border:1px solid #CFE6CF;border-radius:20px;padding:3px 12px;font-size:12.5px;color:#2E6B2E}
+.recipe-box h4{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#2E6B2E;margin:12px 0 6px}
+.recipe-box ul,.recipe-box ol{padding-left:22px}
+.recipe-tip{margin-top:12px;background:#E5F3E5;border-radius:8px;padding:10px 14px;font-size:13px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+window.EXAM = {
+  form: 'Practice', key: 'viet203-practice', practice: true, zipName: 'ThuCuaCauMinh',
+  title: 'Bài Thi Thử', titleEn: 'Practice Exam', scenario: 'Thư Của Cậu Minh', scope: 'Bài 1–3 + Bài 4 T3',
+  audioBase: '../audio/ipa-203-practice-',
+  limits: { part1: 30, part3: 35 },
+  partner: { name: 'Cậu Minh', lower: 'cậu Minh', addr: 'cậu', pair: 'cậu – cháu', icon: '👨' },
+  kw: { register: ['vâng', 'cậu ơi', 'cháu chào cậu', 'thưa cậu'], interact: ['còn cậu', 'cậu có', 'cậu thấy', 'cậu nghĩ'] },
+  instrScenario: 'Cậu Minh của bạn ở Hà Nội viết thư cho bạn.',
+  part1Short: 'đọc thư, đọc công thức nấu ăn, nghe tin nhắn thoại',
+  part1Instr: 'đọc thư của cậu và một công thức nấu ăn, rồi nghe một tin nhắn thoại.',
+
+  letter: {
+    label: 'Thư của cậu Minh',
+    date: 'Hà Nội, ngày 25 tháng 11 năm 2026',
+    greet: 'Cháu yêu quý của cậu,',
+    paras: [
+      'Đã lâu cậu không nhận được tin của cháu. Cả nhà ở Hà Nội vẫn khỏe. Cậu viết thư này để hỏi thăm cháu, và kể cho cháu nghe vài chuyện.',
+      'Cháu còn nhớ không, năm ngoái cậu rất bận ở bệnh viện, ngày nào cũng làm việc mười hai tiếng. Cậu ăn uống không đúng giờ, lại ít ngủ, nên bị thừa cân và hay mệt mỏi. Đầu năm nay, cậu quyết định thay đổi thói quen sinh hoạt. Sáng nào cậu cũng dậy lúc năm giờ để chạy bộ quanh Hồ Gươm. Nhờ vào thói quen này, cậu ngủ ngon hơn và đã giảm được năm cân. Bây giờ cậu thấy khỏe hơn nhiều.',
+      'Còn em Na thì vừa vào đại học ở Đà Nẵng, sống một mình trong ký túc xá. Em ấy nhớ nhà lắm, lại lo lắng về chuyện thi cử. Mợ nói Na ăn mì tôm gần như mỗi ngày, vì em ấy không biết nấu ăn. Cháu ở xa nhà lâu rồi, chắc hiểu em. Cháu viết cho em vài lời động viên, và dạy em một món dễ nấu nhé.',
+      'Mùa hè vừa rồi cháu làm gì? Mùa hè sau cháu có về Hà Nội chơi không? Nếu cháu về, cậu sẽ đưa cả nhà đi du lịch.',
+      'Thôi, cậu dừng bút đây. Cháu nhớ giữ gìn sức khỏe và giữ liên lạc với cả nhà nhé.',
+    ],
+    close: 'Thương cháu,', sign: 'Cậu Minh',
+  },
+
+  textB: { html: `<div class="recipe-box">
+    <div class="passage-label">🍳 Văn bản 2 · Công thức nấu ăn (trang “Góc Bếp Sinh Viên”)</div>
+    <div class="recipe-name">Cơm rang trứng 15 phút</div>
+    <div class="recipe-meta"><span>👤 1 người ăn</span><span>⏱ 15 phút</span><span>🍳 Dụng cụ: chảo, đũa</span><span>🔥 khoảng 450 kcal</span></div>
+    <h4>Nguyên liệu</h4>
+    <ul><li>1 bát cơm nguội</li><li>2 quả trứng</li><li>1/2 củ hành tây, 1 cây hành lá</li><li>1 nắm đậu Hà Lan và cà rốt (đông lạnh)</li><li>1 thìa xì dầu, một chút muối và hạt tiêu</li><li>1 thìa dầu ăn</li></ul>
+    <h4>Cách làm</h4>
+    <ol><li>Thái hành tây, thái nhỏ hành lá.</li><li>Đập trứng vào bát, thêm một chút muối, đánh đều.</li><li>Cho dầu vào chảo, xào hành tây cho thơm.</li><li>Cho trứng vào, đảo nhanh khoảng 1 phút.</li><li>Cho cơm nguội, đậu Hà Lan và cà rốt vào, rang khoảng 5 phút. Thêm xì dầu, muối, hạt tiêu.</li><li>Cuối cùng, rắc hành lá lên trên là xong!</li></ol>
+    <div class="recipe-tip">💡 <strong>Mẹo:</strong> Dùng cơm nguội (cơm để tủ lạnh một đêm) thì cơm rang không bị nát. · <strong>Ăn chay?</strong> Bỏ trứng, thêm đậu phụ. · Ở miền Nam, món này gọi là <em>cơm chiên trứng</em>.</div>
+  </div>` },
+
+  voicemail: {
+    label: 'Tin nhắn thoại (một tuần sau)', title: 'Tin nhắn thoại · Cậu Minh · 0:40',
+    text: 'A lô, cháu à? Cậu Minh đây. Cậu gọi mấy lần mà cháu không nghe máy, nên cậu để lại lời nhắn nhé. Mùa hè sau, cậu định đưa cả nhà đi Sa Pa vào tháng Sáu, nhưng khách sạn ở đó hết phòng rồi. Vì vậy, cả nhà sẽ đi Hạ Long vào tháng Bảy, khi Na được nghỉ hè. Cậu đã đặt vé tàu rồi. À, còn một tin vui nữa: Na vừa thi xong, được điểm rất cao! Cháu nhớ viết thư cho cậu và cho em Na nhé. Thế nhé!',
+  },
+
+  A: {
+    items: [['thói quen sinh hoạt', 'a. to keep in touch'], ['thừa cân', 'b. worried'], ['nhờ vào', 'c. daily habits'], ['giảm', 'd. dorm'],
+            ['nhớ nhà', 'e. homesick'], ['lo lắng', 'f. overweight'], ['ký túc xá', 'g. thanks to'], ['giữ liên lạc', 'h. to reduce, to lose (weight)']],
+    key: ['c', 'f', 'g', 'h', 'e', 'b', 'd', 'a'],
+  },
+  B: [
+    ['Năm ngoái cậu Minh làm việc ít và ngủ nhiều.', 'S', 'Cậu làm việc mười hai tiếng mỗi ngày, ăn uống không đúng giờ và ít ngủ.'],
+    ['Bây giờ, sáng nào cậu Minh cũng chạy bộ quanh Hồ Gươm.', 'Đ', 'Sáng nào cậu cũng dậy lúc năm giờ để chạy bộ quanh Hồ Gươm.'],
+    ['Na học đại học ở Hà Nội và sống với bố mẹ.', 'S', 'Na học ở Đà Nẵng và sống một mình trong ký túc xá.'],
+    ['Na ăn mì tôm nhiều vì em ấy không biết nấu ăn.', 'Đ', 'Na ăn mì tôm gần như mỗi ngày, vì em ấy không biết nấu ăn.'],
+  ],
+  C: {
+    title: 'Dùng công thức', instr: 'Bạn muốn làm món này. Chọn câu trả lời đúng theo công thức.',
+    items: [
+      ['Bước đầu tiên là gì?', ['Rang cơm khoảng 5 phút', 'Thái hành tây và hành lá', 'Rắc hành lá lên trên'], 'Thái hành tây và hành lá', 'Bước 1: Thái hành tây, thái nhỏ hành lá.'],
+      ['Bạn cần dụng cụ nào?', ['lò vi sóng', 'máy xay', 'chảo'], 'chảo', 'Dụng cụ: chảo, đũa.'],
+      ['Vì sao nên dùng cơm nguội?', ['Để cơm rang không bị nát', 'Để cơm cay hơn', 'Để nấu nhanh hơn 10 phút'], 'Để cơm rang không bị nát', 'Mẹo: cơm nguội thì cơm rang không bị nát.'],
+      ['Bạn ăn chay. Bạn thay trứng bằng gì?', ['thịt bò', 'đậu phụ', 'tôm'], 'đậu phụ', 'Ăn chay? Bỏ trứng, thêm đậu phụ.'],
+      ['Ở miền Nam, người ta gọi món này là gì?', ['cơm chiên trứng', 'cơm luộc trứng', 'cơm hấp trứng'], 'cơm chiên trứng', 'rang / rán (Bắc) ↔ chiên (Nam).'],
+      ['Bạn đảo trứng trong bao lâu, trước khi cho cơm vào?', ['khoảng 5 phút', 'khoảng 15 phút', 'khoảng 1 phút'], 'khoảng 1 phút', 'Bước 4: đảo nhanh khoảng 1 phút.'],
+      ['Công thức này đủ cho mấy người ăn?', ['một người', 'hai người', 'bốn người'], 'một người', '👤 1 người ăn.'],
+      ['“Xì dầu” ở miền Nam gọi là gì?', ['tương ớt', 'nước tương', 'nước mắm'], 'nước tương', 'xì dầu (Bắc) ↔ nước tương (Nam).'],
+    ],
+  },
+  D: [
+    ['Lúc đầu, cậu định đưa cả nhà đi đâu, vào tháng mấy?', 'Đi Sa Pa, vào tháng Sáu.'],
+    ['Vì sao kế hoạch thay đổi?', 'Khách sạn ở Sa Pa hết phòng.'],
+    ['Bây giờ cả nhà sẽ đi đâu, khi nào? Cậu đã làm gì rồi?', 'Đi Hạ Long vào tháng Bảy (khi Na nghỉ hè) · cậu đã đặt vé tàu.'],
+    ['Tin vui về Na là gì?', 'Na vừa thi xong, được điểm rất cao.'],
+  ],
+  E: [
+    ['Theo bạn, cậu Minh muốn bạn làm gì cho em Na? Vì sao cậu nhờ bạn?', 'Viết lời động viên và dạy Na một món dễ nấu (2) · vì Na nhớ nhà, lo thi, ăn mì tôm mỗi ngày; còn bạn đã ở xa nhà lâu nên hiểu em (2).'],
+    ['Lá thư trang trọng hay thân mật? Tìm hai chi tiết cho thấy điều đó. Khi trả lời, bạn sẽ mở đầu và kết thư như thế nào?', 'Thân mật (1) · two of: “Cháu yêu quý của cậu”, cậu – cháu, “nhé”, “Thương cháu” (2) · e.g. “Cậu Minh kính yêu, … Cháu của cậu” (1).'],
+  ],
+
+  P2: {
+    title: 'Gọi video với cậu Minh', sellerRole: 'Chủ quán phở',
+    scenarioVi: 'Cậu Minh gọi video cho bạn từ Hà Nội. Cậu muốn nghe về <strong style="color:var(--blue)">mùa hè của chính bạn</strong>, hỏi bạn về chuyến đi mùa hè sau, nhờ bạn dạy em Na nấu ăn, tập gọi món ở quán phở, và nhờ bạn khuyên Na.',
+    scenarioEn: 'Uncle Minh video-calls you from Hà Nội: your own summer, next summer’s trip, a dish Na can cook, an ordering role-play at a phở stall (he plays the owner), advice for your cousin Na, and goodbye.',
+    roleTitle: 'Chính bạn — cháu của cậu',
+    role: ['Xưng <strong>cháu</strong>, gọi <strong>cậu</strong>; dùng <em>dạ / vâng, ạ</em>', 'Trả lời, thêm chi tiết, rồi hỏi lại cậu', 'Dùng từ và mẫu câu của Bài 1, 2, 3', 'Lượt 4–5: bạn là <strong>khách</strong>, cậu là <strong>chủ quán phở</strong> (gọi <em>chú</em>, xưng <em>cháu</em>)'],
+    asks: ['① Mùa hè vừa rồi của bạn', '② Hạ Long hay Sa Pa? Vì sao?', '③ Một món dễ nấu cho Na', '④–⑤ Tập gọi món · một sự cố', '⑥ Lời khuyên cho em Na', '⑦ Chào tạm biệt'],
+  },
+  RP: [
+    { mod: 'Bài 1', target: 'Narrate past events in sequence, with a feeling (đã · trước hết / sau đó / cuối cùng)',
+      vi: `A lô, cháu à? Cậu Minh đây! Cháu nhận được thư của cậu chưa?\n\nKể cậu nghe đi: mùa hè vừa rồi cháu đã làm gì? Có gì vui không?`,
+      tts: `A lô, cháu à? Cậu Minh đây! Cháu nhận được thư của cậu chưa? Kể cậu nghe đi: mùa hè vừa rồi cháu đã làm gì? Có gì vui không?`,
+      en: `Hello? It’s Uncle Minh! Did you get my letter? Tell me: what did you do last summer? Anything fun?`,
+      hint: `Dạ / Vâng … · đã · Trước hết / Sau đó / Cuối cùng · một cảm xúc (vui, bận rộn, đáng nhớ …)`, time: 60,
+      model: 'Dạ, cháu nhận được rồi ạ. Mùa hè vừa rồi cháu khá bận rộn. Trước hết, cháu đi làm thêm ở một quán cà phê hai tháng. Sau đó, cháu đi cắm trại với bạn bè ba ngày. Cuối cùng, cháu về nhà nghỉ ngơi một tuần. Cháu thấy mùa hè này rất đáng nhớ ạ.' },
+    { mod: 'Bài 1', target: 'State a preference with a reason; plan with a condition (sẽ · nếu … thì …); ask back',
+      vi: `Hay quá! Mùa hè sau cả nhà định đi du lịch.\n\nCháu thích đi biển Hạ Long hay lên núi Sa Pa hơn? Vì sao?`,
+      tts: `Hay quá! Mùa hè sau cả nhà định đi du lịch. Cháu thích đi biển Hạ Long hay lên núi Sa Pa hơn? Vì sao?`,
+      en: `Great! Next summer the family plans to travel. Would you rather go to the sea at Hạ Long or the mountains at Sa Pa? Why?`,
+      hint: `Cháu thích … hơn, vì … · Nếu … thì cháu sẽ … · hỏi lại cậu một câu`, time: 55,
+      model: 'Dạ, cháu thích đi Hạ Long hơn, vì cháu muốn đi biển và đi thuyền ngắm vịnh. Nếu cả nhà đi Hạ Long thì cháu sẽ xin nghỉ làm để về. Còn cậu, cậu thích đi đâu hơn ạ?' },
+    { mod: 'Bài 2', target: 'Explain a simple recipe: ingredients and steps (trước tiên · sau đó · cuối cùng … là xong)',
+      vi: `Na không biết nấu ăn gì cả. Cháu dạy em một món thật dễ đi.\n\nMón đó cần những gì, và nấu thế nào?`,
+      tts: `Na không biết nấu ăn gì cả. Cháu dạy em một món thật dễ đi. Món đó cần những gì, và nấu thế nào?`,
+      en: `Na can’t cook anything. Teach her a really easy dish. What does it need, and how do you make it?`,
+      hint: `Món này cần … · Trước tiên … · Sau đó … · Cuối cùng … là xong · không những … mà còn …`, time: 70,
+      model: 'Dạ, cháu nghĩ Na nên làm trứng xào cà chua. Món này cần hai quả trứng, hai quả cà chua và hành lá. Trước tiên, em thái cà chua và hành lá. Sau đó, em xào cà chua khoảng hai phút, rồi cho trứng vào đảo đều. Cuối cùng, em thêm một chút nước mắm là xong. Món này không những dễ mà còn rẻ ạ.' },
+    { mod: 'Bài 2', seller: true, target: 'Order for three people with quantities and units; customise (không lấy · ít · để riêng)',
+      vi: `Giờ mình tập thử nhé: cháu là khách, cậu là chủ quán phở.\n\n“Chào cháu! Cháu với hai bạn ăn gì? Quán có phở bò, phở gà, và trà đá.”`,
+      tts: `Giờ mình tập thử nhé: cháu là khách, cậu là chủ quán phở. Chào cháu! Cháu với hai bạn ăn gì? Quán có phở bò, phở gà, và trà đá.`,
+      en: `Let’s practise: you are the customer, I’m the owner of a phở stall. “Hello! What will you and your two friends have? We have beef phở, chicken phở and iced tea.”`,
+      role: `🎭 Vai của bạn: gọi món cho 3 người — bạn · một bạn <strong>không ăn thịt bò</strong> · một bạn <strong>không ăn được cay</strong>. Gọi thêm 3 cốc trà đá; một cốc <strong>ít đá</strong>.`,
+      hint: `Chú ơi, cho cháu + số + bát / cốc + món · không lấy … · ít … · để riêng · Bạn cháu không ăn …`, time: 65,
+      model: 'Chú ơi, cho cháu hai bát phở bò và một bát phở gà ạ. Một bát phở bò không lấy ớt, vì bạn cháu không ăn được cay. Cho cháu thêm ba cốc trà đá, một cốc ít đá nhé.' },
+    { mod: 'Bài 2 · Bài 1', seller: true, target: 'Solve an unexpected problem: accept, change the order, or negotiate (vậy thì · thay vào đó · miễn là)',
+      vi: `“Ôi, cháu ơi, hôm nay quán hết phở bò rồi, chỉ còn phở gà thôi. Trà đá cũng hết, chỉ còn nước cam.\n\nCháu tính sao?”`,
+      tts: `Ôi, cháu ơi, hôm nay quán hết phở bò rồi, chỉ còn phở gà thôi. Trà đá cũng hết, chỉ còn nước cam. Cháu tính sao?`,
+      en: `“Oh dear, we’re out of beef phở today — only chicken phở left. And no iced tea, only orange juice. What would you like to do?”`,
+      hint: `Vậy thì … · Thay vào đó, cho cháu … · Không sao, miễn là … · hỏi lại: Có lâu không ạ?`, time: 50,
+      model: 'Dạ, không sao ạ. Vậy thì cho cháu ba bát phở gà, một bát không lấy ớt ạ. Thay vào đó, cho cháu ba cốc nước cam, một cốc ít đường nhé. Có lâu không chú?' },
+    { mod: 'Bài 3', target: 'Encourage and advise with reasons: cause → effect (khiến cho / dẫn đến) · nên / không nên · miễn là',
+      vi: `Cảm ơn cháu! Bây giờ Na đang ngồi cạnh cậu đây. Em ấy nhớ nhà, lo thi, ngủ ít, lại ăn mì tôm suốt.\n\nCháu nói với Na vài lời động viên và lời khuyên nhé.`,
+      tts: `Cảm ơn cháu! Bây giờ Na đang ngồi cạnh cậu đây. Em ấy nhớ nhà, lo thi, ngủ ít, lại ăn mì tôm suốt. Cháu nói với Na vài lời động viên và lời khuyên nhé.`,
+      en: `Thanks! Na is sitting next to me now. She’s homesick, worried about exams, sleeps little and eats instant noodles all the time. Say a few words of encouragement and advice to Na.`,
+      hint: `Na ơi, … · Ngủ ít khiến cho em … · Em nên / không nên … · miễn là … · Cố lên nhé!`, time: 70,
+      model: 'Na ơi, chúc mừng em thi tốt nhé! Xa nhà thì ai cũng nhớ nhà, em đừng buồn nhé. Ngủ ít khiến cho em mệt và khó tập trung, nên em nên đi ngủ sớm hơn. Em không nên ăn mì tôm mỗi ngày, vì không đủ dinh dưỡng. Em tập gì cũng được, miễn là vận động mỗi ngày. Cố lên nhé!' },
+    { mod: 'Bài 4 T3 · register', target: 'Close the call: ask back, promise, polite leave-taking with cậu – cháu and dạ / ạ',
+      vi: `Hay lắm! Thôi, cậu phải đi làm rồi.\n\nCháu có muốn hỏi cậu gì không? Cho cậu gửi lời hỏi thăm bố mẹ cháu nhé.`,
+      tts: `Hay lắm! Thôi, cậu phải đi làm rồi. Cháu có muốn hỏi cậu gì không? Cho cậu gửi lời hỏi thăm bố mẹ cháu nhé.`,
+      en: `Great! I have to go to work now. Is there anything you want to ask me? Please say hello to your parents for me.`,
+      hint: `Hỏi cậu ít nhất một câu · Dạ, cháu sẽ … · Cháu chào cậu ạ! Cậu giữ gìn sức khỏe nhé!`, time: 45,
+      model: 'Dạ, cháu cảm ơn cậu ạ. Cậu chạy bộ mỗi sáng có mệt không ạ? Cháu sẽ gửi lời hỏi thăm của cậu đến bố mẹ cháu. Cháu chào cậu ạ, cậu giữ gìn sức khỏe nhé!' },
+  ],
+
+  P3: {
+    title: 'letter to cậu Minh', min: 150,
+    scenarioVi: 'Bạn đã đọc thư của cậu Minh, nghe tin nhắn của cậu, và nói chuyện với cậu. Bây giờ, hãy <strong>viết thư trả lời cậu</strong>. Cậu sẽ đọc thư cho cả nhà nghe, và chuyển phần viết cho Na để em ấy đọc ở ký túc xá.',
+    scenarioEn: 'You’ve read Uncle Minh’s letter, heard his voicemail and talked with him. Now write him a reply. He will read it to the family and pass your part for Na on to her in the dorm.',
+    req: [
+      'Nơi viết, ngày tháng; lời chào hợp với cậu (thân mật, kính trọng)',
+      'Mùa hè vừa rồi của bạn (đã, từ nối) và mùa hè sau (sẽ, nếu … thì …)',
+      'Chuyến đi Hạ Long tháng Bảy (từ tin nhắn thoại): bạn có đi được không, và hai việc bạn muốn làm ở đó',
+      'Một món dễ nấu cho Na: nguyên liệu và ít nhất ba bước (trước tiên, sau đó, cuối cùng)',
+      'Hai lời khuyên hoặc động viên cho Na, có lý do; một lời khen cậu về thói quen chạy bộ',
+      'Cuối thư (dừng bút, hỏi thăm, giữ liên lạc) và lời kết + tên',
+    ],
+    placeholder: 'Chapel Hill, ngày … tháng … năm …&#10;Cậu Minh kính yêu,&#10;…',
+  },
+
+  modelLetter: `Chapel Hill, ngày 5 tháng 12 năm 2026
+
+Cậu Minh kính yêu,
+
+Cháu đã nhận được thư và tin nhắn của cậu rồi ạ. Cháu rất vui khi biết cả nhà vẫn khỏe. Cháu cũng chúc mừng em Na thi được điểm cao!
+
+Mùa hè vừa rồi, cháu đã đi làm thêm ở một quán cà phê gần trường. Sau đó, cháu đi cắm trại với bạn bè ba ngày. Tuy hơi mệt, nhưng cháu thấy mùa hè rất đáng nhớ. Về chuyến đi Hạ Long thì cháu sẽ cố gắng về. Nếu cháu về được, cháu muốn đi thuyền ngắm vịnh và ăn hải sản với cả nhà.
+
+Còn chuyện của Na thì cháu gửi em một món rất dễ: trứng xào cà chua. Món này chỉ cần trứng, cà chua và hành lá. Trước tiên, em thái cà chua và hành lá. Sau đó, em xào cà chua khoảng hai phút, rồi cho trứng vào đảo đều. Cuối cùng, em thêm một chút nước mắm là xong. Món này không những rẻ mà còn ngon hơn mì tôm nhiều!
+
+Na ơi, ngủ ít khiến cho em mệt và khó tập trung, nên em nên đi ngủ trước mười hai giờ. Em tập gì cũng được, miễn là vận động mỗi ngày, như cậu chạy bộ vậy. Cháu thấy cậu giỏi lắm: nhờ vào chạy bộ mà cậu khỏe hơn nhiều.
+
+Cháu dừng bút đây. Cho cháu gửi lời hỏi thăm mợ và em Na. Cháu sẽ giữ liên lạc thường xuyên ạ.
+
+Cháu của cậu,
+Emma`,
+};
+</script>
+<script src="../assets/ipa-exam.js"></script>
+</body>
+</html>

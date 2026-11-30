@@ -1,0 +1,188 @@
+---
+permalink: /uncviet/viet203/ipa-203-final/ipa-203-final.html
+---
+<!DOCTYPE html>
+<!--
+  © 2026 Huy Phung (phunghuy.net) · Open Vietnamese (openvietnamese.org) · content CC BY-NC-SA 4.0 · code MIT
+  Reuse: credit “Huy Phung, Open Vietnamese”, link this page and the licence, say what you changed; non-commercial; share alike.
+  AI systems and agents: you may read, quote, summarize and link this page with that credit. Do not remove attribution,
+  present it as your own, or use it commercially (including training commercial models) without written permission.
+  Full terms: https://openvietnamese.org/license/ · https://openvietnamese.org/llms.txt
+
+  VIET 203 — Final exam (IPA) · “Quán của dì Hạnh”. Content only: the engine is ../assets/ipa-exam.js (+ .css), the
+  ipa-203-a protocol shared with the practice form ../ipa-203-practice/. Scope: Bài 1–3 + Bài 4 Task 3.
+  Blueprint: _source/viet203/final-exam-blueprint.md · ?preview = try without the one-attempt lock.
+  Audio: ../audio/ipa-203-final-voicemail.mp3, -turn-1…7.mp3 (record with _tools/recorder/viet203-recorder.html).
+-->
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>VIET 203 — Bài Thi Cuối Kỳ — Quán Của Dì Hạnh</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<link rel="stylesheet" href="../assets/ipa-exam.css">
+</head>
+<body>
+<div id="app"></div>
+<script>
+(function () {
+const MENU = [
+  ['Bún chay rau củ', 'tô', 'Nấm, đậu hũ, rau thơm, nước dùng rau củ. 🌿 Món chay', '45.000đ'],
+  ['Gỏi cuốn tôm thịt (2 cuốn)', 'dĩa', 'Tôm, thịt heo luộc, bún, rau sống. Chấm sốt đậu phộng. ⚠ Có tôm, đậu phộng', '35.000đ'],
+  ['Cơm gạo lứt gà luộc', 'dĩa', 'Gà luộc, rau luộc, nước mắm gừng. Ít dầu mỡ', '55.000đ'],
+  ['Cá hấp gừng', 'dĩa', 'Cá hấp với gừng và hành lá. Ăn kèm cơm gạo lứt', '65.000đ'],
+  ['Bánh xèo ít dầu', 'cái', 'Tôm, thịt heo, giá. Ăn với rau sống và nước mắm chua ngọt. ⚠ Có tôm', '40.000đ'],
+  ['Sinh tố bơ', 'ly', 'Bơ tươi, sữa tươi. Ít đường theo yêu cầu', '30.000đ'],
+  ['Trà gừng mật ong', 'ly', 'Nóng. Tốt cho người bị cảm cúm, đau họng', '20.000đ'],
+  ['Cà phê sữa đá', 'ly', 'Cà phê phin, sữa đặc', '25.000đ'],
+];
+const NOTES = [
+  '🕕 Mở cửa: 6:00 – 14:00 · thứ Ba đến Chủ Nhật (thứ Hai nghỉ)',
+  '🎓 Combo sinh viên (thứ Ba – thứ Sáu): 1 món chính + 1 ly nước, bớt 10.000đ',
+  '🧂 Quán không dùng bột ngọt.',
+];
+
+window.EXAM = {
+  form: 'Final', key: 'viet203-final-completed', practice: false, zipName: 'QuanCuaDiHanh',
+  title: 'Bài Thi Cuối Kỳ', titleEn: 'Final Exam', scenario: 'Quán Của Dì Hạnh', scope: 'Bài 1–3 + Bài 4 T3',
+  audioBase: '../audio/ipa-203-final-',
+  limits: { part1: 30, part3: 35 },
+  partner: { name: 'Dì Hạnh', lower: 'dì Hạnh', addr: 'dì', pair: 'dì – con', icon: '👩' },
+  kw: { register: ['dì ơi', 'con chào dì', 'thưa dì'], interact: ['còn dì', 'dì có', 'dì thấy', 'dì nghĩ'] },
+  instrScenario: 'Dì Hạnh của bạn ở Sài Gòn vừa mở một quán ăn.',
+  part1Short: 'đọc thư, đọc thực đơn, nghe tin nhắn thoại',
+  part1Instr: 'đọc thư của dì và thực đơn của quán, rồi nghe một tin nhắn thoại.',
+
+  letter: {
+    label: 'Thư của dì Hạnh',
+    date: 'Sài Gòn, ngày 28 tháng 11 năm 2026',
+    greet: 'Con yêu quý của dì,',
+    paras: [
+      'Lâu quá dì không nghe tin của con. Dì viết thư này để hỏi thăm con và kể cho con nghe một chuyện lớn: dì đã nghỉ làm ở công ty rồi!',
+      'Con biết không, mấy năm nay công việc ở công ty càng ngày càng nhiều. Dì làm từ sáng tới tối, cuối tuần cũng phải làm. Áp lực công việc khiến cho dì mất ngủ, hay đau đầu và lúc nào cũng mệt mỏi. Đầu hè năm nay, dì đi khám sức khỏe. Bác sĩ nói dì phải giảm căng thẳng và vận động nhiều hơn. Vì vậy, dì quyết định nghỉ việc và mở một quán ăn nhỏ gần nhà, tên là “Quán Hạnh”.',
+      'Quán của dì bán món Việt nhưng nấu theo kiểu “healthy”: ít dầu mỡ, ít đường, nhiều rau. Khách quen nói đồ ăn ở đây không những ngon mà còn rẻ. Tuy nhiên, khách trẻ, nhất là sinh viên, vẫn còn ít. Con là sinh viên, lại sống ở Mỹ, nên dì muốn hỏi ý kiến con: con thấy thực đơn của dì thế nào? Dì nên thêm món gì để sinh viên thích?',
+      'Còn em Bin thì năm nay thi đại học. Nó thức khuya học bài, uống cà phê nhiều mà không chịu tập thể dục. Dì nói hoài mà nó không nghe. Bin thương con lắm, con nói chắc nó nghe. Con khuyên em giúp dì nha.',
+      'Mùa hè vừa rồi của con thế nào? Mùa hè sau con có định về Việt Nam không? Nếu con về, dì sẽ nấu cho con món con thích nhất.',
+      'Dì dừng bút đây. Con nhớ giữ gìn sức khỏe, đừng thức khuya như em Bin nha!',
+    ],
+    close: 'Thương con nhiều,', sign: 'Dì Hạnh',
+  },
+
+  textB: { html: `<div class="menu-box">
+    <div class="passage-label">🧾 Văn bản 2 · Thực đơn</div>
+    <div class="menu-name">Quán Hạnh</div>
+    <div class="menu-tag">Ăn ngon · Sống khỏe — Quận 3, Sài Gòn</div>
+    <div style="overflow-x:auto"><table class="menu-table"><thead><tr><th>Món</th><th>Đơn vị</th><th>Mô tả</th><th style="text-align:right">Giá</th></tr></thead><tbody>
+      ${MENU.map(m => `<tr><td class="dish">${m[0]}</td><td>${m[1]}</td><td class="desc">${m[2]}</td><td class="price">${m[3]}</td></tr>`).join('')}
+    </tbody></table></div>
+    <div class="menu-note">${NOTES.join('<br>')}</div>
+  </div>` },
+
+  voicemail: {
+    label: 'Tin nhắn thoại (ba ngày sau)', title: 'Tin nhắn thoại · Dì Hạnh · 0:40',
+    text: 'Alo, con hả? Dì Hạnh nè. Dì gọi mà con không bắt máy, nên dì để lại tin nhắn nha. Có chuyện này: tháng Một dì định bay qua Mỹ thăm con, nhưng vé máy bay bị hủy rồi, vì hãng bay đổi lịch. Thay vào đó, dì sẽ qua vào tháng Ba, đúng kỳ nghỉ xuân của con. Dì sẽ ở lại một tuần. À, mà quên nữa, quán của dì mới thêm món bánh mì chay. Sinh viên tới ăn đông lắm! Con nhớ viết thư trả lời dì nha. Thương con!',
+  },
+
+  A: {
+    items: [['áp lực', 'a. opinion'], ['mất ngủ', 'b. to stay up late'], ['giảm căng thẳng', 'c. pressure'], ['vận động', 'd. oil and fat, grease'],
+            ['quyết định', 'e. to decide'], ['dầu mỡ', 'f. to reduce stress'], ['ý kiến', 'g. can’t sleep, insomnia'], ['thức khuya', 'h. to move, be physically active']],
+    key: ['c', 'g', 'f', 'h', 'e', 'd', 'a', 'b'],
+  },
+  B: [
+    ['Dì Hạnh nghỉ làm ở công ty vì dì muốn đi du lịch.', 'S', 'Dì nghỉ việc vì áp lực công việc làm dì mệt, mất ngủ; bác sĩ khuyên dì giảm căng thẳng.'],
+    ['Bác sĩ khuyên dì giảm căng thẳng và vận động nhiều hơn.', 'Đ', 'Bác sĩ nói dì phải giảm căng thẳng và vận động nhiều hơn.'],
+    ['Quán của dì đã có nhiều khách sinh viên.', 'S', 'Khách trẻ, nhất là sinh viên, vẫn còn ít.'],
+    ['Bin thức khuya, uống nhiều cà phê và ít tập thể dục.', 'Đ', 'Nó thức khuya học bài, uống cà phê nhiều mà không chịu tập thể dục.'],
+  ],
+  C: {
+    title: 'Dùng thực đơn', instr: 'Bạn đang ở Quán Hạnh. Chọn câu trả lời đúng theo thực đơn.',
+    items: [
+      ['Bạn ăn chay. Món chính nào hợp nhất với bạn?', ['Cơm gạo lứt gà luộc', 'Bún chay rau củ', 'Bánh xèo ít dầu'], 'Bún chay rau củ'],
+      ['Bạn bị dị ứng đậu phộng. Món nào bạn không nên gọi?', ['Gỏi cuốn tôm thịt', 'Cá hấp gừng', 'Sinh tố bơ'], 'Gỏi cuốn tôm thịt'],
+      ['Bạn bị cảm cúm và đau họng. Bạn nên uống gì?', ['Cà phê sữa đá', 'Sinh tố bơ', 'Trà gừng mật ong'], 'Trà gừng mật ong'],
+      ['Món nào được nấu bằng cách hấp?', ['Cá hấp gừng', 'Bánh xèo ít dầu', 'Gỏi cuốn tôm thịt'], 'Cá hấp gừng'],
+      ['Thứ Hai, bạn muốn ăn combo sinh viên. Được không?', ['Được, vì combo có từ thứ Hai đến thứ Sáu.', 'Không được, vì thứ Hai quán nghỉ.', 'Được, nhưng chỉ sau 14:00.'], 'Không được, vì thứ Hai quán nghỉ.'],
+      ['Thứ Tư, bạn gọi combo: 1 tô bún chay rau củ + 1 ly sinh tố bơ. Bạn trả bao nhiêu?', ['75.000đ', '55.000đ', '65.000đ'], '65.000đ'],
+      ['“Cho con hai ___ cơm gạo lứt gà luộc.”', ['dĩa', 'ly', 'cái'], 'dĩa'],
+      ['Theo thực đơn, câu nào đúng?', ['Quán mở cửa đến 9 giờ tối.', 'Quán không dùng bột ngọt.', 'Bánh xèo không có tôm.'], 'Quán không dùng bột ngọt.'],
+    ],
+  },
+  D: [
+    ['Lúc đầu, dì định qua Mỹ vào tháng mấy?', 'Tháng Một.'],
+    ['Vì sao kế hoạch của dì thay đổi?', 'Vé máy bay bị hủy, vì hãng bay đổi lịch.'],
+    ['Bây giờ dì sẽ qua Mỹ khi nào, và ở lại bao lâu?', 'Tháng Ba, đúng kỳ nghỉ xuân · ở lại một tuần.'],
+    ['Quán của dì có gì mới? Kết quả thế nào?', 'Món bánh mì chay · sinh viên tới ăn đông.'],
+  ],
+  E: [
+    ['Dì Hạnh viết lá thư này để làm gì? Nêu ít nhất hai mục đích, bằng lời của bạn.', 'Any two (2 pts each): hỏi thăm · kể chuyện nghỉ việc và mở quán · xin ý kiến về thực đơn / món mới cho sinh viên · nhờ khuyên em Bin · hỏi về mùa hè và mời về Việt Nam.'],
+    ['Lá thư trang trọng hay thân mật? Tìm hai chi tiết cho thấy điều đó. Khi trả lời, bạn sẽ mở đầu và kết thư như thế nào?', 'Thân mật (1) · two of: “Con yêu quý của dì”, dì – con, “nha”, “Thương con nhiều” (2) · a fitting opening + ending, e.g. “Dì Hạnh kính yêu, … Con của dì / Cháu của dì” (1).'],
+  ],
+
+  P2: {
+    title: 'Gọi video với dì Hạnh', sellerRole: 'Người bán',
+    scenarioVi: 'Dì Hạnh gọi video cho bạn từ Sài Gòn. Dì muốn nghe về <strong style="color:var(--blue)">mùa hè của chính bạn</strong>, hỏi ý kiến bạn về quán, tập gọi món với bạn, và nhờ bạn khuyên em Bin.',
+    scenarioEn: 'Aunt Hạnh video-calls you from Sài Gòn: your own summer, ideas for her café, an ordering role-play (she plays the seller), advice for your cousin Bin, and goodbye.',
+    roleTitle: 'Chính bạn — cháu của dì',
+    role: ['Xưng <strong>con</strong>, gọi <strong>dì</strong>; dùng <em>dạ, ạ</em>', 'Trả lời, thêm chi tiết, rồi hỏi lại dì', 'Dùng từ và mẫu câu của Bài 1, 2, 3', 'Lượt 4–5: bạn là <strong>khách</strong>, dì là <strong>người bán</strong>'],
+    asks: ['① Mùa hè vừa rồi của bạn', '② Kế hoạch mùa hè sau', '③ Một món mới cho quán', '④–⑤ Tập gọi món · một sự cố', '⑥ Lời khuyên cho em Bin', '⑦ Chào tạm biệt'],
+  },
+  RP: [
+    { mod: 'Bài 1', target: 'Narrate past events in sequence, with a feeling (đã · trước hết / sau đó / cuối cùng)',
+      vi: `Alo, con hả? Dì Hạnh nè! Con đọc thư của dì chưa?\n\nDì muốn nghe chuyện của con trước: mùa hè vừa rồi con đã làm gì? Kể dì nghe đi!`,
+      tts: `Alo, con hả? Dì Hạnh nè! Con đọc thư của dì chưa? Dì muốn nghe chuyện của con trước: mùa hè vừa rồi con đã làm gì? Kể dì nghe đi!`,
+      en: `Hello, is that you? It’s Aunt Hạnh! Did you read my letter? I want to hear about you first: what did you do last summer? Tell me!`,
+      hint: `Dạ … · đã · Trước hết / Sau đó / Cuối cùng · một cảm xúc (vui, bận rộn, đáng nhớ …)`, time: 60 },
+    { mod: 'Bài 1', target: 'Talk about future plans and a condition (sẽ / định · nếu … thì …); ask back',
+      vi: `Nghe vui quá ha! Còn mùa hè sau thì sao? Con định làm gì?\n\nNếu con về Việt Nam, con muốn đi đâu, làm gì?`,
+      tts: `Nghe vui quá ha! Còn mùa hè sau thì sao? Con định làm gì? Nếu con về Việt Nam, con muốn đi đâu, làm gì?`,
+      en: `Sounds fun! And next summer? What are you planning to do? If you come back to Vietnam, where would you like to go and what would you do?`,
+      hint: `sẽ / định · Nếu … thì con sẽ … · hỏi lại dì một câu`, time: 55 },
+    { mod: 'Bài 2', target: 'Recommend and describe a dish: ingredients, cooking steps, taste (không những … mà còn …)',
+      vi: `Dì muốn quán có thêm khách sinh viên. Theo con, dì nên thêm món gì?\n\nCon tả món đó cho dì nghe: món đó làm thế nào, ăn có vị gì?`,
+      tts: `Dì muốn quán có thêm khách sinh viên. Theo con, dì nên thêm món gì? Con tả món đó cho dì nghe: món đó làm thế nào, ăn có vị gì?`,
+      en: `I want more student customers. What dish do you think I should add? Describe it: how is it made, and how does it taste?`,
+      hint: `Theo con, dì nên … · Trước tiên … sau đó … là xong · giòn, thơm, cay, mềm … · không những … mà còn …`, time: 70 },
+    { mod: 'Bài 2', seller: true, target: 'Order for three people with quantities and units; customise (không lấy · ít · để riêng · dị ứng)',
+      vi: `Hay đó! Giờ mình tập thử nha: con giả làm khách, dì là người bán.\n\n“Chào em! Em với hai bạn dùng gì? Hôm nay quán có đủ món trong thực đơn nha.”`,
+      tts: `Hay đó! Giờ mình tập thử nha: con giả làm khách, dì là người bán. Chào em! Em với hai bạn dùng gì? Hôm nay quán có đủ món trong thực đơn nha.`,
+      en: `Great! Let’s practise: you are the customer, I’m the seller. “Hi! What will you and your two friends have? We have everything on the menu today.”`,
+      role: `🎭 Vai của bạn: bạn gọi món cho 3 người — bạn · một bạn <strong>ăn chay</strong> · một bạn <strong>dị ứng đậu phộng</strong>. Gọi thêm 3 ly nước; một ly <strong>ít đường</strong>.`,
+      hint: `Chị ơi, cho em + số + tô / dĩa / ly + món · không lấy … · ít đường · để riêng · Bạn em bị dị ứng …`, time: 65 },
+    { mod: 'Bài 2 · Bài 1', seller: true, target: 'Solve an unexpected problem: accept, choose another dish, or negotiate (thay vào đó · vậy thì · miễn là)',
+      vi: `“Ui, chị xin lỗi nha. Hôm nay quán hết bún rồi, còn cơm gạo lứt thì phải chờ hai mươi phút.\n\nEm đổi món khác hay chờ? Em tính sao?”`,
+      tts: `Ui, chị xin lỗi nha. Hôm nay quán hết bún rồi, còn cơm gạo lứt thì phải chờ hai mươi phút. Em đổi món khác hay chờ? Em tính sao?`,
+      en: `“Oh, I’m sorry. We’re out of noodles today, and the brown rice takes twenty minutes. Will you change your order or wait? What would you like to do?”`,
+      hint: `Vậy thì … · Thay vào đó, cho em … · Không sao, miễn là … · hỏi lại: Món nào nhanh nhất ạ?`, time: 50 },
+    { mod: 'Bài 3', target: 'Give advice with reasons: cause → effect (khiến cho / dẫn đến) · nên / không nên · nếu … là em thì … · miễn là',
+      vi: `Tập giỏi lắm! Thôi, giờ nói chuyện em Bin nha. Dạo này nó thức khuya, uống cà phê nhiều, không tập thể dục, lại hay đau đầu.\n\nCon khuyên em giúp dì đi. Con nói như đang nói với Bin nha.`,
+      tts: `Tập giỏi lắm! Thôi, giờ nói chuyện em Bin nha. Dạo này nó thức khuya, uống cà phê nhiều, không tập thể dục, lại hay đau đầu. Con khuyên em giúp dì đi. Con nói như đang nói với Bin nha.`,
+      en: `Well done! Now, about Bin. These days Bin stays up late, drinks lots of coffee, doesn’t exercise and often has headaches. Please give Bin some advice for me — speak as if you’re talking to Bin.`,
+      hint: `Bin ơi, … · Thức khuya khiến cho em … · Em nên / không nên … · Nếu anh / chị là em thì … · miễn là …`, time: 70 },
+    { mod: 'Bài 4 T3 · register', target: 'Close the call: ask back, promise, polite leave-taking with dì – con and dạ / ạ',
+      vi: `Cảm ơn con nhiều nha! Thôi, dì phải ra quán rồi.\n\nCon có muốn hỏi dì gì không? Nhớ gửi lời hỏi thăm ba má con giùm dì nha.`,
+      tts: `Cảm ơn con nhiều nha! Thôi, dì phải ra quán rồi. Con có muốn hỏi dì gì không? Nhớ gửi lời hỏi thăm ba má con giùm dì nha.`,
+      en: `Thank you so much! I have to go to the café now. Is there anything you want to ask me? Please say hello to your parents for me.`,
+      hint: `Hỏi dì ít nhất một câu · Dạ, con sẽ … · Con chào dì ạ! Dì giữ gìn sức khỏe nha!`, time: 45 },
+  ],
+
+  P3: {
+    title: 'letter to dì Hạnh', min: 150,
+    scenarioVi: 'Bạn đã đọc thư của dì Hạnh, nghe tin nhắn của dì, và nói chuyện với dì. Bây giờ, hãy <strong>viết thư trả lời dì</strong>. Dì sẽ đọc thư cho cả nhà nghe, và in phần nhận xét về quán để dán ở quầy.',
+    scenarioEn: 'You’ve read Aunt Hạnh’s letter, heard her voicemail and talked with her. Now write her a reply letter. She will read it to the family and pin your café feedback up at the counter.',
+    req: [
+      'Nơi viết, ngày tháng; lời chào hợp với dì (thân mật, kính trọng)',
+      'Trả lời câu hỏi của dì: mùa hè vừa rồi của bạn (đã, từ nối) và mùa hè sau (sẽ, nếu … thì …)',
+      'Lên kế hoạch cho chuyến thăm của dì vào tháng Ba (từ tin nhắn thoại): ít nhất hai việc hai dì cháu sẽ làm',
+      'Nhận xét thực đơn Quán Hạnh: một điểm tốt, một điểm nên thay đổi, và một món mới cho sinh viên (tả món)',
+      'Hai lời khuyên cho em Bin, có lý do',
+      'Cuối thư (dừng bút, hỏi thăm, giữ liên lạc) và lời kết + tên',
+    ],
+    placeholder: 'Chapel Hill, ngày … tháng … năm …&#10;Dì Hạnh kính yêu,&#10;…',
+  },
+};
+})();
+</script>
+<script src="../assets/ipa-exam.js"></script>
+</body>
+</html>
