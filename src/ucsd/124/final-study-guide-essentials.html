@@ -1,6 +1,6 @@
 ---
-title: "Ôn thi cuối kỳ — Bản đầy đủ có thi thử (LIHL 124)"
-titleEn: "Final study guide: full exam prep (with mock exam)"
+title: "Ôn thi cuối kỳ — Bản cơ bản (LIHL 124)"
+titleEn: "Final study guide: essentials"
 kind: practice
 order: 0
 progress: tabs
@@ -16,7 +16,7 @@ noPaste: true
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }} · {{ ucsd.byCode[course].name }} · UC San Diego</title>
   {% include "ucsd/head.njk" %}
-  {% include "ucsd/sg-style.njk" %}
+  {% include "ucsd/sg1-style.njk" %}
   {% include "ucsd/lesson-style.njk" %}
   {% include "ucsd/type-pilot.njk" %}
 </head>
@@ -24,16 +24,16 @@ noPaste: true
 {% include "ucsd/bar.njk" %}
 
 <header class="ls-hero"><div class="ls-wrap">
-  <div class="ls-eyebrow">{{ ucsd.byCode[course].name }} · Ôn thi cuối kỳ · Final review · Bản đầy đủ · Full exam prep</div>
+  <div class="ls-eyebrow">{{ ucsd.byCode[course].name }} · Ôn thi cuối kỳ · Final review · Bản cơ bản · Essentials</div>
   <h1 class="ls-title">Ôn thi cuối kỳ — Bài thi viết</h1>
   <p class="ls-sub">Từ vựng, ngữ pháp, nghe, sắp xếp từ, đọc hiểu và viết · Vocabulary, grammar, listening, word order, reading and writing</p>
   <div class="ls-hero-row">
     <div class="ls-meter"><i id="ls-progress"></i></div>
-    <span class="ls-stat" id="ls-progress-text">0 / 13 hoạt động</span>
+    <span class="ls-stat" id="ls-progress-text">0 / 11 hoạt động</span>
   </div>
 </div></header>
 
-{% include "ucsd/sg-tabs.njk" %}
+{% include "ucsd/sg1-tabs.njk" %}
 
 <main class="ls-main">
 
@@ -50,7 +50,7 @@ noPaste: true
       <div class="scroll"><table class="t">
         <tr><th>Tab</th><th>Ôn gì · What you practise</th><th>Trong bài thi · On the exam</th></tr>
         <tr><td>📖 🗂️ 🧩 Từ vựng · Thẻ từ · Nối từ</td><td>58 words to know by heart: personality, study and work, housing, rules and society, festivals and customs</td><td>Listening, reading, fill in the blank</td></tr>
-        <tr><td>🎧 Nghe</td><td>Hear a word, write a sentence, follow a passage</td><td>Listening comprehension</td></tr>
+        <tr><td>🎧 Nghe</td><td>Hear a word, pick the meaning; listen to the readings</td><td>Listening comprehension</td></tr>
         <tr><td>📐 ✍️ Ngữ pháp</td><td>sở dĩ … là vì · vừa … vừa · feelings, opinions, advice · hãy / đừng / nhớ · không những … mà còn · không thể không · trở nên / trở thành · dù … vẫn</td><td>Multiple choice, fill in the blank, short answers</td></tr>
         <tr><td>🔀 Sắp xếp từ</td><td>Put the eight scrambled sentences from the study guide in order</td><td>Word arrangement</td></tr>
         <tr><td>📰 Đọc hiểu</td><td>The Tất niên dinner + a letter about Trung Thu, with questions</td><td>Reading (5 comprehension questions)</td></tr>
@@ -60,7 +60,7 @@ noPaste: true
     </div></div>
   </section>
 
-{% include "ucsd/sg-a.njk" %}
+{% include "ucsd/sg1-a.njk" %}
   <!-- 6 · GRAMMAR -->
   <section class="tab-content" id="tab-grammar">
     <div class="ls-card"><div class="ls-card-head"><h2>Ghi chú ngữ pháp · Grammar notes</h2></div><div class="ls-card-body" id="grammar-body">
@@ -136,22 +136,13 @@ noPaste: true
     </div></div>
   </section>
 
-{% include "ucsd/sg-b.njk" %}
+{% include "ucsd/sg1-b.njk" %}
 </main>
 
 <script>
-/* Page content for the study-guide engine (_includes/ucsd/sg-engine.njk). Edit words, examples, questions, readings and topics here. */
+/* Page content for the study-guide engine v1 (_includes/ucsd/sg1-engine.njk). Edit words, examples, questions, readings and topics here. */
 window.SG = {
   exam: { key: "final", vi: "cuối kỳ", en: "Final", tag: "CK" },
-  mockMinutes: 45,
-  cando: [
-    {"vi": "Tôi có thể mô tả tính cách bằng vừa … vừa và không những … mà còn.", "en": "I can describe personality with vừa … vừa and không những … mà còn."},
-    {"vi": "Tôi có thể nói nguyên nhân với sở dĩ … là vì, và sự kiên định với dù … vẫn.", "en": "I can give reasons with sở dĩ … là vì and determination with dù … vẫn."},
-    {"vi": "Tôi có thể phân biệt trở thành (+ danh từ) và trở nên (+ tính từ).", "en": "I can tell trở thành (+ noun) from trở nên (+ adjective)."},
-    {"vi": "Tôi có thể nêu cảm xúc, ý kiến, lời khuyên và nhắc nhở (hãy, đừng, nhớ).", "en": "I can express feelings, opinions, advice and reminders (hãy, đừng, nhớ)."},
-    {"vi": "Tôi có thể kể về một ngày lễ: nguồn gốc, phong tục và cảm xúc của mình.", "en": "I can talk about a festival: its origin, customs and how I feel about it."},
-    {"vi": "Tôi có thể viết một bài 200–250 từ và nêu ý kiến riêng.", "en": "I can write a 200–250-word essay that gives my own opinion."}
-  ],
   course: "LIHL 124", code: "124",
   cats: [
     {"id": "trait", "label": "😊 Tính cách · Personality"},
@@ -284,24 +275,24 @@ window.SG = {
     "quây quần": ["Cả nhà quây quần bên mâm cơm tối.", "The whole family gathers around the dinner table."]
   },
   practice: [
-    {"q": "Sở dĩ tôi học tiếng Việt ___ tôi muốn nói chuyện với ông bà.", "o": ["để", "là vì", "mà còn", "vừa"], "a": 1, "why": "The pattern is Sở dĩ + result + là vì + cause.", "g": 1},
-    {"q": "Which sentence says the same as “Anh ấy đi muộn vì xe buýt đến trễ”?", "o": ["Sở dĩ xe buýt đến trễ là vì anh ấy đi muộn.", "Sở dĩ anh ấy đi muộn là vì xe buýt đến trễ.", "Sở dĩ anh ấy đi muộn để xe buýt đến trễ.", "Anh ấy đi muộn sở dĩ là vì xe buýt."], "a": 1, "why": "Put the result (đi muộn) after “Sở dĩ” and the cause (xe buýt đến trễ) after “là vì”.", "g": 1},
-    {"q": "Giảng viên mới ___ năng động ___ thân thiện.", "o": ["vừa … vừa", "dù … vẫn", "sở dĩ … là vì", "hãy … nhé"], "a": 0, "why": "vừa + adjective 1 + vừa + adjective 2 describes two qualities of the same person.", "g": 2},
+    {"q": "Sở dĩ tôi học tiếng Việt ___ tôi muốn nói chuyện với ông bà.", "o": ["để", "là vì", "mà còn", "vừa"], "a": 1, "why": "The pattern is Sở dĩ + result + là vì + cause."},
+    {"q": "Which sentence says the same as “Anh ấy đi muộn vì xe buýt đến trễ”?", "o": ["Sở dĩ xe buýt đến trễ là vì anh ấy đi muộn.", "Sở dĩ anh ấy đi muộn là vì xe buýt đến trễ.", "Sở dĩ anh ấy đi muộn để xe buýt đến trễ.", "Anh ấy đi muộn sở dĩ là vì xe buýt."], "a": 1, "why": "Put the result (đi muộn) after “Sở dĩ” and the cause (xe buýt đến trễ) after “là vì”."},
+    {"q": "Giảng viên mới ___ năng động ___ thân thiện.", "o": ["vừa … vừa", "dù … vẫn", "sở dĩ … là vì", "hãy … nhé"], "a": 0, "why": "vừa + adjective 1 + vừa + adjective 2 describes two qualities of the same person."},
     {"q": "Món này vừa ngon vừa ___.", "o": ["rẻ", "nhạt nhẽo", "dở", "khó ăn"], "a": 0, "why": "vừa … vừa usually joins two qualities that point the same way: two good ones (ngon, rẻ) or two bad ones."},
-    {"q": "Which phrase expresses a FEELING?", "o": ["Mình thấy hơi buồn vì nhớ nhà.", "Theo mình thì bạn nên đi.", "Có lẽ bạn nên nghỉ ngơi.", "Nếu là mình thì mình sẽ đi."], "a": 0, "why": "Feelings: Mình thấy … Opinions: Theo mình thì …, Mình nghĩ rằng … Advice: Có lẽ bạn nên …, Nếu là mình thì …", "g": 3},
-    {"q": "Which phrase gives ADVICE?", "o": ["Mình thấy rất vui.", "Theo mình thì Tết ở Việt Nam vui hơn.", "Mình nghĩ bạn có thể thử nấu bánh chưng.", "Mình thấy hơi mệt."], "a": 2, "why": "Advice and suggestions: Có lẽ bạn nên …, Mình nghĩ bạn có thể thử …, Nếu là mình thì …", "g": 3},
-    {"q": "___ quên tắt điện khi ra khỏi phòng.", "o": ["Đừng", "Hãy", "Nhớ", "Vừa"], "a": 0, "why": "“đừng” (or “chớ”) tells someone NOT to do something: don’t forget.", "g": 4},
-    {"q": "Ba mẹ ___ giữ gìn sức khỏe nhé. (a caring reminder)", "o": ["đừng", "cấm", "nhớ", "không được"], "a": 2, "why": "“nhớ” reminds someone to do something and shows care and affection.", "g": 4},
-    {"q": "___ học chăm chỉ để thành công nhé! (polite advice)", "o": ["Đừng", "Hãy", "Chớ", "Dù"], "a": 1, "why": "“hãy” asks someone to do something, or gives polite advice.", "g": 4},
-    {"q": "Cô ấy không chỉ hòa đồng ___ rất chu đáo với bạn bè.", "o": ["vừa", "là vì", "mà còn", "vẫn"], "a": 2, "why": "không chỉ / không những … mà còn … = not only … but also …", "g": 5},
-    {"q": "Tết không những là dịp sum họp ___ là dịp để nhớ về tổ tiên.", "o": ["mà còn", "là vì", "vừa", "để"], "a": 0, "why": "không những … mà còn … joins two things and stresses both.", "g": 5},
-    {"q": "Cô ấy nhắn tin nhiều lần quá, tôi ___ trả lời.", "o": ["không thể không", "không những", "vừa", "dù"], "a": 0, "why": "không thể không + verb = can’t help doing it; the action is bound to happen.", "g": 6},
-    {"q": "“Đã nhắc đến Tết, không thể không nghĩ đến lì xì.” What does it mean?", "o": ["Once you mention Tết, you can’t help thinking of lucky money.", "When you mention Tết, you cannot think of lucky money.", "Tết has no lucky money.", "Don’t think about lucky money at Tết."], "a": 0, "why": "Two negatives make a strong positive: không thể không nghĩ đến = you are bound to think of it.", "g": 6},
-    {"q": "Cô ấy muốn ___ ca sĩ.", "o": ["trở nên", "trở thành", "trở về", "trở lại"], "a": 1, "why": "ca sĩ is a noun, so use trở thành + noun.", "g": 7},
-    {"q": "Cô ấy ___ tự tin hơn sau khi tốt nghiệp.", "o": ["trở thành", "trở nên", "trở thành một", "là"], "a": 1, "why": "tự tin is an adjective, so use trở nên + adjective.", "g": 7},
-    {"q": "Việt Nam đã ___ một điểm đến du lịch nổi tiếng.", "o": ["trở nên", "trở thành", "trở nên một", "vừa"], "a": 1, "why": "một điểm đến du lịch is a noun phrase: trở thành + noun.", "g": 7},
-    {"q": "___ lịch học rất bận, mình vẫn gọi điện về cho gia đình mỗi tuần.", "o": ["Dù", "Sở dĩ", "Hãy", "Vừa"], "a": 0, "why": "Dù + situation, subject + vẫn + action: the busy schedule doesn’t stop the calls.", "g": 8},
-    {"q": "Dù sống ở đâu, người Việt ___ giữ gìn giá trị của ngày Tết.", "o": ["vẫn", "là vì", "mà còn", "đừng"], "a": 0, "why": "Dù … vẫn … = even though … still …", "g": 8},
+    {"q": "Which phrase expresses a FEELING?", "o": ["Mình thấy hơi buồn vì nhớ nhà.", "Theo mình thì bạn nên đi.", "Có lẽ bạn nên nghỉ ngơi.", "Nếu là mình thì mình sẽ đi."], "a": 0, "why": "Feelings: Mình thấy … Opinions: Theo mình thì …, Mình nghĩ rằng … Advice: Có lẽ bạn nên …, Nếu là mình thì …"},
+    {"q": "Which phrase gives ADVICE?", "o": ["Mình thấy rất vui.", "Theo mình thì Tết ở Việt Nam vui hơn.", "Mình nghĩ bạn có thể thử nấu bánh chưng.", "Mình thấy hơi mệt."], "a": 2, "why": "Advice and suggestions: Có lẽ bạn nên …, Mình nghĩ bạn có thể thử …, Nếu là mình thì …"},
+    {"q": "___ quên tắt điện khi ra khỏi phòng.", "o": ["Đừng", "Hãy", "Nhớ", "Vừa"], "a": 0, "why": "“đừng” (or “chớ”) tells someone NOT to do something: don’t forget."},
+    {"q": "Ba mẹ ___ giữ gìn sức khỏe nhé. (a caring reminder)", "o": ["đừng", "cấm", "nhớ", "không được"], "a": 2, "why": "“nhớ” reminds someone to do something and shows care and affection."},
+    {"q": "___ học chăm chỉ để thành công nhé! (polite advice)", "o": ["Đừng", "Hãy", "Chớ", "Dù"], "a": 1, "why": "“hãy” asks someone to do something, or gives polite advice."},
+    {"q": "Cô ấy không chỉ hòa đồng ___ rất chu đáo với bạn bè.", "o": ["vừa", "là vì", "mà còn", "vẫn"], "a": 2, "why": "không chỉ / không những … mà còn … = not only … but also …"},
+    {"q": "Tết không những là dịp sum họp ___ là dịp để nhớ về tổ tiên.", "o": ["mà còn", "là vì", "vừa", "để"], "a": 0, "why": "không những … mà còn … joins two things and stresses both."},
+    {"q": "Cô ấy nhắn tin nhiều lần quá, tôi ___ trả lời.", "o": ["không thể không", "không những", "vừa", "dù"], "a": 0, "why": "không thể không + verb = can’t help doing it; the action is bound to happen."},
+    {"q": "“Đã nhắc đến Tết, không thể không nghĩ đến lì xì.” What does it mean?", "o": ["Once you mention Tết, you can’t help thinking of lucky money.", "When you mention Tết, you cannot think of lucky money.", "Tết has no lucky money.", "Don’t think about lucky money at Tết."], "a": 0, "why": "Two negatives make a strong positive: không thể không nghĩ đến = you are bound to think of it."},
+    {"q": "Cô ấy muốn ___ ca sĩ.", "o": ["trở nên", "trở thành", "trở về", "trở lại"], "a": 1, "why": "ca sĩ is a noun, so use trở thành + noun."},
+    {"q": "Cô ấy ___ tự tin hơn sau khi tốt nghiệp.", "o": ["trở thành", "trở nên", "trở thành một", "là"], "a": 1, "why": "tự tin is an adjective, so use trở nên + adjective."},
+    {"q": "Việt Nam đã ___ một điểm đến du lịch nổi tiếng.", "o": ["trở nên", "trở thành", "trở nên một", "vừa"], "a": 1, "why": "một điểm đến du lịch is a noun phrase: trở thành + noun."},
+    {"q": "___ lịch học rất bận, mình vẫn gọi điện về cho gia đình mỗi tuần.", "o": ["Dù", "Sở dĩ", "Hãy", "Vừa"], "a": 0, "why": "Dù + situation, subject + vẫn + action: the busy schedule doesn’t stop the calls."},
+    {"q": "Dù sống ở đâu, người Việt ___ giữ gìn giá trị của ngày Tết.", "o": ["vẫn", "là vì", "mà còn", "đừng"], "a": 0, "why": "Dù … vẫn … = even though … still …"},
     {"q": "Cả nhà ___ bên mâm cơm tối.", "o": ["quây quần", "tịch thu", "duyệt", "cải thiện"], "a": 0, "why": "quây quần = to gather around together, cozily."},
     {"q": "Bà kể cho tôi nghe một ___ về chú Cuội và chị Hằng.", "o": ["truyền thuyết", "quy tắc", "tiện nghi", "quốc tịch"], "a": 0, "why": "truyền thuyết = a legend, a folk story."},
     {"q": "Lì xì là một ___ đẹp của người Việt vào ngày Tết.", "o": ["phong tục", "bạo lực", "tình hình", "mạng xã hội"], "a": 0, "why": "phong tục = custom, tradition."},
@@ -309,14 +300,6 @@ window.SG = {
     {"q": "Cha mẹ không nên ___ việc dùng mạng xã hội của con cái quá chặt.", "o": ["kiểm soát", "đối xử", "trân trọng", "sum họp"], "a": 0, "why": "kiểm soát = to control."},
     {"q": "Which word is the OPPOSITE of “dễ tính” (easygoing)?", "o": ["khó tính", "tốt bụng", "hài hước", "năng động"], "a": 0, "why": "dễ tính = easygoing; khó tính = hard to please."},
     {"q": "Người không thiên vị, nhìn sự việc đúng như nó là, là người ___.", "o": ["khách quan", "hẹp hòi", "nóng tính", "lạnh lùng"], "a": 0, "why": "khách quan = objective. hẹp hòi = narrow-minded."}
-  ],
-  challenge: [   // harder items for heritage learners
-    {"q": "Thầy giáo đòi hỏi học sinh rất nhiều và không cho làm sai. Thầy rất ___.", "o": ["nghiêm túc", "nghiêm khắc", "nhạt nhẽo", "hài hước"], "a": 1, "why": "nghiêm khắc = strict with others. nghiêm túc = serious about one’s own work or attitude."},
-    {"q": "Which sentence is NOT correct?", "o": ["Anh ấy trở thành bác sĩ.", "Anh ấy trở nên bác sĩ.", "Anh ấy trở nên bận rộn.", "Thành phố trở nên đông đúc hơn."], "a": 1, "why": "bác sĩ is a noun, so it needs trở thành. trở nên takes an adjective (bận rộn, đông đúc)."},
-    {"q": "Cả nhà ngồi ___ quanh bếp lửa, nghe bà kể chuyện.", "o": ["sum họp", "quây quần", "tổ chức", "giữ gìn"], "a": 1, "why": "quây quần = to sit close together around something, cozily. sum họp = to reunite after being apart; it doesn’t describe sitting around something."},
-    {"q": "Chúng ta cần ___ những phong tục truyền thống để con cháu sau này còn biết.", "o": ["trân trọng", "giữ gìn", "kiểm soát", "tịch thu"], "a": 1, "why": "giữ gìn = to preserve, keep alive. trân trọng = to value, cherish (a feeling), so it fits less well with “so that later generations still know them”."},
-    {"q": "Your friend is leaving for a trip. Which sounds the most caring?", "o": ["Phải gọi điện cho mình khi tới nơi nhé!", "Nhớ gọi điện cho mình khi tới nơi nhé!", "Cấm quên gọi điện cho mình!", "Bạn bắt gọi điện cho mình."], "a": 1, "why": "nhớ … nhé is a warm, caring reminder. phải sounds like an order; cấm and bắt are prohibition and compulsion."},
-    {"q": "Which word for “don’t” is more formal or literary?", "o": ["đừng", "chớ", "không", "chưa"], "a": 1, "why": "chớ means the same as đừng but sounds more formal or literary, as in proverbs: “Chớ thấy sóng cả mà ngã tay chèo.”"}
   ],
   arrange: [   // the eight items from the study guide
     {"t": ["năng động", "giảng viên", "vừa", "của", "vừa", "lớp", "thân thiện", "mình", "mới"], "a": "Giảng viên mới của lớp mình vừa năng động vừa thân thiện.", "alt": ["Giảng viên mới của lớp mình vừa thân thiện vừa năng động."], "en": "Our class’s new lecturer is both energetic and friendly."},
@@ -329,23 +312,12 @@ window.SG = {
     {"t": ["bạn", "theo", "nên", "mình", "kiên nhẫn", "thì", "hơn", "giao tiếp", "khi"], "a": "Theo mình thì bạn nên kiên nhẫn hơn khi giao tiếp.", "en": "In my opinion, you should be more patient when you communicate."}
   ],
   reads: [
-    {"id": "read1", "head": "Đọc hiểu 1 · Reading 1", "instr": "Đọc bài rồi trả lời năm câu hỏi. Trong bài thi, bạn sẽ đọc một bài tương tự (về Tất niên hoặc một ngày lễ khác) và trả lời 5 câu hỏi đọc hiểu. · Read the text and answer five questions. On the exam you will read a similar text (about Tất niên or another festival) and answer 5 comprehension questions.", "title": "Bữa cơm Tất niên", "paras": ["Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày 30 tháng Chạp. Vào ngày này, người Việt có phong tục ăn bữa cơm Tất niên để tiễn năm cũ.", "Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày 30. Cả nhà quây quần bên mâm cơm, kể cho nhau nghe chuyện vui buồn trong năm. Người Việt tin rằng bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn.", "Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên để mời tổ tiên về ăn Tết cùng con cháu. Mâm cúng mỗi vùng mỗi khác, nhưng thường có bánh chưng hoặc bánh tét, hoa quả và trà.", "Sở dĩ bữa cơm Tất niên quan trọng là vì đây không chỉ là bữa ăn cuối năm mà còn là dịp để mọi người trân trọng tình cảm gia đình. Tối hôm đó, cả nhà cùng chờ Giao thừa để đón năm mới."], "say": "Bữa cơm Tất niên. Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày ba mươi tháng Chạp. Vào ngày này, người Việt có phong tục ăn bữa cơm Tất niên để tiễn năm cũ. Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày ba mươi. Cả nhà quây quần bên mâm cơm, kể cho nhau nghe chuyện vui buồn trong năm. Người Việt tin rằng bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn. Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên để mời tổ tiên về ăn Tết cùng con cháu. Mâm cúng mỗi vùng mỗi khác, nhưng thường có bánh chưng hoặc bánh tét, hoa quả và trà. Sở dĩ bữa cơm Tất niên quan trọng là vì đây không chỉ là bữa ăn cuối năm mà còn là dịp để mọi người trân trọng tình cảm gia đình. Tối hôm đó, cả nhà cùng chờ Giao thừa để đón năm mới.", "listen": "Nghe cả bài · Listen to the text", "gloss": [["âm lịch", "lunar calendar"], ["tháng Chạp", "the 12th lunar month"], ["tiễn", "to see off"], ["cố gắng", "to try hard"], ["đông đủ", "with everyone present"], ["thắp hương", "to burn incense"], ["gia tiên", "family ancestors"], ["tổ tiên", "ancestors"], ["mâm cúng", "offering tray"], ["vùng", "region"], ["Giao thừa", "the moment between the old and new year"]], "q": [{"q": "Tất niên thường là ngày nào?", "o": ["ngày 30 tháng Chạp âm lịch", "ngày 1 tháng Giêng âm lịch", "ngày 15 tháng 8 âm lịch"], "a": 0, "why": "“Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày 30 tháng Chạp.”"}, {"q": "Người đi học, đi làm ở xa thường làm gì?", "o": ["Ở lại nơi làm việc.", "Cố gắng về nhà trước ngày 30.", "Chỉ gọi điện chúc Tết."], "a": 1, "why": "“Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày 30.”"}, {"q": "Theo người Việt, bữa cơm Tất niên càng đông đủ thì sao?", "o": ["năm mới càng may mắn", "năm mới càng bận rộn", "năm mới càng nhiều việc"], "a": 0, "why": "“… bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn.”"}, {"q": "Trước khi ăn, ông bà hoặc ba mẹ làm gì?", "o": ["đi chợ mua sắm", "thắp hương, cúng gia tiên", "trang hoàng nhà cửa"], "a": 1, "why": "“Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên …”"}, {"q": "Vì sao bữa cơm Tất niên quan trọng?", "o": ["Vì có nhiều món ăn ngon.", "Vì đây là dịp trân trọng tình cảm gia đình.", "Vì mọi người được nghỉ làm."], "a": 1, "why": "“Sở dĩ bữa cơm Tất niên quan trọng là vì … đây là dịp để mọi người trân trọng tình cảm gia đình.”"}], "sa": [{"q": "Tất niên là gì?", "model": "Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày 30 tháng Chạp.", "keys": ["cuối cùng|cuối năm", "âm lịch|tháng chạp"]}, {"q": "Mọi người làm gì bên mâm cơm Tất niên?", "model": "Cả nhà quây quần bên mâm cơm và kể cho nhau nghe chuyện vui buồn trong năm.", "keys": ["quây quần|ngồi|ăn", "chuyện|nói chuyện"]}, {"q": "Viết lại bằng “sở dĩ … là vì”: Vì sao bữa cơm Tất niên quan trọng?", "model": "Sở dĩ bữa cơm Tất niên quan trọng là vì đây là dịp để mọi người trân trọng tình cảm gia đình.", "keys": ["sở dĩ", "là vì", "gia đình"]}]},
-    {"id": "read2", "head": "Đọc hiểu 2 · Reading 2 (thêm để luyện · extra practice)", "title": "Thư của Hà", "paras": ["Huế, ngày 20 tháng 9", "Thân gửi Vy,", "Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt!", "Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này.", "Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé!", "Thân,\nHà"], "say": "Thư của Hà. Huế, ngày hai mươi tháng chín. Thân gửi Vy. Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt! Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này. Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé! Thân, Hà.", "listen": "Nghe thư · Listen to the letter", "gloss": [["quê", "hometown"], ["sân", "yard, courtyard"], ["ngắm trăng", "to gaze at the moon"], ["xóm", "neighbourhood"], ["tụi mình", "we, us (casual)"], ["chú Cuội", "Cuội, the man in the moon"], ["gốc cây đa", "the foot of the banyan tree"], ["thơm", "fragrant"], ["hồi nhỏ", "as a child"]], "q": [{"q": "Năm nay Hà đón Trung Thu ở đâu?", "o": ["ở Hà Nội", "ở quê, ở Huế", "ở Mỹ"], "a": 1, "why": "“Năm nay mình về quê ở Huế để sum họp với ông bà.”"}, {"q": "Buổi tối, cả nhà Hà làm gì?", "o": ["rước đèn lồng quanh xóm", "ăn bánh, uống trà và ngắm trăng", "đi xem múa lân ngoài phố"], "a": 1, "why": "“cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng.” The children (các em nhỏ) are the ones who join the lantern parade."}, {"q": "Bà nội kể chuyện gì?", "o": ["truyền thuyết chú Cuội", "nguồn gốc của Tết Nguyên Đán", "chuyện ông Táo về trời"], "a": 0, "why": "“Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa.”"}, {"q": "Bánh dẻo của bà như thế nào?", "o": ["vừa thơm vừa không quá ngọt", "rất ngọt và cứng", "nhạt nhẽo"], "a": 0, "why": "“bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt!”"}, {"q": "Hà muốn Vy làm gì?", "o": ["về Huế ăn Tết", "viết thư kể về Trung Thu ở Mỹ", "làm bánh dẻo"], "a": 1, "why": "“Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé!”"}], "sa": [{"q": "Ai đi rước đèn lồng?", "model": "Các em nhỏ đi rước đèn lồng quanh xóm.", "keys": ["em nhỏ|trẻ em", "rước đèn"]}, {"q": "Hà nghĩ gì về các phong tục Trung Thu?", "model": "Hà nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này.", "keys": ["giữ gìn", "phong tục"]}]}
+    {"id": "read1", "head": "Đọc hiểu 1 · Reading 1", "instr": "Đọc bài rồi trả lời năm câu hỏi. Trong bài thi, bạn sẽ đọc một bài tương tự (về Tất niên hoặc một ngày lễ khác) và trả lời 5 câu hỏi đọc hiểu. · Read the text and answer five questions. On the exam you will read a similar text (about Tất niên or another festival) and answer 5 comprehension questions.", "title": "Bữa cơm Tất niên", "paras": ["Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày 30 tháng Chạp. Vào ngày này, người Việt có phong tục ăn bữa cơm Tất niên để tiễn năm cũ.", "Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày 30. Cả nhà quây quần bên mâm cơm, kể cho nhau nghe chuyện vui buồn trong năm. Người Việt tin rằng bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn.", "Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên để mời tổ tiên về ăn Tết cùng con cháu. Mâm cúng mỗi vùng mỗi khác, nhưng thường có bánh chưng hoặc bánh tét, hoa quả và trà.", "Sở dĩ bữa cơm Tất niên quan trọng là vì đây không chỉ là bữa ăn cuối năm mà còn là dịp để mọi người trân trọng tình cảm gia đình. Tối hôm đó, cả nhà cùng chờ Giao thừa để đón năm mới."], "say": "Bữa cơm Tất niên. Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày ba mươi tháng Chạp. Vào ngày này, người Việt có phong tục ăn bữa cơm Tất niên để tiễn năm cũ. Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày ba mươi. Cả nhà quây quần bên mâm cơm, kể cho nhau nghe chuyện vui buồn trong năm. Người Việt tin rằng bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn. Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên để mời tổ tiên về ăn Tết cùng con cháu. Mâm cúng mỗi vùng mỗi khác, nhưng thường có bánh chưng hoặc bánh tét, hoa quả và trà. Sở dĩ bữa cơm Tất niên quan trọng là vì đây không chỉ là bữa ăn cuối năm mà còn là dịp để mọi người trân trọng tình cảm gia đình. Tối hôm đó, cả nhà cùng chờ Giao thừa để đón năm mới.", "listen": "Nghe cả bài · Listen to the text", "gloss": [["âm lịch", "lunar calendar"], ["tháng Chạp", "the 12th lunar month"], ["tiễn", "to see off"], ["cố gắng", "to try hard"], ["đông đủ", "with everyone present"], ["thắp hương", "to burn incense"], ["gia tiên", "family ancestors"], ["tổ tiên", "ancestors"], ["mâm cúng", "offering tray"], ["vùng", "region"], ["Giao thừa", "the moment between the old and new year"]], "q": [{"q": "Tất niên thường là ngày nào?", "o": ["ngày 30 tháng Chạp âm lịch", "ngày 1 tháng Giêng âm lịch", "ngày 15 tháng 8 âm lịch"], "a": 0, "why": "“Tất niên là ngày cuối cùng của năm âm lịch, thường là ngày 30 tháng Chạp.”"}, {"q": "Người đi học, đi làm ở xa thường làm gì?", "o": ["Ở lại nơi làm việc.", "Cố gắng về nhà trước ngày 30.", "Chỉ gọi điện chúc Tết."], "a": 1, "why": "“Dù đi học hay đi làm ở xa, nhiều người vẫn cố gắng về nhà trước ngày 30.”"}, {"q": "Theo người Việt, bữa cơm Tất niên càng đông đủ thì sao?", "o": ["năm mới càng may mắn", "năm mới càng bận rộn", "năm mới càng nhiều việc"], "a": 0, "why": "“… bữa cơm Tất niên càng đông đủ thì năm mới càng may mắn.”"}, {"q": "Trước khi ăn, ông bà hoặc ba mẹ làm gì?", "o": ["đi chợ mua sắm", "thắp hương, cúng gia tiên", "trang hoàng nhà cửa"], "a": 1, "why": "“Trước khi ăn, ông bà hoặc ba mẹ thắp hương, cúng gia tiên …”"}, {"q": "Vì sao bữa cơm Tất niên quan trọng?", "o": ["Vì có nhiều món ăn ngon.", "Vì đây là dịp trân trọng tình cảm gia đình.", "Vì mọi người được nghỉ làm."], "a": 1, "why": "“Sở dĩ bữa cơm Tất niên quan trọng là vì … đây là dịp để mọi người trân trọng tình cảm gia đình.”"}]},
+    {"id": "read2", "head": "Đọc hiểu 2 · Reading 2 (thêm để luyện · extra practice)", "title": "Thư của Hà", "paras": ["Huế, ngày 20 tháng 9", "Thân gửi Vy,", "Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt!", "Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này.", "Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé!", "Thân,\nHà"], "say": "Thư của Hà. Huế, ngày hai mươi tháng chín. Thân gửi Vy. Hôm qua là Tết Trung Thu, mình nhớ bạn lắm! Năm nay mình về quê ở Huế để sum họp với ông bà. Buổi tối, cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng. Các em nhỏ háo hức đi rước đèn lồng quanh xóm. Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa. Đã nói đến Trung Thu thì không thể không nhắc đến bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt! Dù bây giờ mình đã là sinh viên năm thứ ba, mình vẫn thích Trung Thu như hồi nhỏ. Mình nghĩ rằng chúng ta cần giữ gìn những phong tục đẹp này. Còn bạn thì sao? Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé! Thân, Hà.", "listen": "Nghe thư · Listen to the letter", "gloss": [["quê", "hometown"], ["sân", "yard, courtyard"], ["ngắm trăng", "to gaze at the moon"], ["xóm", "neighbourhood"], ["tụi mình", "we, us (casual)"], ["chú Cuội", "Cuội, the man in the moon"], ["gốc cây đa", "the foot of the banyan tree"], ["thơm", "fragrant"], ["hồi nhỏ", "as a child"]], "q": [{"q": "Năm nay Hà đón Trung Thu ở đâu?", "o": ["ở Hà Nội", "ở quê, ở Huế", "ở Mỹ"], "a": 1, "why": "“Năm nay mình về quê ở Huế để sum họp với ông bà.”"}, {"q": "Buổi tối, cả nhà Hà làm gì?", "o": ["rước đèn lồng quanh xóm", "ăn bánh, uống trà và ngắm trăng", "đi xem múa lân ngoài phố"], "a": 1, "why": "“cả nhà quây quần ngoài sân, vừa ăn bánh nướng, bánh dẻo vừa uống trà và ngắm trăng.” The children (các em nhỏ) are the ones who join the lantern parade."}, {"q": "Bà nội kể chuyện gì?", "o": ["truyền thuyết chú Cuội", "nguồn gốc của Tết Nguyên Đán", "chuyện ông Táo về trời"], "a": 0, "why": "“Bà nội kể cho tụi mình nghe truyền thuyết chú Cuội ngồi gốc cây đa.”"}, {"q": "Bánh dẻo của bà như thế nào?", "o": ["vừa thơm vừa không quá ngọt", "rất ngọt và cứng", "nhạt nhẽo"], "a": 0, "why": "“bánh dẻo bà tự làm: vừa thơm vừa không quá ngọt!”"}, {"q": "Hà muốn Vy làm gì?", "o": ["về Huế ăn Tết", "viết thư kể về Trung Thu ở Mỹ", "làm bánh dẻo"], "a": 1, "why": "“Ở Mỹ, gia đình bạn có tổ chức Trung Thu không? Nhớ viết thư kể cho mình nghe nhé!”"}]}
   ],
   writing: {
     head: "Viết · Writing (200–250 từ)",
-    instr: "Trong bài thi, bạn viết một bài <strong>200–250 từ</strong> về <strong>MỘT</strong> trong ba đề. Chọn một đề để luyện. · On the exam you write an essay of <strong>200–250 words</strong> on <strong>ONE</strong> of three topics. Pick one to practise. Your draft stays in this browser only.",
-    targets: [   // [label, pattern] — the writing tab shows which ones the draft uses
-      ["sở dĩ … là vì", "sở dĩ[\\s\\S]*là vì"],
-      ["vừa … vừa", "vừa .+ vừa "],
-      ["không những / không chỉ … mà còn", "không (những|chỉ)[\\s\\S]*mà còn"],
-      ["không thể không", "không thể không"],
-      ["trở nên / trở thành", "trở (nên|thành)"],
-      ["dù … vẫn", "dù [\\s\\S]*vẫn"],
-      ["hãy / đừng / nhớ", "(hãy|đừng|chớ|nhớ) "],
-      ["cảm xúc, ý kiến: mình thấy / theo mình / mình nghĩ rằng", "(theo (mình|tôi)|(mình|tôi) nghĩ|(mình|tôi) thấy)"],
-      ["lời khuyên: có lẽ … nên / nếu là mình", "(có lẽ|nếu là (mình|tôi)|bạn nên|chúng ta nên)"]
-    ]
+    instr: "Trong bài thi, bạn viết một bài <strong>200–250 từ</strong> về <strong>MỘT</strong> trong ba đề. Chọn một đề để luyện. · On the exam you write an essay of <strong>200–250 words</strong> on <strong>ONE</strong> of three topics. Pick one to practise. Your draft stays in this browser only."
   },
   topics: {
     "memory": {"label": "Kỷ niệm ngày lễ · A festival memory", "target": "200–250", "list": ["Đó là ngày lễ nào? Khi nào, ở đâu, có những ai?", "Chuyện gì đã xảy ra? Kể ít nhất ba việc theo thứ tự.", "Gia đình bạn có phong tục gì trong ngày lễ đó?", "Bạn cảm thấy thế nào? (Mình thấy …)", "Vì sao đó là kỷ niệm đáng nhớ? (Sở dĩ … là vì …)"], "frames": ["Kỷ niệm ngày lễ đáng nhớ nhất của mình là ___.", "Năm đó, cả gia đình mình ___.", "Trước ___, mình vừa háo hức vừa ___.", "Bà / Mẹ kể cho mình nghe nguồn gốc / truyền thuyết về ___.", "Sở dĩ mình nhớ ___ là vì ___.", "Sau chuyến đi, mình trở nên ___.", "Dù ___, mình vẫn ___."], "model": ["Kỷ niệm ngày lễ đáng nhớ nhất của mình là Tết Nguyên Đán năm mình mười lăm tuổi. Năm đó, cả gia đình mình về Đà Nẵng ăn Tết với ông bà ngoại. Đó là lần đầu tiên mình đón Tết ở Việt Nam.", "Trước chuyến đi, mình vừa háo hức vừa hơi lo vì tiếng Việt của mình chưa giỏi. Nhưng ông bà và các cô dì rất thân thiện và kiên nhẫn với mình. Ngày ba mươi Tết, cả nhà quây quần gói bánh tét. Bà ngoại kể cho mình nghe truyền thuyết về bánh chưng, bánh giầy. Đêm Giao thừa, cả nhà cùng cúng gia tiên rồi ra bờ sông xem pháo hoa. Sáng mùng một, mình mặc áo dài, chúc Tết ông bà và nhận lì xì.", "Sở dĩ mình nhớ Tết năm đó là vì lần đầu tiên mình hiểu ý nghĩa của hai chữ “sum họp”. Ở Mỹ, gia đình mình cũng ăn Tết, nhưng không đông vui như vậy. Sau chuyến đi, mình trở nên tự tin hơn khi nói tiếng Việt, và mình muốn học tiếng Việt nhiều hơn để nói chuyện với ông bà.", "Mình thấy rất biết ơn gia đình. Dù bây giờ sống xa, mình vẫn luôn trân trọng những ngày Tết ấy. Đã nhắc đến Tết, mình không thể không nghĩ đến nồi bánh tét của bà ngoại."], "chip": "Kỷ niệm ngày lễ · A festival memory"},
@@ -354,7 +326,7 @@ window.SG = {
   }
 };
 </script>
-{% include "ucsd/sg-engine.njk" %}
+{% include "ucsd/sg1-engine.njk" %}
 {% include "ucsd/lesson-script.njk" %}
 {% include "ucsd/footer.njk" %}
 </body>

@@ -1,6 +1,6 @@
 ---
-title: "Ôn thi cuối kỳ — Bản đầy đủ có thi thử"
-titleEn: "Final study guide: full exam prep (with mock exam)"
+title: "Ôn thi cuối kỳ — Bản cơ bản"
+titleEn: "Final study guide: essentials"
 kind: practice
 order: 0
 progress: tabs
@@ -16,7 +16,7 @@ noPaste: true
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }} · {{ ucsd.byCode[course].name }} · UC San Diego</title>
   {% include "ucsd/head.njk" %}
-  {% include "ucsd/sg-style.njk" %}
+  {% include "ucsd/sg1-style.njk" %}
   {% include "ucsd/lesson-style.njk" %}
   {% include "ucsd/type-pilot.njk" %}
 </head>
@@ -24,16 +24,16 @@ noPaste: true
 {% include "ucsd/bar.njk" %}
 
 <header class="ls-hero"><div class="ls-wrap">
-  <div class="ls-eyebrow">{{ ucsd.byCode[course].name }} · Ôn thi cuối kỳ · Final review · Bản đầy đủ · Full exam prep</div>
+  <div class="ls-eyebrow">{{ ucsd.byCode[course].name }} · Ôn thi cuối kỳ · Final review · Bản cơ bản · Essentials</div>
   <h1 class="ls-title">Ôn thi cuối kỳ — Bài thi viết</h1>
   <p class="ls-sub">Từ vựng, ngữ pháp, nghe, sắp xếp từ, đọc hiểu và viết · Vocabulary, grammar, listening, word order, reading and writing</p>
   <div class="ls-hero-row">
     <div class="ls-meter"><i id="ls-progress"></i></div>
-    <span class="ls-stat" id="ls-progress-text">0 / 13 hoạt động</span>
+    <span class="ls-stat" id="ls-progress-text">0 / 11 hoạt động</span>
   </div>
 </div></header>
 
-{% include "ucsd/sg-tabs.njk" %}
+{% include "ucsd/sg1-tabs.njk" %}
 
 <main class="ls-main">
 
@@ -50,7 +50,7 @@ noPaste: true
       <div class="scroll"><table class="t">
         <tr><th>Tab</th><th>Ôn gì · What you practise</th><th>Trong bài thi · On the exam</th></tr>
         <tr><td>📖 🗂️ 🧩 Từ vựng · Thẻ từ · Nối từ</td><td>60 words: family, jobs, chores, majors, university life, holidays and festivals</td><td>Listening, reading, fill in the blank</td></tr>
-        <tr><td>🎧 Nghe</td><td>Hear a word, write a sentence, follow a passage</td><td>Listening</td></tr>
+        <tr><td>🎧 Nghe</td><td>Hear a word, pick the meaning; listen to the readings</td><td>Listening</td></tr>
         <tr><td>📐 ✍️ Ngữ pháp</td><td>asking about jobs, marriage, majors, classes, year · must / may · hơn · nhất · để</td><td>Multiple choice, fill in the blank, short answers</td></tr>
         <tr><td>🔀 Sắp xếp từ</td><td>Put the ten scrambled sentences from the study guide in order</td><td>Word arrangement</td></tr>
         <tr><td>📰 Đọc hiểu</td><td>Tết Trung Thu + a family’s Tết, with questions</td><td>Reading</td></tr>
@@ -60,7 +60,7 @@ noPaste: true
     </div></div>
   </section>
 
-{% include "ucsd/sg-a.njk" %}
+{% include "ucsd/sg1-a.njk" %}
   <!-- 6 · GRAMMAR -->
   <section class="tab-content" id="tab-grammar">
     <div class="ls-card"><div class="ls-card-head"><h2>Ghi chú ngữ pháp · Grammar notes</h2></div><div class="ls-card-body" id="grammar-body">
@@ -123,22 +123,13 @@ noPaste: true
     </div></div>
   </section>
 
-{% include "ucsd/sg-b.njk" %}
+{% include "ucsd/sg1-b.njk" %}
 </main>
 
 <script>
-/* Page content for the study-guide engine (_includes/ucsd/sg-engine.njk). Edit words, examples, questions, readings and topics here. */
+/* Page content for the study-guide engine v1 (_includes/ucsd/sg1-engine.njk). Edit words, examples, questions, readings and topics here. */
 window.SG = {
   exam: { key: "final", vi: "cuối kỳ", en: "Final", tag: "CK" },
-  mockMinutes: 45,
-  cando: [
-    {"vi": "Tôi có thể hỏi và trả lời về nghề nghiệp và tình trạng hôn nhân.", "en": "I can ask and answer about jobs and marital status."},
-    {"vi": "Tôi có thể nói về chuyên ngành, số lớp và năm học của mình.", "en": "I can talk about my major, my classes and my year in college."},
-    {"vi": "Tôi có thể so sánh người và vật với hơn và nhất.", "en": "I can compare people and things with hơn and nhất."},
-    {"vi": "Tôi có thể nói mục đích của một việc với để.", "en": "I can give the purpose of an action with để."},
-    {"vi": "Tôi có thể kể về một ngày lễ: chuẩn bị, phong tục, món ăn và không khí.", "en": "I can describe a holiday: preparations, customs, food and atmosphere."},
-    {"vi": "Tôi có thể viết đúng chính tả và dấu các từ trong bảng từ vựng.", "en": "I can spell the word-bank words with the right tone marks."}
-  ],
   course: "LIHL 114", code: "114",
   cats: [
     {"id": "family", "label": "👪 Gia đình · Family"},
@@ -273,38 +264,31 @@ window.SG = {
     "may mắn": ["Chúc bạn năm mới nhiều may mắn!", "Wishing you lots of luck in the new year!"]
   },
   practice: [
-    {"q": "Anh ___ nghề gì?", "o": ["làm", "là", "có", "học"], "a": 0, "why": "Anh làm nghề gì? Also: Anh làm gì? and Nghề nghiệp của anh là gì?", "g": 1},
-    {"q": "Chị làm nghề gì? — Choose the correct answer.", "o": ["Tôi là một luật sư.", "Tôi một luật sư.", "Tôi làm nghề gì luật sư.", "Luật sư tôi là."], "a": 0, "why": "Tôi là (một) + nghề, or Tôi làm + nghề: Tôi là một luật sư · Tôi làm luật sư.", "g": 1},
-    {"q": "Anh đã có gia đình chưa? — Which answer means “Not yet”?", "o": ["Rồi. Tôi đã có gia đình rồi.", "Chưa. Tôi chưa có gia đình.", "Chưa. Tôi đã có gia đình.", "Rồi. Tôi chưa có gia đình."], "a": 1, "why": "“Chưa” goes with “chưa có gia đình”. “Rồi” goes with “đã có gia đình rồi”.", "g": 2},
-    {"q": "Chị ấy chưa kết hôn. Chị ấy vẫn còn ___.", "o": ["độc thân", "ly hôn", "kết hôn", "gia đình"], "a": 0, "why": "độc thân = single. ly hôn = divorced; kết hôn = married.", "g": 2},
-    {"q": "Học sinh ___ sử dụng điện thoại trong giờ học. (not allowed)", "o": ["không được", "không cần phải", "có thể", "được"], "a": 0, "why": "không được = not allowed (a prohibition). không cần phải = don’t have to, which is not the same.", "g": 3},
-    {"q": "Hôm nay là Chủ nhật, em ___ đi học. (don’t have to)", "o": ["phải", "không cần phải", "cấm", "bắt"], "a": 1, "why": "không cần phải = there is no need to. It is not a prohibition.", "g": 3},
-    {"q": "Ba mẹ ___ tôi dọn phòng mỗi tuần. (make me)", "o": ["bắt", "được", "có thể", "không cần phải"], "a": 0, "why": "bắt + person + verb = to make someone do something. được and có thể give permission.", "g": 3},
-    {"q": "Sinh viên ___ mượn sách ở thư viện. (are allowed to)", "o": ["được", "cấm", "phải", "không được"], "a": 0, "why": "được + verb = to be allowed to. cấm and không được forbid.", "g": 3},
-    {"q": "Bạn học ngành ___?", "o": ["gì", "mấy", "ai", "đâu"], "a": 0, "why": "Bạn học ngành gì? (or ngành nào?) asks about a major.", "g": 4},
-    {"q": "Chuyên ngành ___ bạn là gì?", "o": ["của", "ở", "cho", "với"], "a": 0, "why": "Chuyên ngành của bạn là gì? = What is your major?", "g": 4},
-    {"q": "Học kỳ này bạn học ___ lớp?", "o": ["gì", "nào", "mấy", "ai"], "a": 2, "why": "“mấy” asks about small quantities (usually 1–9). Answer: Học kỳ này mình học ba lớp.", "g": 5},
-    {"q": "Bạn học năm thứ mấy? — Choose the correct answer.", "o": ["Mình học năm thứ hai.", "Mình học hai năm thứ.", "Mình học thứ hai năm.", "Mình năm thứ hai học."], "a": 0, "why": "năm thứ + [number]: Mình học năm thứ hai · Mình là sinh viên năm thứ hai.", "g": 6},
-    {"q": "Phở bò ngon ___ phở gà.", "o": ["hơn", "nhất", "rất", "khá"], "a": 0, "why": "S1 + adjective + hơn + S2 compares two things.", "g": 7},
-    {"q": "Which sentence means “Nam runs faster than Linh”?", "o": ["Nam chạy hơn nhanh Linh.", "Nam chạy nhanh hơn Linh.", "Nam nhanh chạy hơn Linh.", "Nam chạy nhanh nhất Linh."], "a": 1, "why": "verb + adverb + hơn + S2: chạy nhanh hơn Linh. The adjective or adverb comes before hơn.", "g": 7},
-    {"q": "Em trai tôi cao ___ tôi.", "o": ["nhất", "hơn", "lắm", "để"], "a": 1, "why": "Two people are compared (em trai and tôi), so use hơn. nhất compares one with all the rest.", "g": 7},
-    {"q": "Cô ấy là người học chăm ___ lớp.", "o": ["hơn", "nhất", "rất", "để"], "a": 1, "why": "adjective + nhất = the most …: học chăm nhất lớp = the most hard-working in the class.", "g": 8},
-    {"q": "Ở San Diego, tháng Tám là tháng nóng ___ trong năm.", "o": ["hơn", "nhất", "lắm", "quá"], "a": 1, "why": "nóng nhất = the hottest. One month is compared with all the others.", "g": 8},
-    {"q": "Người Việt mua cá chép ___ tiễn ông Táo về trời.", "o": ["để", "hơn", "nhất", "được"], "a": 0, "why": "để + verb shows purpose: they buy carp in order to see the Kitchen God off.", "g": 9},
-    {"q": "Mọi người trang hoàng nhà cửa ___ đón năm mới.", "o": ["nhất", "để", "chưa", "không được"], "a": 1, "why": "để + verb = in order to: they decorate the house to welcome the new year.", "g": 9},
+    {"q": "Anh ___ nghề gì?", "o": ["làm", "là", "có", "học"], "a": 0, "why": "Anh làm nghề gì? Also: Anh làm gì? and Nghề nghiệp của anh là gì?"},
+    {"q": "Chị làm nghề gì? — Choose the correct answer.", "o": ["Tôi là một luật sư.", "Tôi một luật sư.", "Tôi làm nghề gì luật sư.", "Luật sư tôi là."], "a": 0, "why": "Tôi là (một) + nghề, or Tôi làm + nghề: Tôi là một luật sư · Tôi làm luật sư."},
+    {"q": "Anh đã có gia đình chưa? — Which answer means “Not yet”?", "o": ["Rồi. Tôi đã có gia đình rồi.", "Chưa. Tôi chưa có gia đình.", "Chưa. Tôi đã có gia đình.", "Rồi. Tôi chưa có gia đình."], "a": 1, "why": "“Chưa” goes with “chưa có gia đình”. “Rồi” goes with “đã có gia đình rồi”."},
+    {"q": "Chị ấy chưa kết hôn. Chị ấy vẫn còn ___.", "o": ["độc thân", "ly hôn", "kết hôn", "gia đình"], "a": 0, "why": "độc thân = single. ly hôn = divorced; kết hôn = married."},
+    {"q": "Học sinh ___ sử dụng điện thoại trong giờ học. (not allowed)", "o": ["không được", "không cần phải", "có thể", "được"], "a": 0, "why": "không được = not allowed (a prohibition). không cần phải = don’t have to, which is not the same."},
+    {"q": "Hôm nay là Chủ nhật, em ___ đi học. (don’t have to)", "o": ["phải", "không cần phải", "cấm", "bắt"], "a": 1, "why": "không cần phải = there is no need to. It is not a prohibition."},
+    {"q": "Ba mẹ ___ tôi dọn phòng mỗi tuần. (make me)", "o": ["bắt", "được", "có thể", "không cần phải"], "a": 0, "why": "bắt + person + verb = to make someone do something. được and có thể give permission."},
+    {"q": "Sinh viên ___ mượn sách ở thư viện. (are allowed to)", "o": ["được", "cấm", "phải", "không được"], "a": 0, "why": "được + verb = to be allowed to. cấm and không được forbid."},
+    {"q": "Bạn học ngành ___?", "o": ["gì", "mấy", "ai", "đâu"], "a": 0, "why": "Bạn học ngành gì? (or ngành nào?) asks about a major."},
+    {"q": "Chuyên ngành ___ bạn là gì?", "o": ["của", "ở", "cho", "với"], "a": 0, "why": "Chuyên ngành của bạn là gì? = What is your major?"},
+    {"q": "Học kỳ này bạn học ___ lớp?", "o": ["gì", "nào", "mấy", "ai"], "a": 2, "why": "“mấy” asks about small quantities (usually 1–9). Answer: Học kỳ này mình học ba lớp."},
+    {"q": "Bạn học năm thứ mấy? — Choose the correct answer.", "o": ["Mình học năm thứ hai.", "Mình học hai năm thứ.", "Mình học thứ hai năm.", "Mình năm thứ hai học."], "a": 0, "why": "năm thứ + [number]: Mình học năm thứ hai · Mình là sinh viên năm thứ hai."},
+    {"q": "Phở bò ngon ___ phở gà.", "o": ["hơn", "nhất", "rất", "khá"], "a": 0, "why": "S1 + adjective + hơn + S2 compares two things."},
+    {"q": "Which sentence means “Nam runs faster than Linh”?", "o": ["Nam chạy hơn nhanh Linh.", "Nam chạy nhanh hơn Linh.", "Nam nhanh chạy hơn Linh.", "Nam chạy nhanh nhất Linh."], "a": 1, "why": "verb + adverb + hơn + S2: chạy nhanh hơn Linh. The adjective or adverb comes before hơn."},
+    {"q": "Em trai tôi cao ___ tôi.", "o": ["nhất", "hơn", "lắm", "để"], "a": 1, "why": "Two people are compared (em trai and tôi), so use hơn. nhất compares one with all the rest."},
+    {"q": "Cô ấy là người học chăm ___ lớp.", "o": ["hơn", "nhất", "rất", "để"], "a": 1, "why": "adjective + nhất = the most …: học chăm nhất lớp = the most hard-working in the class."},
+    {"q": "Ở San Diego, tháng Tám là tháng nóng ___ trong năm.", "o": ["hơn", "nhất", "lắm", "quá"], "a": 1, "why": "nóng nhất = the hottest. One month is compared with all the others."},
+    {"q": "Người Việt mua cá chép ___ tiễn ông Táo về trời.", "o": ["để", "hơn", "nhất", "được"], "a": 0, "why": "để + verb shows purpose: they buy carp in order to see the Kitchen God off."},
+    {"q": "Mọi người trang hoàng nhà cửa ___ đón năm mới.", "o": ["nhất", "để", "chưa", "không được"], "a": 1, "why": "để + verb = in order to: they decorate the house to welcome the new year."},
     {"q": "Chồng của chị gái bạn là ___ của bạn.", "o": ["chị dâu", "anh rể", "cháu trai", "ông ngoại"], "a": 1, "why": "anh rể = your sister’s husband. chị dâu = your brother’s wife."},
     {"q": "Ngày Tết, nhiều gia đình ___ gia tiên.", "o": ["cúng", "tiễn", "kiêng", "rước"], "a": 0, "why": "cúng gia tiên = to make offerings to the family ancestors."},
     {"q": "Tết Trung thu, trẻ em thích đi ___.", "o": ["rước đèn lồng", "quét nhà", "ly hôn", "tốt nghiệp"], "a": 0, "why": "rước đèn lồng = the lantern parade, the favourite Mid-Autumn activity for children."},
     {"q": "Tết Nguyên Đán là ngày mùng một tháng Giêng ___.", "o": ["âm lịch", "học kỳ", "thư viện", "may mắn"], "a": 0, "why": "Tết follows the lunar calendar (âm lịch), so its date changes every year."},
     {"q": "Ngày mùng một Tết, nhiều người ___ quét nhà vì sợ mất may mắn.", "o": ["kiêng", "cúng", "tiễn", "chuẩn bị"], "a": 0, "why": "kiêng = to abstain from, to avoid something (for luck or health)."},
     {"q": "Tháng Chạp là tháng thứ mấy của năm âm lịch?", "o": ["tháng thứ nhất", "tháng thứ tám", "tháng thứ mười hai", "tháng thứ ba"], "a": 2, "why": "tháng Chạp = the 12th and last lunar month. Tháng Giêng is the first."}
-  ],
-  challenge: [   // harder items for heritage learners
-    {"q": "Em trai của mẹ bạn là ___ của bạn.", "o": ["chú", "cậu", "bác", "anh rể"], "a": 1, "why": "cậu = your mother’s brother. chú = your father’s younger brother. bác = an older brother or sister of a parent."},
-    {"q": "“Ông bà nội” là ba mẹ của ___ bạn.", "o": ["ba", "mẹ", "cô", "cậu"], "a": 0, "why": "nội = the father’s side; ngoại = the mother’s side."},
-    {"q": "Which sentence is NOT correct?", "o": ["Anh ấy cao hơn tôi.", "Anh ấy hơn cao tôi.", "Anh ấy cao nhất lớp.", "Anh ấy là người cao nhất lớp."], "a": 1, "why": "The adjective always comes before hơn: cao hơn, not hơn cao."},
-    {"q": "Lớp tiếng Việt có ___ sinh viên? (you expect about thirty)", "o": ["mấy", "bao nhiêu", "gì", "nào"], "a": 1, "why": "bao nhiêu is for larger or unknown numbers. mấy expects a small number, usually under 10."},
-    {"q": "Vì sao người Việt thả cá chép vào ngày 23 tháng Chạp?", "o": ["Vì cá chép là món ăn ngày Tết.", "Vì theo truyền thuyết, ông Táo cưỡi cá chép về trời.", "Vì cá chép mang lại nhiều tiền.", "Vì trẻ em thích cá."], "a": 1, "why": "In the legend, the Kitchen God rides a carp up to heaven to report on the family’s year. The carp is set free in a river or lake."}
   ],
   arrange: [   // the ten items from the study guide
     {"t": ["tiếng Việt", "ở", "một", "đại học", "Tôi", "giáo viên", "trường", "là"], "a": "Tôi là giáo viên tiếng Việt ở một trường đại học.", "en": "I am a Vietnamese teacher at a university."},
@@ -319,23 +303,12 @@ window.SG = {
     {"t": ["cá chép", "về trời", "tiễn", "Người Việt", "vào", "để", "ông Táo", "ngày 23 tháng Chạp", "mua"], "a": "Người Việt mua cá chép vào ngày 23 tháng Chạp để tiễn ông Táo về trời.", "alt": ["Vào ngày 23 tháng Chạp, người Việt mua cá chép để tiễn ông Táo về trời.", "Người Việt mua cá chép để tiễn ông Táo về trời vào ngày 23 tháng Chạp."], "en": "On the 23rd of Lunar December, Vietnamese people buy carp to send the Kitchen God back to heaven."}
   ],
   reads: [
-    {"id": "read1", "head": "Đọc hiểu 1 · Reading 1", "instr": "Đọc đoạn văn rồi trả lời câu hỏi. Đây là đoạn văn mẫu của cô; bài thi sẽ có một đoạn tương tự. · Read the passage and answer the questions. This is your instructor’s sample passage; the exam passage will be similar.", "title": "Tết Trung Thu", "paras": ["Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày 15 tháng 8 âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng.", "Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em."], "say": "Tết Trung Thu. Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày mười lăm tháng tám âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng. Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em.", "listen": "Nghe cả đoạn · Listen to the passage", "gloss": [["quan trọng", "important"], ["mặt trăng", "the moon"], ["tận hưởng", "to enjoy"], ["ấm áp", "warm"], ["háo hức", "eager, excited"], ["phấn khởi", "thrilled"], ["thỏa sức", "to one’s heart’s content"], ["múa lân", "lion dance"], ["thưởng thức", "to enjoy (food)"], ["nước chè", "tea"], ["ngắm trăng", "to gaze at the moon"], ["lòng biết ơn", "gratitude"]], "q": [{"q": "Tết Trung thu là ngày nào?", "o": ["ngày 15 tháng 8 âm lịch", "ngày 1 tháng Giêng âm lịch", "ngày 23 tháng Chạp"], "a": 0, "why": "“Tết Trung thu là ngày 15 tháng 8 âm lịch, khi mặt trăng tròn và sáng nhất trong năm.”"}, {"q": "Vì sao trẻ em háo hức trong ngày này?", "o": ["Vì được nghỉ học cả tuần.", "Vì được vui chơi (rước đèn lồng, múa lân) và ăn bánh.", "Vì được nhận lì xì."], "a": 1, "why": "“… vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt …”"}, {"q": "Người lớn thường làm gì?", "o": ["rước đèn lồng và múa lân", "chuyện trò, uống chè, ăn bánh và ngắm trăng", "đi mua sắm và trang hoàng nhà cửa"], "a": 1, "why": "“Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng.”"}, {"q": "Bánh dẻo và bánh nướng là gì?", "o": ["món bánh ngọt ngày Trung thu", "món ăn mặn ngày Tết", "đồ chơi của trẻ em"], "a": 0, "why": "“… thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng.”"}, {"q": "Theo đoạn văn, Tết Trung thu thể hiện điều gì?", "o": ["tình thương yêu dành cho trẻ em", "ước mơ đi du lịch", "sự cạnh tranh giữa các gia đình"], "a": 0, "why": "The last sentence: it shows tradition, gratitude for the beauty of autumn and “tình thương yêu dành cho trẻ em”."}], "sa": [{"q": "Tết Trung thu là ngày nào?", "model": "Tết Trung thu là ngày 15 tháng 8 âm lịch.", "keys": ["15|mười lăm|rằm", "8|tám", "âm lịch"]}, {"q": "Trẻ em thường làm gì vào Tết Trung thu?", "model": "Trẻ em thường rước đèn lồng, xem múa lân và ăn bánh dẻo, bánh nướng.", "keys": ["rước đèn", "bánh"]}, {"q": "Người lớn thường làm gì vào Tết Trung thu?", "model": "Người lớn ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng.", "keys": ["chuyện trò|nói chuyện", "ngắm trăng"]}]},
-    {"id": "read2", "head": "Đọc hiểu 2 · Reading 2 (thêm để luyện · extra practice)", "title": "Tết của gia đình Linh", "paras": ["Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên.", "Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui."], "say": "Tết của gia đình Linh. Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên. Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui.", "listen": "Nghe cả đoạn · Listen to the passage", "gloss": [["năm thứ nhất", "first year"], ["mâm cúng", "offering tray"], ["mùng một", "the first day (of the lunar month)"], ["sợ", "to be afraid of"], ["lì xì", "lucky money (in red envelopes)"]], "q": [{"q": "Linh học ngành gì?", "o": ["sinh học", "thiết kế", "giáo dục"], "a": 0, "why": "“sinh viên năm thứ nhất ngành sinh học”"}, {"q": "Chị dâu của Linh làm nghề gì?", "o": ["y tá", "giáo viên", "kỹ sư"], "a": 1, "why": "“chị dâu tôi là giáo viên”. The mother is the nurse (y tá) and the father is the engineer (kỹ sư)."}, {"q": "Trước Tết, cả nhà Linh làm gì?", "o": ["đi du lịch", "dọn dẹp và trang hoàng nhà cửa", "rước đèn lồng"], "a": 1, "why": "“cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới.”"}, {"q": "Ai đến nhà Linh vào đêm Giao thừa?", "o": ["ông bà ngoại và các cô dì", "ông bà nội và các cô chú", "bạn bè của Linh"], "a": 1, "why": "“Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp.”"}, {"q": "Vì sao ngày mùng một gia đình Linh không quét nhà?", "o": ["Vì mọi người mệt.", "Vì họ kiêng, sợ mất may mắn.", "Vì nhà đã sạch rồi."], "a": 1, "why": "“chúng tôi kiêng quét nhà vì sợ mất may mắn.”"}], "sa": [{"q": "Ba mẹ của Linh làm nghề gì?", "model": "Ba của Linh là kỹ sư, mẹ của Linh là y tá.", "keys": ["kỹ sư", "y tá"]}, {"q": "Gia đình Linh trang hoàng nhà cửa để làm gì?", "model": "Gia đình Linh trang hoàng nhà cửa để đón năm mới.", "keys": ["để", "đón năm mới|đón tết"]}, {"q": "Ai nhận được nhiều lì xì hơn, Linh hay em gái?", "model": "Em gái của Linh nhận được nhiều lì xì hơn Linh.", "keys": ["em gái", "hơn"]}]}
+    {"id": "read1", "head": "Đọc hiểu 1 · Reading 1", "instr": "Đọc đoạn văn rồi trả lời câu hỏi. Đây là đoạn văn mẫu của cô; bài thi sẽ có một đoạn tương tự. · Read the passage and answer the questions. This is your instructor’s sample passage; the exam passage will be similar.", "title": "Tết Trung Thu", "paras": ["Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày 15 tháng 8 âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng.", "Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em."], "say": "Tết Trung Thu. Tết Trung thu là một trong những ngày lễ quan trọng của người Việt. Tết Trung thu là ngày mười lăm tháng tám âm lịch, khi mặt trăng tròn và sáng nhất trong năm. Đây là thời điểm mà mọi người sum họp bên gia đình, cùng nhau tận hưởng không khí ấm áp và vui tươi. Trong ngày này, trẻ em rất háo hức và phấn khởi vì vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng. Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng. Tết Trung Thu không những là dịp để sum họp gia đình và tận hưởng những khoảnh khắc ấm áp mà còn thể hiện tinh thần truyền thống, lòng biết ơn đối với cảnh đẹp của mùa thu và tình thương yêu dành cho trẻ em.", "listen": "Nghe cả đoạn · Listen to the passage", "gloss": [["quan trọng", "important"], ["mặt trăng", "the moon"], ["tận hưởng", "to enjoy"], ["ấm áp", "warm"], ["háo hức", "eager, excited"], ["phấn khởi", "thrilled"], ["thỏa sức", "to one’s heart’s content"], ["múa lân", "lion dance"], ["thưởng thức", "to enjoy (food)"], ["nước chè", "tea"], ["ngắm trăng", "to gaze at the moon"], ["lòng biết ơn", "gratitude"]], "q": [{"q": "Tết Trung thu là ngày nào?", "o": ["ngày 15 tháng 8 âm lịch", "ngày 1 tháng Giêng âm lịch", "ngày 23 tháng Chạp"], "a": 0, "why": "“Tết Trung thu là ngày 15 tháng 8 âm lịch, khi mặt trăng tròn và sáng nhất trong năm.”"}, {"q": "Vì sao trẻ em háo hức trong ngày này?", "o": ["Vì được nghỉ học cả tuần.", "Vì được vui chơi (rước đèn lồng, múa lân) và ăn bánh.", "Vì được nhận lì xì."], "a": 1, "why": "“… vừa được thỏa sức tham gia vào các hoạt động vui chơi như rước đèn lồng, biểu diễn múa lân, và vừa được thưởng thức những món bánh ngọt …”"}, {"q": "Người lớn thường làm gì?", "o": ["rước đèn lồng và múa lân", "chuyện trò, uống chè, ăn bánh và ngắm trăng", "đi mua sắm và trang hoàng nhà cửa"], "a": 1, "why": "“Còn người lớn thì ngồi chuyện trò, uống nước chè, ăn bánh Trung thu và ngắm trăng.”"}, {"q": "Bánh dẻo và bánh nướng là gì?", "o": ["món bánh ngọt ngày Trung thu", "món ăn mặn ngày Tết", "đồ chơi của trẻ em"], "a": 0, "why": "“… thưởng thức những món bánh ngọt như bánh dẻo, bánh nướng.”"}, {"q": "Theo đoạn văn, Tết Trung thu thể hiện điều gì?", "o": ["tình thương yêu dành cho trẻ em", "ước mơ đi du lịch", "sự cạnh tranh giữa các gia đình"], "a": 0, "why": "The last sentence: it shows tradition, gratitude for the beauty of autumn and “tình thương yêu dành cho trẻ em”."}]},
+    {"id": "read2", "head": "Đọc hiểu 2 · Reading 2 (thêm để luyện · extra practice)", "title": "Tết của gia đình Linh", "paras": ["Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên.", "Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui."], "say": "Tết của gia đình Linh. Tôi tên là Linh, sinh viên năm thứ nhất ngành sinh học. Gia đình tôi có năm người: ba, mẹ, anh trai, em gái và tôi. Ba tôi là kỹ sư, mẹ tôi là y tá. Anh trai tôi đã kết hôn, chị dâu tôi là giáo viên. Tôi thích Tết Nguyên Đán nhất trong năm. Trước Tết một tuần, cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới. Mẹ tôi đi chợ mua sắm, còn ba tôi chuẩn bị mâm cúng gia tiên. Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp. Ngày mùng một, chúng tôi kiêng quét nhà vì sợ mất may mắn. Năm nay em gái tôi nhận được nhiều lì xì hơn tôi, nhưng tôi vẫn rất vui.", "listen": "Nghe cả đoạn · Listen to the passage", "gloss": [["năm thứ nhất", "first year"], ["mâm cúng", "offering tray"], ["mùng một", "the first day (of the lunar month)"], ["sợ", "to be afraid of"], ["lì xì", "lucky money (in red envelopes)"]], "q": [{"q": "Linh học ngành gì?", "o": ["sinh học", "thiết kế", "giáo dục"], "a": 0, "why": "“sinh viên năm thứ nhất ngành sinh học”"}, {"q": "Chị dâu của Linh làm nghề gì?", "o": ["y tá", "giáo viên", "kỹ sư"], "a": 1, "why": "“chị dâu tôi là giáo viên”. The mother is the nurse (y tá) and the father is the engineer (kỹ sư)."}, {"q": "Trước Tết, cả nhà Linh làm gì?", "o": ["đi du lịch", "dọn dẹp và trang hoàng nhà cửa", "rước đèn lồng"], "a": 1, "why": "“cả nhà cùng dọn phòng, quét nhà và trang hoàng nhà cửa để đón năm mới.”"}, {"q": "Ai đến nhà Linh vào đêm Giao thừa?", "o": ["ông bà ngoại và các cô dì", "ông bà nội và các cô chú", "bạn bè của Linh"], "a": 1, "why": "“Đêm Giao thừa, ông bà nội và các cô chú đến nhà tôi sum họp.”"}, {"q": "Vì sao ngày mùng một gia đình Linh không quét nhà?", "o": ["Vì mọi người mệt.", "Vì họ kiêng, sợ mất may mắn.", "Vì nhà đã sạch rồi."], "a": 1, "why": "“chúng tôi kiêng quét nhà vì sợ mất may mắn.”"}]}
   ],
   writing: {
     head: "Viết · Writing (~150 từ)",
-    instr: "Trong bài thi, bạn viết một đoạn văn ngắn (<strong>khoảng 150 từ</strong>) về <strong>MỘT</strong> trong ba đề. Chọn một đề để luyện. · On the exam you write a short paragraph (<strong>about 150 words</strong>) on <strong>ONE</strong> of three topics. Pick one to practise. Your draft stays in this browser only.",
-    targets: [   // [label, pattern] — the writing tab shows which ones the draft uses
-      ["nghề: là / làm …", "(là|làm) (một )?(giáo viên|kỹ sư|kĩ sư|bác sĩ|y tá|đầu bếp|luật sư|thợ làm móng|sinh viên|học sinh)"],
-      ["hôn nhân: kết hôn / độc thân / có gia đình", "(kết hôn|độc thân|có gia đình|ly hôn)"],
-      ["năm thứ …", "năm thứ"],
-      ["học ngành / chuyên ngành", "(học ngành|chuyên ngành)"],
-      ["so sánh hơn: … hơn …", "[^ ]+ hơn "],
-      ["so sánh nhất: … nhất", "[^ ]+ nhất"],
-      ["mục đích: để …", "(^|\\s)để "],
-      ["phải / được / không được / không cần phải", "(phải|không được|không cần phải|bắt|cấm)"],
-      ["lễ tết", "(tết|trung thu|giao thừa|giáng sinh|lễ tạ ơn)"]
-    ]
+    instr: "Trong bài thi, bạn viết một đoạn văn ngắn (<strong>khoảng 150 từ</strong>) về <strong>MỘT</strong> trong ba đề. Chọn một đề để luyện. · On the exam you write a short paragraph (<strong>about 150 words</strong>) on <strong>ONE</strong> of three topics. Pick one to practise. Your draft stays in this browser only."
   },
   topics: {
     "self": {"label": "Giới thiệu bản thân · Introduce yourself", "target": "150", "list": ["Tên và tuổi của bạn.", "Bạn là sinh viên năm thứ mấy? Bạn học chuyên ngành gì?", "Học kỳ (quý) này bạn học mấy lớp? Những lớp nào?", "Bao giờ bạn tốt nghiệp?", "Sau khi tốt nghiệp, bạn dự định làm nghề gì?", "Cảm nhận của bạn về các lớp học kỳ này (lớp nào khó nhất, vui nhất?)."], "frames": ["Xin chào, mình tên là ___. Năm nay mình ___ tuổi.", "Mình là sinh viên năm thứ ___. Chuyên ngành của mình là ___.", "Học kỳ này mình học ___ lớp: ___.", "Lớp ___ khó nhất, nhưng lớp ___ vui hơn.", "Mình sẽ tốt nghiệp vào ___. Sau khi tốt nghiệp, mình muốn làm ___.", "Mình học tiếng Việt để ___."], "model": ["Xin chào, mình tên là An. Năm nay mình hai mươi tuổi. Mình là sinh viên năm thứ hai ở UC San Diego, học ngành khoa học dữ liệu. Học kỳ này mình học bốn lớp: thống kê, lập trình, sinh học và tiếng Việt. Lớp thống kê khó nhất, nhưng lớp tiếng Việt vui nhất vì cô giáo rất hài hước và các bạn trong lớp rất thân thiện.", "Mình thường học ở thư viện để tập trung hơn. Cuối tuần, mình thực hành tiếng Việt với ông bà ngoại qua điện thoại. Lịch học học kỳ này bận hơn học kỳ trước, nhưng mình vẫn thấy khá thoải mái.", "Mình sẽ tốt nghiệp vào mùa xuân năm sau nữa. Sau khi tốt nghiệp, mình muốn làm kỹ sư dữ liệu ở một công ty công nghệ. Mình cũng muốn học tiếng Việt giỏi hơn để nói chuyện với họ hàng ở Việt Nam. Rất vui được làm quen với bạn!"], "chip": "Giới thiệu bản thân · Introduce yourself"},
@@ -344,7 +317,7 @@ window.SG = {
   }
 };
 </script>
-{% include "ucsd/sg-engine.njk" %}
+{% include "ucsd/sg1-engine.njk" %}
 {% include "ucsd/lesson-script.njk" %}
 {% include "ucsd/footer.njk" %}
 </body>
