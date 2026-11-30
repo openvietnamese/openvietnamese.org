@@ -1155,6 +1155,20 @@ window.REC_ITEMS = [
   "title": "Ôn thi cuối kỳ — Bản cơ bản",
   "section": "Sắp xếp từ · Word order",
   "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
+  "file": "114/audio/final-study-guide-essentials/chi-da-co-gia-dinh-chua-hay-van-dang-doc-than",
+  "speaker": "",
+  "text": "Chị đã có gia đình chưa hay vẫn đang độc thân?",
+  "say": "Chị đã có gia đình chưa hay vẫn đang độc thân?",
+  "voices": [
+   "NF"
+  ]
+ },
+ {
+  "page": "114-final-study-guide-essentials",
+  "day": "LIHL 114",
+  "title": "Ôn thi cuối kỳ — Bản cơ bản",
+  "section": "Sắp xếp từ · Word order",
+  "note": "Đọc rõ ràng, tự nhiên · Read clearly and naturally.",
   "file": "114/audio/final-study-guide-essentials/tiem-an-nay-kha-dong-khach-vao-cuoi-tuan",
   "speaker": "",
   "text": "Tiệm ăn này khá đông khách vào cuối tuần.",
