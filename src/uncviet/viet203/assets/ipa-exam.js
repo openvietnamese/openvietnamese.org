@@ -107,22 +107,34 @@ function ttsSpeak(text, onDone) {
   utt.onerror = () => { if (!done) { done = true; clearTimeout(guard); onDone(); } };
   speechSynthesis.speak(utt);
 }
-function stopClip() { if (_clip) { _clip.pause(); _clip.src = ''; _clip = null; } speechSynthesis.cancel(); }
+// Stopping a clip must stay silent. Clearing src fires 'error' and rejects a pending play(); without the
+// `stopped` guard those fell back to the browser voice, so the voicemail was read aloud in Part 2 (fixed 2026-12-02).
+function stopClip() {
+  if (_clip) {
+    const a = _clip; _clip = null;
+    a.stopped = true; a.onended = a.onerror = null;
+    a.pause(); a.removeAttribute('src'); a.load();
+  }
+  speechSynthesis.cancel();
+}
 function playClip(file, text, onDone, tapBtnId) {
   stopClip();
   if (!file) { ttsSpeak(text, onDone); return; }
   const audio = new Audio(file);
   _clip = audio;
   let fired = false;
-  const done = () => { if (!fired) { fired = true; _clip = null; onDone(); } };
+  const live = () => !fired && !audio.stopped && _clip === audio;
+  const done = () => { if (live()) { fired = true; _clip = null; onDone(); } };
+  const fallback = () => { if (live()) { fired = true; _clip = null; ttsSpeak(text, onDone); } };   // only for a missing / unplayable file
   audio.onended = done;
-  audio.onerror = () => { if (!fired) { fired = true; _clip = null; ttsSpeak(text, onDone); } };
+  audio.onerror = fallback;
   audio.play().catch(() => {
+    if (!live()) return;
     const btn = tapBtnId && document.getElementById(tapBtnId);
     if (btn) {
       btn.style.display = 'inline-flex';
-      btn.onclick = () => { btn.style.display = 'none'; audio.play().catch(() => { fired = true; _clip = null; ttsSpeak(text, onDone); }); };
-    } else { fired = true; _clip = null; ttsSpeak(text, onDone); }
+      btn.onclick = () => { btn.style.display = 'none'; audio.play().catch(fallback); };
+    } else fallback();
   });
 }
 
@@ -859,7 +871,7 @@ async function grantMic() {
 function skipMic() { enterPart1(); }
 function submitPart1() {
   collectPart1();
-  if (S.vmPlaying) { stopClip(); S.vmPlaying = false; }
+  stopClip(); S.vmPlaying = false;   // leaving Part 1: the voicemail must not keep playing
   if (!S.stream) {
     if (confirm('Bạn chưa cấp quyền microphone. Bạn có muốn bỏ qua Phần 2 và chuyển thẳng sang Phần 3 không?')) enterPart3();
     else grantMicForP2();
