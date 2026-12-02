@@ -53,6 +53,9 @@ function showIntegrityToast(type) {
     tab_switch: '⚠ Đã ghi nhận: bạn rời khỏi tab bài thi.',
     large_insert: '⚠ Phát hiện văn bản được chèn bất thường nhanh.',
     section_timeout: '⏱ Hết giờ — bài đã được lưu.',
+    devtools_shortcut: '⚠ Công cụ dành cho nhà phát triển bị tắt trong bài thi.',
+    blocked_shortcut: '⚠ Phím tắt này bị tắt trong bài thi.',
+    right_click: '⚠ Chuột phải bị tắt trong bài thi.',
   };
   let el = document.getElementById('integrity-toast');
   if (!el) { el = document.createElement('div'); el.id = 'integrity-toast'; el.className = 'integrity-toast'; document.body.appendChild(el); }
@@ -69,13 +72,25 @@ function watchLargeInsert(e, prevLen) {
   return val.length;
 }
 document.addEventListener('visibilitychange', () => { if (document.hidden && EXAM_SCREENS.includes(S.screen)) flagIntegrity('tab_switch'); });
+// Right-click and developer-tool / view-source / save / print shortcuts. The real exam blocks them on every
+// screen; the practice only during Parts 1–3. e.code (physical key) catches Mac ⌘⌥ combos, where ⌥ changes e.key.
+// Blocked attempts during the exam go into the integrity log. (The browser menu can still open the tools: no web
+// page can fully disable them, so the log is the safeguard.)
+const STRICT = !X.practice;
+const guarded = () => STRICT || EXAM_SCREENS.includes(S.screen);
 document.addEventListener('keydown', e => {
-  if (!EXAM_SCREENS.includes(S.screen)) return;
-  const k = (e.key || '').toLowerCase();
-  const blockCombo = (e.ctrlKey || e.metaKey) && (k === 'p' || k === 'u' || (e.shiftKey && ['i', 'j', 'c'].includes(k)));
-  if (blockCombo || k === 'f12') { e.preventDefault(); flagIntegrity('devtools_shortcut', e.key); }
-});
-document.addEventListener('contextmenu', e => { if (EXAM_SCREENS.includes(S.screen)) e.preventDefault(); });
+  if (!guarded()) return;
+  const mod = e.ctrlKey || e.metaKey, c = e.code || '', k = (e.key || '').toLowerCase();
+  const devtools = k === 'f12' || c === 'F12'
+    || (mod && (e.shiftKey || e.altKey) && ['KeyI', 'KeyJ', 'KeyC', 'KeyK'].includes(c))   // Ctrl+Shift+I/J/C/K · ⌘⌥I/J/C
+    || (mod && c === 'KeyU');                                                               // view source (Ctrl+U · ⌘⌥U)
+  const other = mod && !e.shiftKey && !e.altKey && (c === 'KeyS' || c === 'KeyP');           // save page · print
+  if (!devtools && !other) return;
+  e.preventDefault(); e.stopPropagation();
+  if (EXAM_SCREENS.includes(S.screen)) flagIntegrity(devtools ? 'devtools_shortcut' : 'blocked_shortcut', (mod ? (e.metaKey ? '⌘' : 'Ctrl') + (e.altKey ? '⌥' : '') + (e.shiftKey ? '⇧' : '') + '+' : '') + (c || e.key));
+  else showIntegrityToast(devtools ? 'devtools_shortcut' : 'blocked_shortcut');
+}, true);
+document.addEventListener('contextmenu', e => { if (guarded()) { e.preventDefault(); showIntegrityToast('right_click'); } }, true);
 document.addEventListener('copy', e => {
   const sel = window.getSelection();
   if (!sel || sel.isCollapsed) return;
