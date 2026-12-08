@@ -1,0 +1,157 @@
+---
+title: "Nghe hiểu · Bài thi cuối kỳ"
+titleEn: "Final exam: listening"
+needsJs: true
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+{% include "ucsd/credit.njk" %}
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{ title }} · {{ ucsd.byCode[course].name }} · UC San Diego</title>
+  {% include "ucsd/head.njk" %}
+  <style>
+    /* Exam player: each recording plays at most twice, start to finish — no pause, no seeking, no native controls.
+       Unlisted page for embedding in Canvas. Plays are counted per browser (localStorage). */
+    body { margin: 0; background: #F5F7FA; color: #1F2A37; font: 16px/1.55 'Roboto', 'Helvetica Neue', Arial, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 22px 16px 8px; }
+    h1 { font: 700 24px/1.25 'Roboto Slab', 'Roboto', serif; color: #182B49; margin: 0 0 4px; }
+    .sub { color: #5B6770; margin: 0 0 16px; }
+    .rules { background: #FFF8E1; border-left: 4px solid #C69214; padding: 10px 14px; border-radius: 6px; margin: 0 0 18px; }
+    .rules p { margin: 0; }
+    .rules .en { color: #5B6770; font-size: 14px; }
+    .player { background: #FFFFFF; border: 1px solid #DDE3E8; border-radius: 10px; padding: 16px; margin: 0 0 16px; }
+    .player h2 { font-size: 18px; color: #182B49; margin: 0 0 12px; }
+    .player h2 .en { font-weight: 400; color: #5B6770; font-size: 15px; }
+    .stage { position: relative; background: #000000; border-radius: 8px; overflow: hidden; margin: 0 0 12px; aspect-ratio: 16 / 9; }
+    .stage video { width: 100%; height: 100%; display: block; pointer-events: none; }
+    .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .play { background: #00629B; color: #FFFFFF; border: 0; border-radius: 8px; padding: 10px 18px; font: 600 16px 'Roboto', Arial, sans-serif; cursor: pointer; min-width: 190px; }
+    .play:hover:not(:disabled) { background: #182B49; }
+    .play:disabled { background: #9AA9B5; cursor: not-allowed; }
+    .left { font-size: 15px; color: #3D4A57; }
+    .dots { display: inline-flex; gap: 5px; vertical-align: middle; margin-left: 4px; }
+    .dots i { width: 12px; height: 12px; border-radius: 50%; background: #C69214; display: inline-block; }
+    .dots i.used { background: #DDE3E8; }
+    .bar { height: 8px; background: #E6EFF5; border-radius: 4px; overflow: hidden; margin: 12px 0 6px; }
+    .bar div { height: 100%; width: 0; background: #00629B; transition: width .25s linear; }
+    .time { font-size: 14px; color: #5B6770; font-variant-numeric: tabular-nums; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+    .vol { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: #5B6770; }
+    .vol input { width: 110px; accent-color: #00629B; }
+    .msg { font-size: 14px; margin-top: 6px; min-height: 1.2em; }
+    .msg.err { color: #B91C1C; }
+    .msg.ok { color: #15803D; }
+    @media (max-width: 520px) { .play { width: 100%; } }
+  </style>
+</head>
+<body>
+{% include "ucsd/bar.njk" %}
+<main>
+  <h1>Nghe hiểu · Bài thi cuối kỳ</h1>
+  <p class="sub">LIHL 134 · Final exam · Listening</p>
+  <div class="rules">
+    <p>Mỗi bài chỉ được nghe <strong>2 lần</strong>. Khi bấm <strong>Phát</strong>, bài sẽ chạy đến hết: không dừng, không tua được. Hãy đeo tai nghe và chỉnh âm lượng trước khi bấm.</p>
+    <p class="en">Each recording can be played <strong>twice</strong>. Once you press Play it runs to the end: it can't be paused or skipped. Put on headphones and set the volume before you start.</p>
+  </div>
+
+  <section class="player" data-id="audio">
+    <h2>Bài nghe 1 · <span class="en">Audio</span></h2>
+    <audio preload="metadata" src="/ucsd/134/audio/exam/final-listening-f26.mp3"></audio>
+    <div class="row"><button type="button" class="play">▶ Phát · Play</button><span class="left"></span></div>
+    <div class="bar"><div></div></div>
+    <div class="time"><span class="t">0:00 / –:––</span><label class="vol">🔈 Âm lượng · Volume <input type="range" min="0" max="1" step="0.05" value="1"></label></div>
+    <div class="msg" role="status"></div>
+  </section>
+
+  <section class="player" data-id="video">
+    <h2>Bài nghe 2 · <span class="en">Video</span></h2>
+    <div class="stage"><video preload="metadata" playsinline disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" src="/ucsd/134/audio/exam/final-video-f26.mp4"></video></div>
+    <div class="row"><button type="button" class="play">▶ Phát · Play</button><span class="left"></span></div>
+    <div class="bar"><div></div></div>
+    <div class="time"><span class="t">0:00 / –:––</span><label class="vol">🔈 Âm lượng · Volume <input type="range" min="0" max="1" step="0.05" value="1"></label></div>
+    <div class="msg" role="status"></div>
+  </section>
+</main>
+{% include "ucsd/footer.njk" %}
+<script>
+(function () {
+  var MAX = 2, PREFIX = "ucsd134-final-exam-listening-";   // plays used, per recording, kept in this browser
+  var players = [].slice.call(document.querySelectorAll(".player"));
+  var busy = null;   // the player that is playing now: only one at a time
+
+  function used(id) { try { return Math.min(MAX, +localStorage.getItem(PREFIX + id) || 0); } catch (e) { return 0; } }
+  function setUsed(id, n) { try { localStorage.setItem(PREFIX + id, String(n)); } catch (e) {} }
+  function fmt(s) { if (!isFinite(s)) return "–:––"; s = Math.round(s); return Math.floor(s / 60) + ":" + ("0" + s % 60).slice(-2); }
+
+  // No media-key / lock-screen pause or seek.
+  if ("mediaSession" in navigator) ["pause", "seekbackward", "seekforward", "seekto", "previoustrack", "nexttrack", "stop"].forEach(function (a) {
+    try { navigator.mediaSession.setActionHandler(a, function () {}); } catch (e) {}
+  });
+
+  players.forEach(function (box) {
+    var id = box.dataset.id, m = box.querySelector("audio, video"), btn = box.querySelector(".play"),
+        left = box.querySelector(".left"), fill = box.querySelector(".bar div"), t = box.querySelector(".t"),
+        msg = box.querySelector(".msg"), vol = box.querySelector(".vol input");
+    var running = false, counted = false, lastT = 0;
+    m.controls = false;
+    m.addEventListener("contextmenu", function (e) { e.preventDefault(); });   // no "Show controls" / "Save video" menu
+
+    function show() {
+      var n = used(id), rest = MAX - n;
+      left.innerHTML = "Còn " + rest + " / " + MAX + " lượt · " + rest + " of " + MAX + " plays left <span class=\"dots\">" +
+        Array.apply(null, Array(MAX)).map(function (_, i) { return '<i class="' + (i < n ? "used" : "") + '"></i>'; }).join("") + "</span>";
+      if (running) { btn.disabled = true; btn.textContent = "Đang phát… · Playing…"; return; }
+      btn.disabled = rest <= 0 || (busy && busy !== box);
+      btn.textContent = rest <= 0 ? "Đã hết lượt · No plays left" : n === 0 ? "▶ Phát · Play" : "▶ Phát lần 2 · Play again";
+    }
+    function tick() {
+      t.textContent = fmt(m.currentTime) + " / " + fmt(m.duration);
+      fill.style.width = (m.duration ? 100 * m.currentTime / m.duration : 0) + "%";
+    }
+    function refreshAll() { players.forEach(function (p) { p._show(); }); }
+    box._show = show;
+
+    btn.onclick = function () {
+      if (running || used(id) >= MAX || (busy && busy !== box)) return;
+      running = true; counted = false; busy = box; lastT = 0;
+      msg.textContent = "Đang tải… · Loading…"; msg.className = "msg";
+      m.currentTime = 0;
+      refreshAll();
+      var p = m.play();
+      if (p && p.catch) p.catch(function () { stop(); msg.textContent = "Không phát được. Bấm lại. · Couldn't start. Press Play again."; msg.className = "msg err"; });
+    };
+    function stop() { running = false; busy = null; refreshAll(); }
+
+    // A play is counted only once sound actually starts, so a failed load doesn't use one up.
+    m.addEventListener("playing", function () {
+      if (running && !counted) { counted = true; setUsed(id, used(id) + 1); }
+      msg.textContent = ""; msg.className = "msg"; show();
+    });
+    m.addEventListener("timeupdate", function () { if (running && m.currentTime > lastT && m.currentTime - lastT < 3) lastT = m.currentTime; tick(); });
+    m.addEventListener("loadedmetadata", tick);
+    // No pausing: anything that pauses it (media keys, OS, headphones) resumes it.
+    m.addEventListener("pause", function () { if (running && !m.ended) { var p = m.play(); if (p && p.catch) p.catch(function () {}); } });
+    // No seeking: a jump is put back where it was.
+    m.addEventListener("seeking", function () { if (running && Math.abs(m.currentTime - lastT) > 1.5) m.currentTime = lastT; });
+    m.addEventListener("ended", function () {
+      stop(); tick();
+      msg.textContent = used(id) >= MAX ? "Đã nghe xong 2 lần. · Both plays used." : "Xong lần 1. · First play done.";
+      msg.className = "msg ok";
+    });
+    m.addEventListener("error", function () {
+      stop();
+      msg.textContent = "Không tải được tệp. Hãy tải lại trang hoặc báo giáo viên. · The file didn't load: reload the page or tell your instructor.";
+      msg.className = "msg err";
+    });
+    vol.oninput = function () { m.volume = +vol.value; };
+    show(); tick();
+  });
+  // Another tab of this page used a play: update the counters here too.
+  window.addEventListener("storage", function () { players.forEach(function (p) { p._show(); }); });
+})();
+</script>
+</body>
+</html>
