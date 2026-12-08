@@ -1,6 +1,6 @@
 ---
-title: "Nghe hiểu · Bài thi cuối kỳ"
-titleEn: "Final exam: listening"
+title: "Nghe hiểu · Bài thi cuối kỳ · Học viên thường"
+titleEn: "Final exam: listening (regular learners)"
 needsJs: true
 eleventyExcludeFromCollections: true
 ---
@@ -14,7 +14,7 @@ eleventyExcludeFromCollections: true
   <title>{{ title }} · {{ ucsd.byCode[course].name }} · UC San Diego</title>
   {% include "ucsd/head.njk" %}
   <style>
-    /* Exam player: each recording plays at most twice, start to finish — no pause, no seeking, no native controls.
+    /* Exam player (regular learners): the recording plays at most twice, start to finish — no pause, no seeking, no native controls.
        Unlisted page for embedding in Canvas. Plays are counted per browser (localStorage). */
     body { margin: 0; background: #F5F7FA; color: #1F2A37; font: 16px/1.55 'Roboto', 'Helvetica Neue', Arial, sans-serif; }
     main { max-width: 760px; margin: 0 auto; padding: 22px 16px 8px; }
@@ -51,14 +51,14 @@ eleventyExcludeFromCollections: true
 {% include "ucsd/bar.njk" %}
 <main>
   <h1>Nghe hiểu · Bài thi cuối kỳ</h1>
-  <p class="sub">LIHL 134 · Final exam · Listening</p>
+  <p class="sub">LIHL 134 · Học viên thường · <span lang="en">Final exam · Listening · Regular learners</span></p>
   <div class="rules">
-    <p>Mỗi bài chỉ được nghe <strong>2 lần</strong>. Khi bấm <strong>Phát</strong>, bài sẽ chạy đến hết: không dừng, không tua được. Hãy đeo tai nghe và chỉnh âm lượng trước khi bấm.</p>
-    <p class="en">Each recording can be played <strong>twice</strong>. Once you press Play it runs to the end: it can't be paused or skipped. Put on headphones and set the volume before you start.</p>
+    <p>Bài nghe chỉ được nghe <strong>2 lần</strong>. Khi bấm <strong>Phát</strong>, bài sẽ chạy đến hết: không dừng, không tua được. Hãy đeo tai nghe và chỉnh âm lượng trước khi bấm.</p>
+    <p class="en">The recording can be played <strong>twice</strong>. Once you press Play it runs to the end: it can't be paused or skipped. Put on headphones and set the volume before you start.</p>
   </div>
 
   <section class="player" data-id="audio">
-    <h2>Bài nghe 1 · <span class="en">Audio</span></h2>
+    <h2>Bài nghe · <span class="en">Audio</span></h2>
     <audio preload="metadata" src="/ucsd/134/audio/exam/final-listening-f26.mp3"></audio>
     <div class="row"><button type="button" class="play">▶ Phát · Play</button><span class="left"></span></div>
     <div class="bar"><div></div></div>
@@ -66,19 +66,11 @@ eleventyExcludeFromCollections: true
     <div class="msg" role="status"></div>
   </section>
 
-  <section class="player" data-id="video">
-    <h2>Bài nghe 2 · <span class="en">Video</span></h2>
-    <div class="stage"><video preload="metadata" playsinline disablepictureinpicture controlslist="nodownload noplaybackrate noremoteplayback" src="/ucsd/134/audio/exam/final-video-f26.mp4"></video></div>
-    <div class="row"><button type="button" class="play">▶ Phát · Play</button><span class="left"></span></div>
-    <div class="bar"><div></div></div>
-    <div class="time"><span class="t">0:00 / –:––</span><label class="vol">🔈 Âm lượng · Volume <input type="range" min="0" max="1" step="0.05" value="1"></label></div>
-    <div class="msg" role="status"></div>
-  </section>
 </main>
 {% include "ucsd/footer.njk" %}
 <script>
 (function () {
-  var MAX = 2, PREFIX = "ucsd134-final-exam-listening-";   // plays used, per recording, kept in this browser
+  var MAX = 2, PREFIX = "ucsd134-final-exam-listening-regular-";   // plays used, per recording, kept in this browser
   var players = [].slice.call(document.querySelectorAll(".player"));
   var busy = null;   // the player that is playing now: only one at a time
 
